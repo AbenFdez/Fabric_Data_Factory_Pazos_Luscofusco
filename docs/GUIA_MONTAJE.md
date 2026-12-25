@@ -101,6 +101,9 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 ## 4 · Dataflow Gen2 con IA
 
 1. Crea un **Dataflow Gen2** llamado `df_resenas_ia`.
+
+   ![Editor del Dataflow vacío, con el icono de Copilot activo en la barra](capturas/17-dataflow-inicio.png)
+
 2. Crea dos consultas en blanco. En el **Advanced editor** de cada una, pega el código de [`01_fn_preparar_resenas.pq`](../dataflow/01_fn_preparar_resenas.pq) y [`03_fn_validar_ia.pq`](../dataflow/03_fn_validar_ia.pq). Llámalas `fn_preparar_resenas` y `fn_validar_ia`.
 3. **Get data → Lakehouse** y elige `Files/datos/resenas/resenas_portales.csv`. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
 4. Nueva consulta en blanco `resenas_ia`, con esta fórmula:
