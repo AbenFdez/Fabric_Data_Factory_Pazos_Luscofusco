@@ -12,6 +12,8 @@ El detalle de qué es nuevo y qué ya existía está en [Novedades y estado](doc
 
 **Pazos Luscofusco** es una cadena hotelera **ficticia** constituida por seis pazos de Galicia:
 
+<p align="center"><img src="assets/pazos/seis-pazos.jpg" alt="Los seis pazos de la cadena con su nombre y concello" width="560"></p>
+
 | Pazo | Concello | Provincia | Zona | Habitaciones |
 |---|---|---|---|---:|
 | **Pazo do Solpor** | Fisterra | A Coruña | Costa da Morte | 24 |
@@ -20,6 +22,19 @@ El detalle de qué es nuevo y qué ya existía está en [Novedades y estado](doc
 | **Pazo das Camelias Brancas** | Vedra | A Coruña | Val do Ulla | 22 |
 | **Pazo da Ribeira Fonda** | Castro Caldelas | Ourense | Ribeira Sacra | 16 |
 | **Pazo do Faro Novo** | Ribadeo | Lugo | A Mariña | 20 |
+
+<table>
+  <tr>
+    <td align="center" width="33%"><img src="assets/pazos/pazo-do-solpor.jpg" alt="Emblema del Pazo do Solpor" width="250"><br><b>Pazo do Solpor</b><br>Fisterra, A Coruña</td>
+    <td align="center" width="33%"><img src="assets/pazos/pazo-da-lua-chea.jpg" alt="Emblema del Pazo da Lúa Chea" width="250"><br><b>Pazo da Lúa Chea</b><br>Cambados, Pontevedra</td>
+    <td align="center" width="33%"><img src="assets/pazos/pazo-do-souto-vello.jpg" alt="Emblema del Pazo do Souto Vello" width="250"><br><b>Pazo do Souto Vello</b><br>Folgoso do Courel, Lugo</td>
+  </tr>
+  <tr>
+    <td align="center" width="33%"><img src="assets/pazos/pazo-das-camelias-brancas.jpg" alt="Emblema del Pazo das Camelias Brancas" width="250"><br><b>Pazo das Camelias Brancas</b><br>Vedra, A Coruña</td>
+    <td align="center" width="33%"><img src="assets/pazos/pazo-da-ribeira-fonda.jpg" alt="Emblema del Pazo da Ribeira Fonda" width="250"><br><b>Pazo da Ribeira Fonda</b><br>Castro Caldelas, Ourense</td>
+    <td align="center" width="33%"><img src="assets/pazos/pazo-do-faro-novo.jpg" alt="Emblema del Pazo do Faro Novo" width="250"><br><b>Pazo do Faro Novo</b><br>Ribadeo, Lugo</td>
+  </tr>
+</table>
 
 Los concellos son reales; los pazos, no. Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
 
@@ -64,7 +79,7 @@ flowchart LR
 ## Contenido
 
 ```
-├── assets/                       logo de la empresa ficticia e icono del área de trabajo
+├── assets/                       logo, icono del área de trabajo e imágenes de los seis pazos
 ├── generar_datos.py              genera todos los datos (solo Python estándar)
 ├── datos/
 │   ├── operacional/              pazos (6), clientes (900) y reservas (4.000) en CSV
