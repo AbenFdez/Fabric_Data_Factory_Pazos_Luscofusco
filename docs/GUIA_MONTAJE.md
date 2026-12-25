@@ -108,6 +108,8 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 
    ![Función fn_preparar_resenas creada y con su nombre](capturas/18-dataflow-funcion.png)
 
+   ![Función fn_validar_ia creada y con su nombre](capturas/19-dataflow-funcion-validar.png)
+
 3. **Get data → Lakehouse** y elige `Files/datos/resenas/resenas_portales.csv`. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
 4. Nueva consulta en blanco `resenas_ia`, con esta fórmula:
 
