@@ -70,6 +70,10 @@ La última consulta de la captura es la comprobación. Las líneas anteriores so
 
    ![Map to destination con el esquema dbo por defecto](capturas/12-copyjob-destino-por-defecto.png)
 
+   Después del cambio, las tres tablas apuntan a `bronze`. Los tipos de columna se asignan solos y no hay que tocarlos:
+
+   ![Las tres tablas en bronze y los tipos de columna de clientes](capturas/13-copyjob-destino-bronze.png)
+
 7. Configúralo para ejecutarse **una vez**, sin programación, o copiará los cambios antes de que los enseñes. Ejecútalo. La primera ejecución copia todo: 6, 900 y 4.000 filas.
 
 > **¿Por qué no CDC?** La [tabla de conectores de Microsoft](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) no incluye SQL database en Fabric como origen de CDC. Por eso se usa una columna de fecha.
