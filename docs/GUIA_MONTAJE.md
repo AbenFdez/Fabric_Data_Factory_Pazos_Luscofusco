@@ -62,6 +62,10 @@ La última consulta de la captura es la comprobación. Las líneas anteriores so
 
    ![Método Append seleccionado](capturas/10-copyjob-append.png)
 
+   Así debe quedar **Settings** antes de pulsar *Next*. El aviso en rojo puede tardar en actualizarse:
+
+   ![Settings completo: Append y modificado_en en las tres tablas](capturas/11-copyjob-settings-completo.png)
+
 6. En **Map to destination**, usa el esquema `bronze` y los nombres `pazos`, `clientes` y `reservas`.
 7. Configúralo para ejecutarse **una vez**, sin programación, o copiará los cambios antes de que los enseñes. Ejecútalo. La primera ejecución copia todo: 6, 900 y 4.000 filas.
 
