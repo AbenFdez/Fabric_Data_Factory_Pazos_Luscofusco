@@ -106,7 +106,7 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 
 2. Crea dos consultas en blanco. En el **Advanced editor** de cada una, pega el código de [`01_fn_preparar_resenas.pq`](../dataflow/01_fn_preparar_resenas.pq) y [`03_fn_validar_ia.pq`](../dataflow/03_fn_validar_ia.pq). Llámalas `fn_preparar_resenas` y `fn_validar_ia`. Cada una debe reconocerse como función y pedir una `tabla`. No pulses *Invoke*. El nombre se cambia en *Query settings*:
 
-   ![Función reconocida, antes de cambiarle el nombre](capturas/18-dataflow-funcion.png)
+   ![Función fn_preparar_resenas creada y con su nombre](capturas/18-dataflow-funcion.png)
 
 3. **Get data → Lakehouse** y elige `Files/datos/resenas/resenas_portales.csv`. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
 4. Nueva consulta en blanco `resenas_ia`, con esta fórmula:
