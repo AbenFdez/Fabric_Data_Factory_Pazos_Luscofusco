@@ -19,6 +19,10 @@ Publicado en el resumen de novedades de Fabric de noviembre de 2026, que coincid
 
 Fuente de toda la tabla: [Resumen de noviembre](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311).
 
+Así se ve **Mapping Data Flow** dentro de Dataflow Gen2. En la demo solo se menciona: no se crea ni se activa *Data flow debug*.
+
+![Editor visual de Mapping Data Flow dentro de Dataflow Gen2](capturas/novedad-mapping-data-flow.png)
+
 Sesión de Ignite sobre el tema: [*AI-ready data integration with Fabric Data Factory* (BRK353)](https://www.youtube.com/watch?v=MbHxAdZqUd0). No se ha podido leer el vídeo al preparar este repositorio, así que puede faltar algo que solo se contara allí.
 
 ## Lo que ya existía y completa el flujo
