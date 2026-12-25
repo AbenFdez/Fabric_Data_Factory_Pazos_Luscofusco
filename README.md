@@ -4,6 +4,8 @@
 
 Datos, código y guía para una sesión sobre las **novedades de Fabric Data Factory que se presentaron en Microsoft Ignite 2026** para integrar datos listos para IA. La demo enseña el nuevo Copilot de Dataflow Gen2 junto con las piezas que completan el flujo: Copy job, AI Prompt, pipelines y agentes de datos.
 
+▶️ **Sesión de Microsoft Ignite 2026:** [AI-ready data integration with Fabric Data Factory (BRK353)](https://www.youtube.com/watch?v=MbHxAdZqUd0)
+
 El detalle de qué es nuevo y qué ya existía está en [Novedades y estado](docs/NOVEDADES.md).
 
 **Pazos Luscofusco** es una cadena **ficticia** de seis hoteles en pazos gallegos. Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
