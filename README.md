@@ -139,4 +139,4 @@ Periodo: entradas del **1 de enero de 2025 al 15 de diciembre de 2026**.
 
 ## Autora
 
-**Alejandra Ben Fernández** · [LinkedIn](https://www.linkedin.com/in/alejandrabenfernandez-data-engineer) · [GitHub](https://github.com/AbenFdez)
+**Alejandra Ben Fernández** · [LinkedIn](https://www.linkedin.com/in/alejandrabenfernandez-data-engineer) · [GitHub](https://github.com/AbenFdez) · [Medium](https://medium.com/@alejandra.ben78)
