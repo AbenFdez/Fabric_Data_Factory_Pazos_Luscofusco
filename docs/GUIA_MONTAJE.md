@@ -137,6 +137,10 @@ En la primera ejecución del `05`, las reservas 3979 y 3993 bajan 30 €: de 401
 
 ## Volver a empezar
 
+Si has ejecutado el `05` antes de tiempo y el Copy job **todavía no** ha copiado los cambios, basta con ejecutar [`06_deshacer_cambios.sql`](../sql/06_deshacer_cambios.sql).
+
+En los demás casos:
+
 1. Ejecuta de nuevo los SQL `01` a `04`. El `01` borra y vuelve a crear las tablas.
 2. Borra `bronze.pazos`, `bronze.clientes` y `bronze.reservas`.
 3. Restablece el Copy job a carga completa (*Reset*) o vuelve a crearlo, y ejecútalo.
