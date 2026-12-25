@@ -1,1 +1,84 @@
-# Fabric_Data_Factory_Pazos_Luscofusco
+# Pazos Luscofusco · Datos listos para IA con Fabric Data Factory
+
+<p align="center"><img src="assets/logo-pazos-luscofusco.svg" alt="Logo de Pazos Luscofusco" width="380"></p>
+
+Datos, código y guía para montar una demo de **Fabric Data Factory** inspirada en la sesión de Microsoft Ignite 2026 [*AI-ready data integration with Fabric Data Factory* (BRK353)](https://www.youtube.com/watch?v=MbHxAdZqUd0). Es un ejemplo propio, no el material de esa sesión.
+
+**Pazos Luscofusco** es una cadena **ficticia** de seis hoteles en pazos gallegos. Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
+
+## La historia
+
+En otoño de 2026, el **Pazo do Souto Vello** tiene una nota media de **3,82 sobre 5**, casi igual que la del Pazo do Solpor (3,81). Mirando la nota no pasa nada. Pero **21 de sus 28 reseñas contienen una queja**, frente a 5 de 16 en Solpor, y 17 hablan de calefacción o agua caliente.
+
+El dato estaba en el texto. La demo lo convierte en columnas que un informe o un agente pueden consultar.
+
+## Arquitectura
+
+```mermaid
+flowchart LR
+    SQL[(SQL database<br/>reservas)] -->|Copy job incremental| B[bronze]
+    CSV[/CSV de portales<br/>reseñas/] -->|Dataflow Gen2 + AI Prompt| S[silver]
+    B -->|Notebook| G[gold]
+    S -->|Notebook| G
+    G --> A{{Agente de datos}}
+    P[[Pipeline]] -.orquesta.-> B
+    P -.-> S
+    P -.-> G
+```
+
+| Pieza | Elemento en Fabric | Material |
+|---|---|---|
+| Origen operacional | SQL database `sql_luscofusco` | [`sql/`](sql) |
+| Ingesta incremental | Copy job `cj_reservas` | [Guía, paso 3](docs/GUIA_MONTAJE.md#3--copy-job-incremental) |
+| Limpieza y clasificación con IA | Dataflow Gen2 `df_resenas_ia` | [`dataflow/`](dataflow) |
+| Modelo para consumo | Lakehouse `lh_luscofusco` y notebooks | [`notebooks/`](notebooks) |
+| Orquestación | Pipeline `pl_luscofusco` | [Guía, paso 6](docs/GUIA_MONTAJE.md#6--pipeline) |
+| Preguntas en lenguaje natural | Agente de datos `Agente_Luscofusco` | [`agente/`](agente) |
+
+## Empieza aquí
+
+1. **[Guía de montaje](docs/GUIA_MONTAJE.md):** paso a paso en Fabric, con las cifras que debes ver.
+2. **[Guion de 20 minutos](docs/GUION_20_MIN.md):** qué decir y qué enseñar, con plan B.
+3. **[Novedades y estado](docs/NOVEDADES.md):** qué está en vista previa y qué no, con fuentes.
+
+¿Solo quieres probarlo sin SQL ni IA? Sube `datos/` al lakehouse y ejecuta `99_plan_b` y después `01_silver_gold`.
+
+## Contenido
+
+```
+├── generar_datos.py              genera todos los datos (solo Python estándar)
+├── datos/
+│   ├── operacional/              pazos (6), clientes (900) y reservas (4.000) en CSV
+│   ├── resenas/
+│   │   ├── resenas_portales.csv  612 filas: 600 reseñas y 12 duplicadas (separador ;)
+│   │   ├── resenas_directo.csv   40 reseñas para enseñar la IA en directo
+│   │   └── verdad_resenas.csv    respuesta correcta, para medir el acierto de la IA
+│   └── plan_b/                   respuesta de IA simulada, con fallos a propósito
+├── sql/                          tablas, carga y cambios en directo
+├── dataflow/                     funciones de Power Query y prompt
+├── notebooks/                    01 silver y gold · 02 evaluar la IA · 99 plan B
+├── agente/                       instrucciones y consultas de ejemplo
+└── docs/                         guía, guion y novedades
+```
+
+```bash
+python generar_datos.py              # semilla 42, resultado reproducible
+python generar_datos.py --semilla 7  # otros datos: las cifras de las guías cambian
+```
+
+Periodo: entradas del **1 de enero de 2025 al 15 de diciembre de 2026**.
+
+## Problemas de calidad intencionados
+
+| Problema en las reseñas | Dónde se resuelve |
+|---|---|
+| 12 filas duplicadas | `fn_preparar_resenas` |
+| 6 pazos escritos de 24 formas (mayúsculas, minúsculas y espacios) | `fn_preparar_resenas` |
+| Notas de 1 a 5 y de 1 a 10 según el portal | `fn_preparar_resenas` |
+| 32 reseñas con correo y teléfono (ficticios) | `fn_preparar_resenas`, **antes** de llamar a la IA |
+| Texto en español, gallego, portugués e inglés | AI Prompt |
+| Respuestas de la IA ilegibles o fuera de lista | `fn_validar_ia` |
+
+## Autora
+
+**Alejandra Ben Fernández** · [LinkedIn](https://www.linkedin.com/in/alejandrabenfernandez-data-engineer) · [GitHub](https://github.com/AbenFdez)

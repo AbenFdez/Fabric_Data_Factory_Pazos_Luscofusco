@@ -1,0 +1,613 @@
+resena_id;reserva_id;pazo;fecha;portal;puntuacion;texto
+R0001;33;Pazo do Souto Vello;10/01/2025;Portal HostelWeb;10;En recepción fueron amabilísimos. Volveremos.
+R0002;32;Pazo do Souto Vello;13/01/2025;Encuesta propia;2;A las nueve ya no quedaba casi nada en el desayuno.
+R0003;67;  Pazo do Souto Vello ;17/01/2025;Portal HostelWeb;8;O persoal tratounos coma na casa.
+R0004;104;Pazo da Ribeira Fonda;19/01/2025;Portal ViaxaGal;5;El pazo es precioso. En recepción fueron amabilísimos.
+R0005;123;Pazo da Lúa Chea;26/01/2025;Encuesta propia;5;  En  xeral,  unha estadía agradable. Un sitio ben tranquilo. 
+R0006;17;PAZO DAS CAMELIAS BRANCAS;27/01/2025;Portal ViaxaGal;3;We had cold showers both days.
+R0007;48;PAZO DA LÚA CHEA;03/02/2025;Portal HostelWeb;6;Demorámos quarenta minutos a fazer o check-in.
+R0008;73;Pazo do Solpor;04/02/2025;Encuesta propia;4;En general, una estancia agradable. La ubicación es preciosa, rodeada de naturaleza.
+R0009;94;Pazo da Ribeira Fonda;07/02/2025;Portal HostelWeb;4;O estacionamento fica muito longe.
+R0010;177;  Pazo do Souto Vello ;08/02/2025;Portal HostelWeb;10;  A  limpeza,  de dez. O pazo é precioso. 
+R0011;35;pazo do faro novo;11/02/2025;Portal ViaxaGal;5;A building full of charm. Total silence, we slept like babies.
+R0012;193;pazo do souto vello;14/02/2025;Encuesta propia;5;O almorzo con produtos da zona é unha marabilla.
+R0013;204;Pazo do Solpor;18/02/2025;Portal HostelWeb;10;El desayuno con productos de la zona es una maravilla.
+R0014;240;Pazo do Souto Vello;21/02/2025;Portal HostelWeb;10;Buena conexión en todo el pazo.
+R0015;71;Pazo da Lúa Chea;27/02/2025;Encuesta propia;5;Um cenário espetacular.
+R0016;215;Pazo da Lúa Chea;27/02/2025;Encuesta propia;3;En recepción nos atendieron con desgana.
+R0017;178;Pazo do Faro Novo;02/03/2025;Portal HostelWeb;10;  The  location  is beautiful, surrounded by nature. 
+R0018;243;Pazo do Faro Novo;04/03/2025;Portal HostelWeb;4;En recepción nos atendieron con desgana. Un edificio con mucho encanto.
+R0019;223;Pazo do Solpor;06/03/2025;Portal HostelWeb;8;  Best  breakfast  of our trip. 
+R0020;120;Pazo da Lúa Chea;08/03/2025;Encuesta propia;4;Un edificio con mucho encanto. Silencio absoluto, dormimos como nunca.
+R0021;300;  Pazo das Camelias Brancas ;08/03/2025;Encuesta propia;4;El desayuno con productos de la zona es una maravilla. Volveremos.
+R0022;159;Pazo do Faro Novo;11/03/2025;Portal HostelWeb;8;En general, una estancia agradable. En recepción fueron amabilísimos.
+R0023;166;PAZO DA RIBEIRA FONDA;11/03/2025;Encuesta propia;5;En recepción fueron amabilísimos.
+R0024;162;  Pazo do Souto Vello ;16/03/2025;Encuesta propia;1;  As  paredes  são finas, ouve-se tudo. 
+R0025;308;Pazo do Faro Novo;16/03/2025;Portal HostelWeb;10;Pessoal muito simpático. Voltaremos.
+R0026;310;Pazo da Lúa Chea;17/03/2025;Portal ViaxaGal;4;El desayuno con productos de la zona es una maravilla.
+R0027;338;Pazo do Souto Vello;21/03/2025;Portal HostelWeb;4;O aparcadoiro queda lonxe de máis. En xeral, unha estadía agradable.
+R0028;354;Pazo do Solpor;22/03/2025;Encuesta propia;4;Un entorno espectacular para pasear.
+R0029;273;Pazo da Ribeira Fonda;27/03/2025;Encuesta propia;5;O wifi funciona muito bem.
+R0030;334;Pazo das Camelias Brancas;30/03/2025;Encuesta propia;5;O wifi funciona muito bem. O solar é lindo.
+R0031;410;Pazo da Ribeira Fonda;30/03/2025;Encuesta propia;5;Voltaremos. A limpeza, de dez.
+R0032;372;Pazo da Lúa Chea;31/03/2025;Encuesta propia;5;Voltaremos. Unha contorna espectacular.
+R0033;175;Pazo do Faro Novo;01/04/2025;Portal ViaxaGal;5;  Un  edificio  con mucho encanto. Silencio absoluto, dormimos como nunca. 
+R0034;417;Pazo das Camelias Brancas;01/04/2025;Portal HostelWeb;8;Las filloas del desayuno, inolvidables. Volveremos.
+R0035;231;pazo do souto vello;02/04/2025;Encuesta propia;4;Las filloas del desayuno, inolvidables.
+R0036;357;Pazo do Faro Novo;02/04/2025;Portal HostelWeb;8;En recepción fueron amabilísimos. El pazo es precioso.
+R0037;411;Pazo da Lúa Chea;02/04/2025;Encuesta propia;4;O wifi funciona muito bem. Voltaremos.
+R0038;463;Pazo do Souto Vello;02/04/2025;Encuesta propia;4;El pazo es precioso. Un entorno espectacular para pasear.
+R0039;347;Pazo do Faro Novo;04/04/2025;Encuesta propia;4;Todo impecable, daba gusto entrar en la habitación.
+R0040;313;Pazo da Lúa Chea;05/04/2025;Encuesta propia;5;Breakfast with local products was wonderful. We will be back.
+R0041;355;Pazo do Solpor;05/04/2025;Encuesta propia;4;O almorzo con produtos da zona é unha marabilla. Voltaremos.
+R0042;455;Pazo do Faro Novo;06/04/2025;Portal ViaxaGal;5;Boa conexión en todo o pazo. En xeral, unha estadía agradable.
+R0043;369;Pazo da Lúa Chea;07/04/2025;Encuesta propia;4;Best breakfast of our trip.
+R0044;5;Pazo da Lúa Chea;08/04/2025;Portal HostelWeb;10;Pequeno-almoço excelente.
+R0045;446;  Pazo do Faro Novo ;08/04/2025;Portal HostelWeb;10;  Un  sitio  ben tranquilo. Voltaremos. 
+R0046;304;Pazo do Faro Novo;10/04/2025;Portal HostelWeb;10;A equipa recebeu-nos como família.
+R0047;486;Pazo da Ribeira Fonda;10/04/2025;Portal HostelWeb;8;Todo limpísimo. Voltaremos.
+R0048;325;Pazo das Camelias Brancas;16/04/2025;Portal ViaxaGal;4;O pequeno-almoço com produtos locais é maravilhoso.
+R0049;384;Pazo do Faro Novo;19/04/2025;Portal ViaxaGal;4;  A  wifi  vai moi ben. 
+R0050;510;Pazo do Faro Novo;19/04/2025;Encuesta propia;4;O persoal tratounos coma na casa.
+R0051;358;Pazo da Ribeira Fonda;21/04/2025;Portal HostelWeb;6;O almorzo foi escaso e o café estaba frío. Chamádeme ao 600 000 000 ou escribídeme a cliente452@example.com.
+R0052;469;Pazo das Camelias Brancas;21/04/2025;Portal ViaxaGal;3;Tardamos cuarenta minutos en hacer la entrada. Un edificio con mucho encanto. Llamadme al 600 000 000 o escribidme a cliente829@example.com.
+R0053;552;Pazo da Lúa Chea;23/04/2025;Encuesta propia;4;  Moi  boa  xente na recepción. En xeral, unha estadía agradable. 
+R0054;412;Pazo das Camelias Brancas;24/04/2025;Portal HostelWeb;10;Boa conexión en todo o pazo. O pazo é precioso.
+R0055;297;PAZO DO SOUTO VELLO;25/04/2025;Encuesta propia;5;Moi boa xente na recepción. O pazo é precioso.
+R0056;15;Pazo do Solpor;26/04/2025;Portal ViaxaGal;5;En general, una estancia agradable. En recepción fueron amabilísimos.
+R0057;305;Pazo do Solpor;27/04/2025;Encuesta propia;4;La ubicación es preciosa, rodeada de naturaleza.
+R0058;319;Pazo do Solpor;27/04/2025;Encuesta propia;5;Overall a pleasant stay. The room was warm and the shower was great.
+R0059;490;pazo da lúa chea;27/04/2025;Encuesta propia;5;  Heating  worked  perfectly. 
+R0060;616;Pazo das Camelias Brancas;30/04/2025;Portal HostelWeb;10;Reception could not have been nicer.
+R0061;633;Pazo da Lúa Chea;30/04/2025;Encuesta propia;5;Voltaremos. O wifi funciona muito bem.
+R0062;144;  Pazo das Camelias Brancas ;01/05/2025;Encuesta propia;4;Un entorno espectacular para pasear.
+R0063;512;pazo da lúa chea;01/05/2025;Portal HostelWeb;8;La habitación estaba calentita y la ducha salía con mucha presión.
+R0064;405;pazo do souto vello;02/05/2025;Encuesta propia;4;Un edificio con moito encanto. O almorzo con produtos da zona é unha marabilla.
+R0065;422;Pazo do Faro Novo;08/05/2025;Encuesta propia;5;Moi boa xente na recepción.
+R0066;593;Pazo do Faro Novo;12/05/2025;Encuesta propia;4;O lugar é precioso, no medio da natureza.
+R0067;608;Pazo do Faro Novo;12/05/2025;Encuesta propia;5;Un edificio con mucho encanto. El personal nos trató como en casa.
+R0068;617;PAZO DO FARO NOVO;13/05/2025;Portal ViaxaGal;5;  Un  sitio  ben tranquilo. 
+R0069;710;  Pazo do Faro Novo ;14/05/2025;Encuesta propia;3;Volveremos. A las nueve ya no quedaba casi nada en el desayuno.
+R0070;526;Pazo da Lúa Chea;17/05/2025;Portal HostelWeb;10;A wifi vai moi ben.
+R0071;728;Pazo do Souto Vello;17/05/2025;Portal HostelWeb;8;La ubicación es preciosa, rodeada de naturaleza.
+R0072;702;Pazo do Faro Novo;18/05/2025;Portal ViaxaGal;5;Best breakfast of our trip.
+R0073;423;Pazo das Camelias Brancas;20/05/2025;Portal HostelWeb;4;En general, una estancia agradable. El desayuno fue escaso y el café estaba frío.
+R0074;565;Pazo da Ribeira Fonda;20/05/2025;Portal HostelWeb;10;The manor house is gorgeous. Reception could not have been nicer.
+R0075;494;Pazo da Lúa Chea;23/05/2025;Portal HostelWeb;6;  El  aparcamiento  queda lejísimos de la entrada. 
+R0076;574;Pazo da Lúa Chea;25/05/2025;Portal HostelWeb;8;The location is beautiful, surrounded by nature.
+R0077;752;pazo do faro novo;25/05/2025;Encuesta propia;5;Un edificio con moito encanto. Unha contorna espectacular.
+R0078;485;Pazo do Faro Novo;26/05/2025;Encuesta propia;5;Um cenário espetacular. Voltaremos.
+R0079;374;Pazo da Ribeira Fonda;27/05/2025;Portal ViaxaGal;4;Un sitio tranquilísimo. Volveremos.
+R0080;758;PAZO DO FARO NOVO;29/05/2025;Encuesta propia;4;  Silêncio  absoluto,  dormimos muito bem. Um edifício com muito encanto. 
+R0081;709;Pazo do Faro Novo;31/05/2025;Portal HostelWeb;6;  The  manor  house is gorgeous. Paper-thin walls, you hear everything. Call me on 600 000 000 or write to cliente222@example.com. 
+R0082;733;PAZO DAS CAMELIAS BRANCAS;31/05/2025;Portal HostelWeb;10;Volveremos. Las filloas del desayuno, inolvidables.
+R0083;822;Pazo do Souto Vello;03/06/2025;Encuesta propia;3;A las nueve ya no quedaba casi nada en el desayuno. Llamadme al 600 000 000 o escribidme a cliente179@example.com.
+R0084;750;Pazo das Camelias Brancas;05/06/2025;Encuesta propia;5;A building full of charm. Good connection all over the place.
+R0085;767;PAZO DA LÚA CHEA;06/06/2025;Portal ViaxaGal;4;Best breakfast of our trip. A building full of charm.
+R0086;715;Pazo das Camelias Brancas;07/06/2025;Portal ViaxaGal;5;  Todo  impecable,  daba gusto entrar en la habitación. 
+R0087;838;Pazo do Souto Vello;07/06/2025;Encuesta propia;4;El pazo es precioso. La habitación estaba calentita y la ducha salía con mucha presión.
+R0088;798;Pazo das Camelias Brancas;08/06/2025;Encuesta propia;2;  Voltaremos.  Havia  pó nas mesinhas. 
+R0089;817;Pazo da Ribeira Fonda;08/06/2025;Portal ViaxaGal;1;Ás nove xa non quedaba case nada.
+R0090;753;PAZO DO SOUTO VELLO;11/06/2025;Portal HostelWeb;10;Silencio absoluto, dormimos como nunca.
+R0091;747;Pazo das Camelias Brancas;13/06/2025;Portal ViaxaGal;5;Voltaremos. Pessoal muito simpático.
+R0092;887;  Pazo da Ribeira Fonda ;15/06/2025;Encuesta propia;5;Everything was spotless. Overall a pleasant stay.
+R0093;875;  Pazo das Camelias Brancas ;17/06/2025;Portal HostelWeb;8;La ubicación es preciosa, rodeada de naturaleza.
+R0094;913;Pazo da Lúa Chea;17/06/2025;Portal HostelWeb;10;Un sitio ben tranquilo.
+R0095;866;Pazo do Faro Novo;18/06/2025;Encuesta propia;4;No geral, uma estadia agradável. Tudo impecável.
+R0096;893;Pazo do Solpor;19/06/2025;Portal HostelWeb;8;  Volveremos.  La  habitación estaba calentita y la ducha salía con mucha presión. 
+R0097;140;pazo da ribeira fonda;20/06/2025;Encuesta propia;5;El pazo es precioso. La ubicación es preciosa, rodeada de naturaleza.
+R0098;925;Pazo do Souto Vello;22/06/2025;Portal ViaxaGal;5;En recepción fueron amabilísimos. Un edificio con mucho encanto.
+R0099;863;Pazo do Solpor;23/06/2025;Encuesta propia;2;Tardamos corenta minutos en facer a entrada.
+R0100;859;Pazo da Ribeira Fonda;26/06/2025;Portal HostelWeb;8;Such a peaceful place. We will be back.
+R0101;1067;  Pazo do Faro Novo ;29/06/2025;Encuesta propia;5;As filloas do almorzo, incribles.
+R0102;1029;Pazo da Lúa Chea;30/06/2025;Portal HostelWeb;10;  Volveremos.  Silencio  absoluto, dormimos como nunca. 
+R0103;457;  Pazo da Lúa Chea ;02/07/2025;Encuesta propia;4;Breakfast with local products was wonderful.
+R0104;1068;pazo das camelias brancas;03/07/2025;Encuesta propia;4;En xeral, unha estadía agradable. O almorzo con produtos da zona é unha marabilla.
+R0105;949;  Pazo da Lúa Chea ;05/07/2025;Portal HostelWeb;8;Unha contorna espectacular. O pazo é precioso.
+R0106;884;Pazo da Ribeira Fonda;06/07/2025;Portal ViaxaGal;5;The staff made us feel at home. A building full of charm.
+R0107;898;Pazo do Faro Novo;06/07/2025;Portal ViaxaGal;5;Un sitio tranquilísimo.
+R0108;1060;  Pazo da Lúa Chea ;08/07/2025;Encuesta propia;5;Voltaremos. Boa conexión en todo o pazo.
+R0109;1098;Pazo do Souto Vello;08/07/2025;Encuesta propia;5;  Un  entorno  espectacular para pasear. 
+R0109;1098;Pazo do Souto Vello;08/07/2025;Encuesta propia;5;  Un  entorno  espectacular para pasear. 
+R0110;958;pazo do solpor;09/07/2025;Portal HostelWeb;10;En general, una estancia agradable. Un sitio tranquilísimo.
+R0111;1004;Pazo do Solpor;09/07/2025;Encuesta propia;4;Todo impecable, daba gusto entrar en la habitación. En general, una estancia agradable.
+R0112;812;Pazo do Solpor;10/07/2025;Portal HostelWeb;8;Un edificio con moito encanto. Silencio total, durmimos de marabilla.
+R0113;855;Pazo da Lúa Chea;10/07/2025;Portal HostelWeb;10;The room was warm and the shower was great.
+R0114;1054;Pazo da Ribeira Fonda;10/07/2025;Portal HostelWeb;10;En recepción fueron amabilísimos.
+R0115;900;Pazo do Solpor;11/07/2025;Portal HostelWeb;8;The staff made us feel at home.
+R0116;1079;PAZO DO SOLPOR;11/07/2025;Encuesta propia;5;Un edificio con moito encanto. O lugar é precioso, no medio da natureza.
+R0117;784;Pazo do Souto Vello;12/07/2025;Encuesta propia;2;Havia pó nas mesinhas. Um edifício com muito encanto.
+R0118;1122;PAZO DO FARO NOVO;13/07/2025;Portal HostelWeb;10;En general, una estancia agradable. Silencio absoluto, dormimos como nunca.
+R0119;1182;PAZO DAS CAMELIAS BRANCAS;13/07/2025;Encuesta propia;5;A limpeza, de dez. Voltaremos.
+R0120;903;Pazo da Lúa Chea;14/07/2025;Portal ViaxaGal;5;En recepción fueron amabilísimos. Un edificio con mucho encanto.
+R0121;1121;Pazo do Solpor;14/07/2025;Portal ViaxaGal;2;It took forty minutes to check in. Overall a pleasant stay.
+R0122;1007;Pazo da Ribeira Fonda;15/07/2025;Encuesta propia;4;O pazo é precioso. As filloas do almorzo, incribles.
+R0123;592;Pazo da Lúa Chea;16/07/2025;Portal HostelWeb;8;O persoal tratounos coma na casa.
+R0124;948;Pazo da Lúa Chea;16/07/2025;Encuesta propia;5;Stunning surroundings for walking.
+R0125;677;Pazo da Lúa Chea;18/07/2025;Encuesta propia;2;  Reception  staff  could not care less. 
+R0126;882;Pazo das Camelias Brancas;19/07/2025;Portal HostelWeb;10;The room was warm and the shower was great. We will be back.
+R0127;1134;Pazo do Solpor;20/07/2025;Portal HostelWeb;4;Às nove já não havia quase nada. Liguem-me para 600 000 000 ou escrevam para cliente329@example.com.
+R0128;1225;PAZO DO SOLPOR;20/07/2025;Portal HostelWeb;6;El wifi se cortaba cada cinco minutos. Un edificio con mucho encanto.
+R0129;932;Pazo do Faro Novo;21/07/2025;Encuesta propia;5;El personal nos trató como en casa. Volveremos.
+R0130;1053;Pazo das Camelias Brancas;21/07/2025;Encuesta propia;5;A wifi vai moi ben.
+R0131;1217;Pazo do Solpor;21/07/2025;Portal ViaxaGal;2;El desayuno fue escaso y el café estaba frío.
+R0132;1051;Pazo da Lúa Chea;22/07/2025;Portal HostelWeb;10;O pequeno-almoço com produtos locais é maravilhoso.
+R0133;1064;Pazo do Solpor;22/07/2025;Encuesta propia;5;En general, una estancia agradable. Buena conexión en todo el pazo.
+R0134;1157;Pazo do Solpor;23/07/2025;Encuesta propia;5;Um sítio muito calmo. O solar é lindo.
+R0135;1241;  Pazo das Camelias Brancas ;23/07/2025;Portal HostelWeb;10;The staff made us feel at home. The manor house is gorgeous.
+R0136;1129;Pazo do Souto Vello;24/07/2025;Portal HostelWeb;8;Pessoal muito simpático.
+R0137;1213;PAZO DAS CAMELIAS BRANCAS;24/07/2025;Portal HostelWeb;8;El pazo es precioso. El desayuno con productos de la zona es una maravilla.
+R0138;1215;Pazo da Ribeira Fonda;24/07/2025;Portal HostelWeb;8;Buena conexión en todo el pazo. El pazo es precioso.
+R0139;1031;pazo do solpor;25/07/2025;Portal ViaxaGal;1;  O  wifi  caía de cinco em cinco minutos. 
+R0140;988;PAZO DO SOLPOR;29/07/2025;Portal ViaxaGal;3;Un edificio con mucho encanto. Imposible conectarse desde la habitación.
+R0141;1180;  Pazo do Faro Novo ;31/07/2025;Encuesta propia;5;Good connection all over the place. A building full of charm.
+R0142;1317;Pazo do Faro Novo;31/07/2025;Encuesta propia;4;El personal nos trató como en casa. El pazo es precioso.
+R0143;1160;Pazo das Camelias Brancas;01/08/2025;Encuesta propia;3;Reception staff could not care less. Call me on 600 000 000 or write to cliente106@example.com.
+R0144;992;Pazo do Solpor;02/08/2025;Portal ViaxaGal;4;  Best  breakfast  of our trip. Overall a pleasant stay. 
+R0145;1078;Pazo da Lúa Chea;03/08/2025;Encuesta propia;4;Un edificio con mucho encanto. Buena conexión en todo el pazo.
+R0146;1108;  Pazo do Solpor ;03/08/2025;Encuesta propia;4;La limpieza, de diez.
+R0147;1296;  Pazo do Souto Vello ;03/08/2025;Portal HostelWeb;10;Silêncio absoluto, dormimos muito bem. No geral, uma estadia agradável.
+R0148;815;PAZO DO SOUTO VELLO;04/08/2025;Portal ViaxaGal;5;O wifi funciona muito bem.
+R0149;1285;Pazo das Camelias Brancas;04/08/2025;Encuesta propia;5;El pazo es precioso. Un sitio tranquilísimo.
+R0150;942;Pazo do Faro Novo;05/08/2025;Portal HostelWeb;8;Calefacción perfecta.
+R0151;1332;Pazo da Lúa Chea;06/08/2025;Portal HostelWeb;6;  Las  paredes  son de papel, se oye todo. Un edificio con mucho encanto. 
+R0152;623;Pazo das Camelias Brancas;07/08/2025;Encuesta propia;3;  A  las  nueve ya no quedaba casi nada en el desayuno. 
+R0153;1044;Pazo do Faro Novo;09/08/2025;Encuesta propia;4;Un sitio ben tranquilo. Un edificio con moito encanto.
+R0154;865;Pazo da Ribeira Fonda;10/08/2025;Encuesta propia;4;O solar é lindo. Aquecimento perfeito.
+R0155;1146;PAZO DO FARO NOVO;12/08/2025;Portal ViaxaGal;5;El desayuno con productos de la zona es una maravilla.
+R0156;1142;Pazo da Lúa Chea;14/08/2025;Portal HostelWeb;8;El personal nos trató como en casa. Un edificio con mucho encanto.
+R0157;1419;Pazo da Ribeira Fonda;14/08/2025;Encuesta propia;4;We will be back. Best breakfast of our trip.
+R0158;770;  Pazo do Souto Vello ;16/08/2025;Portal HostelWeb;2;En recepción nos atendieron con desgana. En general, una estancia agradable. Llamadme al 600 000 000 o escribidme a cliente688@example.com.
+R0159;960;Pazo do Solpor;16/08/2025;Encuesta propia;4;O lugar é precioso, no medio da natureza. En xeral, unha estadía agradable.
+R0160;1101;PAZO DA LÚA CHEA;16/08/2025;Encuesta propia;4;El desayuno con productos de la zona es una maravilla.
+R0161;1246;Pazo das Camelias Brancas;16/08/2025;Portal HostelWeb;6;  El  aparcamiento  queda lejísimos de la entrada. 
+R0162;1382;Pazo da Lúa Chea;17/08/2025;Portal HostelWeb;10;La ubicación es preciosa, rodeada de naturaleza.
+R0162;1382;Pazo da Lúa Chea;17/08/2025;Portal HostelWeb;10;La ubicación es preciosa, rodeada de naturaleza.
+R0163;1230;pazo do solpor;18/08/2025;Encuesta propia;4;Boa conexión en todo o pazo.
+R0164;1288;Pazo do Souto Vello;20/08/2025;Portal HostelWeb;8;The location is beautiful, surrounded by nature.
+R0165;1328;Pazo da Ribeira Fonda;20/08/2025;Encuesta propia;5;  Un  edificio  con mucho encanto. Un entorno espectacular para pasear. 
+R0166;1413;pazo da lúa chea;21/08/2025;Portal HostelWeb;10;Buena conexión en todo el pazo. Un edificio con mucho encanto.
+R0167;1415;Pazo das Camelias Brancas;22/08/2025;Portal HostelWeb;4;The wifi dropped every five minutes. We will be back. Call me on 600 000 000 or write to cliente118@example.com.
+R0168;1456;Pazo da Lúa Chea;22/08/2025;Portal HostelWeb;8;En recepción fueron amabilísimos.
+R0169;1511;Pazo do Faro Novo;22/08/2025;Portal ViaxaGal;4;El pazo es precioso. El desayuno con productos de la zona es una maravilla.
+R0170;1352;Pazo do Solpor;23/08/2025;Portal HostelWeb;10;Boa ligação em todo o lado.
+R0171;1498;Pazo do Solpor;24/08/2025;Portal HostelWeb;10;El desayuno con productos de la zona es una maravilla.
+R0172;1152;Pazo das Camelias Brancas;25/08/2025;Encuesta propia;4;Calefacción perfecta, ni un minuto de frío. Volveremos.
+R0173;860;Pazo do Solpor;26/08/2025;Portal ViaxaGal;3;El baño no estaba limpio al llegar. Un edificio con mucho encanto.
+R0174;1392;Pazo das Camelias Brancas;26/08/2025;Portal HostelWeb;10;A building full of charm. Best breakfast of our trip.
+R0175;1005;Pazo da Lúa Chea;28/08/2025;Encuesta propia;5;Silencio absoluto, dormimos como nunca. El pazo es precioso.
+R0176;1439;Pazo do Faro Novo;28/08/2025;Portal HostelWeb;8;  Total  silence,  we slept like babies. Overall a pleasant stay. 
+R0177;1470;  Pazo das Camelias Brancas ;28/08/2025;Portal HostelWeb;10;El personal nos trató como en casa.
+R0178;1126;Pazo do Faro Novo;29/08/2025;Portal HostelWeb;8;Stunning surroundings for walking.
+R0179;1331;Pazo da Ribeira Fonda;29/08/2025;Encuesta propia;4;  Silencio  absoluto,  dormimos como nunca. 
+R0180;1434;Pazo das Camelias Brancas;29/08/2025;Portal HostelWeb;10;We will be back. Best breakfast of our trip.
+R0180;1434;Pazo das Camelias Brancas;29/08/2025;Portal HostelWeb;10;We will be back. Best breakfast of our trip.
+R0181;1466;  Pazo das Camelias Brancas ;29/08/2025;Encuesta propia;5;  El  personal  nos trató como en casa. 
+R0182;1523;Pazo das Camelias Brancas;30/08/2025;Encuesta propia;1;  O  aparcadoiro  queda lonxe de máis. 
+R0183;1427;Pazo da Ribeira Fonda;31/08/2025;Encuesta propia;5;A equipa recebeu-nos como família.
+R0184;1270;pazo da lúa chea;01/09/2025;Portal ViaxaGal;5;En recepción fueron amabilísimos. Volveremos.
+R0185;1305;Pazo da Lúa Chea;01/09/2025;Encuesta propia;3;En xeral, unha estadía agradable. A wifi cortábase cada pouco.
+R0186;1423;Pazo das Camelias Brancas;01/09/2025;Encuesta propia;4;Un edificio con moito encanto. Moi boa xente na recepción.
+R0187;1512;Pazo do Solpor;02/09/2025;Encuesta propia;5;Un sitio tranquilísimo. Un edificio con mucho encanto.
+R0188;1153;PAZO DA LÚA CHEA;05/09/2025;Portal HostelWeb;4;El aparcamiento queda lejísimos de la entrada. Llamadme al 600 000 000 o escribidme a cliente161@example.com.
+R0188;1153;PAZO DA LÚA CHEA;05/09/2025;Portal HostelWeb;4;El aparcamiento queda lejísimos de la entrada. Llamadme al 600 000 000 o escribidme a cliente161@example.com.
+R0189;1021;pazo do souto vello;06/09/2025;Portal ViaxaGal;4;Pequeno-almoço excelente.
+R0190;1302;  Pazo do Faro Novo ;06/09/2025;Portal HostelWeb;8;La ubicación es preciosa, rodeada de naturaleza.
+R0191;1323;Pazo do Solpor;06/09/2025;Portal HostelWeb;10;La ubicación es preciosa, rodeada de naturaleza.
+R0192;1577;Pazo da Ribeira Fonda;07/09/2025;Encuesta propia;5;Un entorno espectacular para pasear. En general, una estancia agradable.
+R0193;1566;Pazo da Ribeira Fonda;08/09/2025;Encuesta propia;5;  Limpeza  nota  dez. 
+R0194;1612;Pazo da Ribeira Fonda;09/09/2025;Encuesta propia;4;O wifi funciona muito bem.
+R0195;1528;  Pazo da Ribeira Fonda ;12/09/2025;Encuesta propia;5;We will be back. The room was warm and the shower was great.
+R0196;1109;Pazo do Souto Vello;13/09/2025;Encuesta propia;3;Un edificio con moito encanto. Tardamos corenta minutos en facer a entrada. Chamádeme ao 600 000 000 ou escribídeme a cliente137@example.com.
+R0197;1433;pazo das camelias brancas;14/09/2025;Portal HostelWeb;6;Un edificio con mucho encanto. En recepción nos atendieron con desgana.
+R0198;1286;Pazo do Souto Vello;15/09/2025;Encuesta propia;5;The manor house is gorgeous. Breakfast with local products was wonderful.
+R0199;1445;PAZO DO FARO NOVO;15/09/2025;Portal HostelWeb;8;  Pequeno-almoço  excelente. 
+R0200;1485;PAZO DAS CAMELIAS BRANCAS;17/09/2025;Portal ViaxaGal;5;  Good  connection  all over the place. 
+R0201;1359;  Pazo da Lúa Chea ;18/09/2025;Portal ViaxaGal;4;  A  equipa  recebeu-nos como família. 
+R0202;1636;Pazo das Camelias Brancas;18/09/2025;Portal ViaxaGal;5;Voltaremos. Pequeno-almoço excelente.
+R0203;1538;Pazo do Faro Novo;21/09/2025;Encuesta propia;1;A las nueve ya no quedaba casi nada en el desayuno.
+R0204;1366;  Pazo do Faro Novo ;22/09/2025;Encuesta propia;5;El desayuno con productos de la zona es una maravilla.
+R0205;1637;Pazo da Ribeira Fonda;22/09/2025;Portal ViaxaGal;4;Volveremos. Un entorno espectacular para pasear.
+R0206;1596;Pazo da Lúa Chea;23/09/2025;Portal ViaxaGal;4;La ubicación es preciosa, rodeada de naturaleza. En general, una estancia agradable.
+R0207;1662;Pazo da Lúa Chea;24/09/2025;Portal HostelWeb;10;En xeral, unha estadía agradable. O lugar é precioso, no medio da natureza.
+R0208;1572;Pazo da Lúa Chea;04/10/2025;Encuesta propia;2;Está mal sinalizado e custa chegar.
+R0209;1725;  Pazo das Camelias Brancas ;04/10/2025;Encuesta propia;5;Silencio absoluto, dormimos como nunca.
+R0210;1692;Pazo da Lúa Chea;05/10/2025;Encuesta propia;5;  Voltaremos.  Um  cenário espetacular. 
+R0211;1590;pazo do souto vello;06/10/2025;Encuesta propia;5;La habitación estaba calentita y la ducha salía con mucha presión. En general, una estancia agradable.
+R0212;1608;Pazo das Camelias Brancas;07/10/2025;Portal HostelWeb;10;La habitación estaba calentita y la ducha salía con mucha presión.
+R0212;1608;Pazo das Camelias Brancas;07/10/2025;Portal HostelWeb;10;La habitación estaba calentita y la ducha salía con mucha presión.
+R0213;1155;  Pazo do Solpor ;08/10/2025;Portal ViaxaGal;4;A building full of charm. Breakfast with local products was wonderful.
+R0214;1688;Pazo do Faro Novo;09/10/2025;Encuesta propia;5;Tudo impecável. Voltaremos.
+R0215;1778;Pazo do Faro Novo;14/10/2025;Portal HostelWeb;8;O solar é lindo. O pequeno-almoço com produtos locais é maravilhoso.
+R0216;1592;Pazo das Camelias Brancas;16/10/2025;Encuesta propia;5;A equipa recebeu-nos como família.
+R0217;1745;Pazo do Solpor;16/10/2025;Portal HostelWeb;8;O wifi funciona muito bem.
+R0218;1852;  Pazo da Lúa Chea ;18/10/2025;Portal HostelWeb;4;Fomos atendidos com má vontade. No geral, uma estadia agradável.
+R0219;1854;pazo da ribeira fonda;18/10/2025;Portal ViaxaGal;4;La ubicación es preciosa, rodeada de naturaleza.
+R0220;1743;PAZO DO SOLPOR;20/10/2025;Encuesta propia;5;Silêncio absoluto, dormimos muito bem.
+R0221;1683;Pazo do Faro Novo;22/10/2025;Encuesta propia;5;El personal nos trató como en casa.
+R0222;1782;Pazo das Camelias Brancas;23/10/2025;Encuesta propia;4;O pequeno-almoço com produtos locais é maravilhoso. Voltaremos.
+R0223;1762;Pazo do Faro Novo;26/10/2025;Portal HostelWeb;8;El desayuno con productos de la zona es una maravilla.
+R0224;1856;Pazo da Ribeira Fonda;26/10/2025;Encuesta propia;5;Voltaremos. O cuarto estaba quentiño e a ducha ía de marabilla.
+R0224;1856;Pazo da Ribeira Fonda;26/10/2025;Encuesta propia;5;Voltaremos. O cuarto estaba quentiño e a ducha ía de marabilla.
+R0225;1881;Pazo das Camelias Brancas;27/10/2025;Portal HostelWeb;10;En recepción fueron amabilísimos.
+R0226;1908;  Pazo da Lúa Chea ;27/10/2025;Portal ViaxaGal;4;Unha contorna espectacular. Voltaremos.
+R0227;1879;Pazo da Ribeira Fonda;01/11/2025;Encuesta propia;4;Volveremos. Buena conexión en todo el pazo.
+R0228;1827;Pazo do Faro Novo;02/11/2025;Portal ViaxaGal;2;Las paredes son de papel, se oye todo. Volveremos.
+R0229;1877;Pazo do Souto Vello;02/11/2025;Encuesta propia;4;  The  staff  made us feel at home. Overall a pleasant stay. 
+R0230;1923;Pazo do Faro Novo;03/11/2025;Encuesta propia;5;  Unha  contorna  espectacular. O pazo é precioso. 
+R0231;1722;Pazo da Ribeira Fonda;04/11/2025;Portal ViaxaGal;4;As filloas do almorzo, incribles. O pazo é precioso.
+R0232;1855;Pazo das Camelias Brancas;05/11/2025;Portal HostelWeb;8;The staff made us feel at home.
+R0233;1833;Pazo do Faro Novo;09/11/2025;Encuesta propia;5;Pequeno-almoço excelente. Um edifício com muito encanto.
+R0234;1902;Pazo do Souto Vello;14/11/2025;Encuesta propia;5;El personal nos trató como en casa. Volveremos.
+R0235;1956;PAZO DO SOLPOR;14/11/2025;Portal ViaxaGal;4;The staff made us feel at home.
+R0236;1942;pazo do solpor;17/11/2025;Encuesta propia;4;O almorzo con produtos da zona é unha marabilla.
+R0237;1960;Pazo da Lúa Chea;18/11/2025;Portal ViaxaGal;1;  En  general,  una estancia agradable. El radiador de la habitación estaba helado y nadie lo arregló. 
+R0238;1965;Pazo da Lúa Chea;18/11/2025;Encuesta propia;5;La ubicación es preciosa, rodeada de naturaleza. El pazo es precioso.
+R0239;1910;Pazo do Solpor;21/11/2025;Portal ViaxaGal;2;  Tardamos  cuarenta  minutos en hacer la entrada. 
+R0240;1831;Pazo do Faro Novo;23/11/2025;Encuesta propia;4;  En  recepción  fueron amabilísimos. 
+R0241;1989;Pazo da Lúa Chea;25/11/2025;Encuesta propia;4;We will be back. Breakfast with local products was wonderful.
+R0242;1997;  Pazo das Camelias Brancas ;25/11/2025;Portal HostelWeb;10;Limpeza nota dez.
+R0243;1878;Pazo da Lúa Chea;27/11/2025;Portal HostelWeb;8;Everything was spotless.
+R0244;1868;Pazo do Souto Vello;30/11/2025;Encuesta propia;5;  Todo  impecable,  daba gusto entrar en la habitación. Un edificio con mucho encanto. 
+R0245;1886;Pazo da Ribeira Fonda;30/11/2025;Encuesta propia;5;Un edificio con mucho encanto. Un entorno espectacular para pasear.
+R0246;1933;Pazo das Camelias Brancas;30/11/2025;Encuesta propia;2;Fomos atendidos com má vontade.
+R0247;1994;PAZO DO SOLPOR;30/11/2025;Encuesta propia;4;  La  ubicación  es preciosa, rodeada de naturaleza. 
+R0248;2035;pazo do souto vello;08/12/2025;Portal ViaxaGal;1;El pazo es precioso. Hubo ruido de una boda hasta las tres.
+R0249;2014;  Pazo da Lúa Chea ;11/12/2025;Encuesta propia;3;Demorámos quarenta minutos a fazer o check-in. No geral, uma estadia agradável.
+R0250;2013;Pazo das Camelias Brancas;13/12/2025;Portal ViaxaGal;4;Las filloas del desayuno, inolvidables.
+R0251;1987;Pazo das Camelias Brancas;14/12/2025;Encuesta propia;3;El wifi se cortaba cada cinco minutos. Un edificio con mucho encanto.
+R0252;1907;Pazo da Lúa Chea;15/12/2025;Portal HostelWeb;4;El pazo es precioso. Hubo ruido de una boda hasta las tres.
+R0253;2051;Pazo da Lúa Chea;15/12/2025;Encuesta propia;5;Total silence, we slept like babies. The manor house is gorgeous.
+R0254;1986;Pazo do Solpor;18/12/2025;Encuesta propia;5;The wifi was fast enough to work.
+R0255;1864;Pazo da Lúa Chea;19/12/2025;Encuesta propia;5;El desayuno con productos de la zona es una maravilla. Volveremos.
+R0256;2020;Pazo do Faro Novo;20/12/2025;Portal HostelWeb;10;El desayuno con productos de la zona es una maravilla.
+R0257;2065;  Pazo do Faro Novo ;23/12/2025;Encuesta propia;5;O pequeno-almoço com produtos locais é maravilhoso.
+R0258;2047;Pazo do Faro Novo;24/12/2025;Encuesta propia;4;Volveremos. En recepción fueron amabilísimos.
+R0259;1795;Pazo da Lúa Chea;26/12/2025;Encuesta propia;5;  Volveremos.  En  recepción fueron amabilísimos. 
+R0260;1917;Pazo da Ribeira Fonda;29/12/2025;Encuesta propia;3;Imposible conectarse desde o cuarto.
+R0261;2066;PAZO DAS CAMELIAS BRANCAS;29/12/2025;Portal ViaxaGal;1;  O  pazo  é precioso. O aparcadoiro queda lonxe de máis. 
+R0262;1860;PAZO DA LÚA CHEA;01/01/2026;Encuesta propia;5;Todo impecable, daba gusto entrar en la habitación.
+R0263;2080;Pazo do Solpor;05/01/2026;Encuesta propia;5;Silencio absoluto, dormimos como nunca.
+R0264;2064;pazo da ribeira fonda;08/01/2026;Portal HostelWeb;8;  El  wifi  va de maravilla, pude teletrabajar. Volveremos. 
+R0265;2095;PAZO DO SOLPOR;08/01/2026;Portal HostelWeb;8;Un sitio tranquilísimo.
+R0266;2106;Pazo das Camelias Brancas;10/01/2026;Encuesta propia;4;O wifi funciona muito bem.
+R0267;1863;Pazo das Camelias Brancas;11/01/2026;Encuesta propia;2;Está mal sinalizado e é difícil chegar.
+R0268;1924;Pazo do Solpor;13/01/2026;Portal HostelWeb;8;O lugar é precioso, no medio da natureza.
+R0269;2082;Pazo do Faro Novo;14/01/2026;Encuesta propia;1;Breakfast was poor and the coffee was cold.
+R0270;2008;pazo do solpor;17/01/2026;Encuesta propia;5;O lugar é precioso, no medio da natureza.
+R0271;2150;Pazo das Camelias Brancas;21/01/2026;Encuesta propia;4;El personal nos trató como en casa. En general, una estancia agradable.
+R0272;2114;Pazo da Lúa Chea;24/01/2026;Portal ViaxaGal;4;Unha contorna espectacular.
+R0273;1904;Pazo da Lúa Chea;25/01/2026;Encuesta propia;5;La limpieza, de diez. El pazo es precioso.
+R0274;2124;Pazo do Solpor;02/02/2026;Portal ViaxaGal;5;A wifi vai moi ben.
+R0275;2182;pazo do souto vello;02/02/2026;Encuesta propia;5;Heating worked perfectly. Overall a pleasant stay.
+R0276;2206;  Pazo da Lúa Chea ;04/02/2026;Portal HostelWeb;10;El pazo es precioso. Un entorno espectacular para pasear.
+R0277;2180;Pazo da Lúa Chea;11/02/2026;Portal ViaxaGal;5;El desayuno con productos de la zona es una maravilla. Un edificio con mucho encanto.
+R0278;2056;pazo do faro novo;14/02/2026;Portal HostelWeb;8;Voltaremos. Pessoal muito simpático.
+R0279;2171;Pazo da Lúa Chea;15/02/2026;Portal HostelWeb;10;El pazo es precioso. La limpieza, de diez.
+R0280;2188;Pazo do Souto Vello;15/02/2026;Portal HostelWeb;6;Volveremos. Las paredes son de papel, se oye todo. Llamadme al 600 000 000 o escribidme a cliente864@example.com.
+R0281;2194;pazo do souto vello;17/02/2026;Portal HostelWeb;10;  O  pazo  é precioso. Moi boa xente na recepción. 
+R0282;2184;Pazo das Camelias Brancas;19/02/2026;Portal HostelWeb;4;O pequeno-almoço era fraco e o café estava frio.
+R0283;2277;pazo do faro novo;21/02/2026;Portal HostelWeb;8;Silencio absoluto, dormimos como nunca. El pazo es precioso.
+R0284;2129;Pazo da Lúa Chea;22/02/2026;Portal HostelWeb;8;O cuarto estaba quentiño e a ducha ía de marabilla. Un edificio con moito encanto.
+R0285;2164;PAZO DO FARO NOVO;22/02/2026;Encuesta propia;5;En xeral, unha estadía agradable. Unha contorna espectacular.
+R0286;2094;Pazo do Souto Vello;23/02/2026;Portal HostelWeb;10;El personal nos trató como en casa.
+R0287;1905;Pazo da Lúa Chea;27/02/2026;Encuesta propia;4;  O  pazo  é precioso. Moi boa xente na recepción. 
+R0288;2126;pazo do solpor;01/03/2026;Portal HostelWeb;8;Las filloas del desayuno, inolvidables. Un edificio con mucho encanto.
+R0289;2261;  Pazo do Souto Vello ;01/03/2026;Portal ViaxaGal;2;A las nueve ya no quedaba casi nada en el desayuno. Un edificio con mucho encanto.
+R0290;2177;pazo da lúa chea;02/03/2026;Portal HostelWeb;8;Silêncio absoluto, dormimos muito bem.
+R0291;2241;PAZO DA RIBEIRA FONDA;02/03/2026;Portal HostelWeb;10;En general, una estancia agradable. En recepción fueron amabilísimos.
+R0292;2214;Pazo do Solpor;03/03/2026;Encuesta propia;5;O almorzo con produtos da zona é unha marabilla.
+R0293;2313;Pazo do Souto Vello;05/03/2026;Encuesta propia;4;El personal nos trató como en casa.
+R0294;2244;PAZO DO SOLPOR;06/03/2026;Portal ViaxaGal;5;  En  general,  una estancia agradable. El personal nos trató como en casa. 
+R0295;2046;Pazo da Ribeira Fonda;08/03/2026;Encuesta propia;4;En recepción fueron amabilísimos.
+R0296;1970;PAZO DA LÚA CHEA;15/03/2026;Encuesta propia;5;La ubicación es preciosa, rodeada de naturaleza.
+R0297;2352;Pazo da Lúa Chea;15/03/2026;Portal HostelWeb;10;The manor house is gorgeous. Such a peaceful place.
+R0298;2340;Pazo da Ribeira Fonda;18/03/2026;Portal HostelWeb;10;Voltaremos. As filloas do almorzo, incribles.
+R0299;2330;Pazo do Souto Vello;19/03/2026;Encuesta propia;5;Un sitio tranquilísimo.
+R0300;2314;Pazo do Souto Vello;21/03/2026;Encuesta propia;4;Pequeno-almoço excelente. Voltaremos.
+R0301;2348;Pazo da Lúa Chea;23/03/2026;Portal ViaxaGal;5;We will be back. Total silence, we slept like babies.
+R0302;2407;Pazo da Ribeira Fonda;23/03/2026;Encuesta propia;5;As filloas do almorzo, incribles.
+R0303;2290;Pazo do Faro Novo;25/03/2026;Portal HostelWeb;8;Um edifício com muito encanto. Boa ligação em todo o lado.
+R0304;2399;Pazo do Faro Novo;25/03/2026;Portal ViaxaGal;4;El pazo es precioso. El wifi va de maravilla, pude teletrabajar.
+R0305;2251;pazo das camelias brancas;01/04/2026;Portal ViaxaGal;3;Ás nove xa non quedaba case nada. Chamádeme ao 600 000 000 ou escribídeme a cliente659@example.com.
+R0306;2255;  Pazo do Solpor ;01/04/2026;Portal HostelWeb;8;Limpeza nota dez.
+R0307;2419;Pazo do Faro Novo;01/04/2026;Portal HostelWeb;8;Tudo impecável.
+R0308;2439;Pazo da Lúa Chea;03/04/2026;Portal HostelWeb;10;Boa conexión en todo o pazo.
+R0309;2331;Pazo do Solpor;04/04/2026;Portal HostelWeb;8;A equipa recebeu-nos como família.
+R0310;2337;Pazo das Camelias Brancas;04/04/2026;Portal ViaxaGal;5;Volveremos. La limpieza, de diez.
+R0311;2351;Pazo do Faro Novo;05/04/2026;Encuesta propia;4;  Todo  impecable,  daba gusto entrar en la habitación. 
+R0312;2268;Pazo do Faro Novo;06/04/2026;Portal HostelWeb;8;O lugar é precioso, no medio da natureza.
+R0313;2372;Pazo do Solpor;07/04/2026;Encuesta propia;5;Un edificio con mucho encanto. Un entorno espectacular para pasear.
+R0314;2479;pazo do faro novo;10/04/2026;Portal ViaxaGal;2;El baño no estaba limpio al llegar.
+R0315;2501;Pazo da Lúa Chea;12/04/2026;Encuesta propia;5;Moi boa xente na recepción. En xeral, unha estadía agradable.
+R0316;2457;Pazo das Camelias Brancas;16/04/2026;Encuesta propia;3;El pazo es precioso. El aparcamiento queda lejísimos de la entrada.
+R0317;2344;Pazo do Solpor;18/04/2026;Encuesta propia;5;Volveremos. Un sitio tranquilísimo.
+R0318;2437;Pazo da Lúa Chea;18/04/2026;Portal HostelWeb;10;Heating worked perfectly.
+R0319;2453;Pazo do Solpor;18/04/2026;Portal HostelWeb;10;We will be back. Best breakfast of our trip.
+R0320;2347;Pazo do Solpor;19/04/2026;Encuesta propia;3;Houve barulho de um casamento até às três. No geral, uma estadia agradável.
+R0321;2516;Pazo das Camelias Brancas;20/04/2026;Encuesta propia;3;Un edificio con mucho encanto. Las paredes son de papel, se oye todo.
+R0322;2432;Pazo do Solpor;23/04/2026;Portal HostelWeb;10;Um edifício com muito encanto. Pessoal muito simpático.
+R0323;2534;Pazo do Faro Novo;23/04/2026;Encuesta propia;5;Cleaning was top notch. The manor house is gorgeous.
+R0324;2392;Pazo das Camelias Brancas;25/04/2026;Encuesta propia;3;Havia pó nas mesinhas.
+R0325;2550;Pazo das Camelias Brancas;26/04/2026;Portal HostelWeb;10;Pessoal muito simpático. No geral, uma estadia agradável.
+R0326;2375;Pazo do Solpor;29/04/2026;Encuesta propia;5;Un edificio con mucho encanto. La habitación estaba calentita y la ducha salía con mucha presión.
+R0327;2503;Pazo do Faro Novo;29/04/2026;Encuesta propia;5;Stunning surroundings for walking.
+R0328;2548;Pazo da Lúa Chea;29/04/2026;Encuesta propia;4;A localização é linda, no meio da natureza.
+R0329;2465;Pazo do Faro Novo;01/05/2026;Portal HostelWeb;8;La habitación estaba calentita y la ducha salía con mucha presión.
+R0330;2554;Pazo do Faro Novo;01/05/2026;Encuesta propia;5;Todo impecable, daba gusto entrar en la habitación.
+R0331;2559;  Pazo do Souto Vello ;03/05/2026;Portal HostelWeb;6;As paredes son de papel, óese todo.
+R0332;2639;Pazo do Faro Novo;03/05/2026;Portal ViaxaGal;4;Un sitio ben tranquilo.
+R0333;2535;Pazo da Ribeira Fonda;05/05/2026;Portal HostelWeb;10;Un entorno espectacular para pasear.
+R0334;2388;Pazo do Faro Novo;06/05/2026;Encuesta propia;2;El wifi se cortaba cada cinco minutos. El pazo es precioso. Llamadme al 600 000 000 o escribidme a cliente829@example.com.
+R0335;2515;  Pazo das Camelias Brancas ;07/05/2026;Portal HostelWeb;4;O solar é lindo. O pequeno-almoço era fraco e o café estava frio.
+R0336;2384;Pazo do Faro Novo;10/05/2026;Portal HostelWeb;10;The wifi was fast enough to work. A building full of charm.
+R0337;2578;Pazo da Lúa Chea;10/05/2026;Encuesta propia;4;  En  recepción  fueron amabilísimos. 
+R0338;2545;  Pazo do Faro Novo ;11/05/2026;Portal ViaxaGal;2;Fomos atendidos com má vontade. O solar é lindo. Liguem-me para 600 000 000 ou escrevam para cliente703@example.com.
+R0339;2599;Pazo da Lúa Chea;11/05/2026;Portal HostelWeb;8;  No  geral,  uma estadia agradável. Um cenário espetacular. 
+R0340;2604;pazo da lúa chea;11/05/2026;Encuesta propia;5;A equipa recebeu-nos como família.
+R0341;2510;PAZO DAS CAMELIAS BRANCAS;12/05/2026;Encuesta propia;1;Las paredes son de papel, se oye todo.
+R0342;2373;Pazo da Lúa Chea;14/05/2026;Portal HostelWeb;4;A las nueve ya no quedaba casi nada en el desayuno.
+R0343;2667;pazo do faro novo;14/05/2026;Portal HostelWeb;10;El desayuno con productos de la zona es una maravilla. Volveremos.
+R0343;2667;pazo do faro novo;14/05/2026;Portal HostelWeb;10;El desayuno con productos de la zona es una maravilla. Volveremos.
+R0344;2698;  Pazo do Solpor ;15/05/2026;Encuesta propia;5;Un edificio con moito encanto. O persoal tratounos coma na casa.
+R0345;2558;pazo da lúa chea;21/05/2026;Encuesta propia;5;  The  manor  house is gorgeous. The location is beautiful, surrounded by nature. 
+R0346;2499;PAZO DAS CAMELIAS BRANCAS;22/05/2026;Portal HostelWeb;10;Voltaremos. Pequeno-almoço excelente.
+R0347;2381;pazo das camelias brancas;23/05/2026;Encuesta propia;5;Overall a pleasant stay. Such a peaceful place.
+R0348;2569;pazo do solpor;23/05/2026;Encuesta propia;4;Un edificio con moito encanto. O persoal tratounos coma na casa.
+R0349;2653;Pazo da Lúa Chea;23/05/2026;Portal ViaxaGal;4;A equipa recebeu-nos como família. Voltaremos.
+R0350;2660;PAZO DO FARO NOVO;23/05/2026;Portal HostelWeb;8;A wifi vai moi ben.
+R0351;2649;PAZO DO SOLPOR;24/05/2026;Encuesta propia;5;  Las  filloas  del desayuno, inolvidables. 
+R0352;2691;pazo da lúa chea;24/05/2026;Portal HostelWeb;10;Unha contorna espectacular.
+R0353;2573;Pazo do Souto Vello;25/05/2026;Portal HostelWeb;6;Impossible to connect from the room.
+R0354;2509;Pazo do Souto Vello;28/05/2026;Encuesta propia;5;O cuarto estaba quentiño e a ducha ía de marabilla.
+R0355;2634;Pazo das Camelias Brancas;29/05/2026;Encuesta propia;4;Todo limpísimo. Voltaremos.
+R0356;2800;Pazo da Ribeira Fonda;01/06/2026;Encuesta propia;1;Un edificio con moito encanto. O almorzo foi escaso e o café estaba frío.
+R0357;2756;  Pazo das Camelias Brancas ;03/06/2026;Portal HostelWeb;8;En xeral, unha estadía agradable. O almorzo con produtos da zona é unha marabilla.
+R0358;2473;Pazo do Faro Novo;05/06/2026;Portal HostelWeb;10;El personal nos trató como en casa. Un edificio con mucho encanto.
+R0359;2572;Pazo do Solpor;06/06/2026;Encuesta propia;4;Silencio absoluto, dormimos como nunca.
+R0360;2583;  Pazo do Solpor ;08/06/2026;Encuesta propia;5;Todo limpísimo. Un edificio con moito encanto.
+R0361;2862;Pazo da Ribeira Fonda;09/06/2026;Portal ViaxaGal;5;Overall a pleasant stay. Reception could not have been nicer.
+R0362;2700;pazo da ribeira fonda;10/06/2026;Portal HostelWeb;6;Un edificio con mucho encanto. El aparcamiento queda lejísimos de la entrada.
+R0363;2737;Pazo da Ribeira Fonda;10/06/2026;Portal HostelWeb;8;The manor house is gorgeous. Total silence, we slept like babies.
+R0364;2233;Pazo da Lúa Chea;12/06/2026;Encuesta propia;5;Silencio absoluto, dormimos como nunca.
+R0365;2842;Pazo da Lúa Chea;13/06/2026;Portal HostelWeb;10;El personal nos trató como en casa.
+R0366;2617;Pazo das Camelias Brancas;15/06/2026;Encuesta propia;3;Paper-thin walls, you hear everything.
+R0367;2791;Pazo da Lúa Chea;16/06/2026;Portal ViaxaGal;4;El pazo es precioso. El desayuno con productos de la zona es una maravilla.
+R0368;2571;Pazo do Souto Vello;17/06/2026;Portal ViaxaGal;5;O solar é lindo. Limpeza nota dez.
+R0368;2571;Pazo do Souto Vello;17/06/2026;Portal ViaxaGal;5;O solar é lindo. Limpeza nota dez.
+R0369;2597;Pazo do Faro Novo;17/06/2026;Encuesta propia;5;  A  building  full of charm. Reception could not have been nicer. 
+R0370;2967;Pazo das Camelias Brancas;17/06/2026;Encuesta propia;5;A limpeza, de dez. Voltaremos.
+R0371;2710;Pazo da Lúa Chea;18/06/2026;Encuesta propia;4;Todo impecable, daba gusto entrar en la habitación.
+R0372;2715;Pazo das Camelias Brancas;18/06/2026;Encuesta propia;4;Un entorno espectacular para pasear. En general, una estancia agradable.
+R0373;2971;PAZO DA LÚA CHEA;19/06/2026;Encuesta propia;5;Un entorno espectacular para pasear.
+R0374;2757;Pazo da Lúa Chea;20/06/2026;Portal ViaxaGal;5;Voltaremos. O almorzo con produtos da zona é unha marabilla.
+R0375;2907;Pazo do Solpor;23/06/2026;Encuesta propia;5;As filloas do almorzo, incribles.
+R0376;2934;  Pazo da Ribeira Fonda ;23/06/2026;Portal ViaxaGal;2;Poorly signposted and hard to find.
+R0377;2413;Pazo das Camelias Brancas;24/06/2026;Portal HostelWeb;10;Todo impecable, daba gusto entrar en la habitación. En general, una estancia agradable.
+R0378;2905;Pazo do Souto Vello;26/06/2026;Encuesta propia;2;En general, una estancia agradable. El baño no estaba limpio al llegar.
+R0379;2983;Pazo da Lúa Chea;29/06/2026;Portal ViaxaGal;2;  El  desayuno  fue escaso y el café estaba frío. El pazo es precioso. 
+R0379;2983;Pazo da Lúa Chea;29/06/2026;Portal ViaxaGal;2;  El  desayuno  fue escaso y el café estaba frío. El pazo es precioso. 
+R0380;2984;Pazo do Faro Novo;29/06/2026;Encuesta propia;5;El pazo es precioso. Todo impecable, daba gusto entrar en la habitación.
+R0381;3081;Pazo das Camelias Brancas;29/06/2026;Encuesta propia;1;Um edifício com muito encanto. O wifi caía de cinco em cinco minutos.
+R0382;2975;Pazo das Camelias Brancas;30/06/2026;Portal ViaxaGal;5;A building full of charm. Cleaning was top notch.
+R0383;3031;pazo do solpor;02/07/2026;Portal ViaxaGal;4;O cuarto estaba quentiño e a ducha ía de marabilla.
+R0384;2976;  Pazo do Solpor ;04/07/2026;Encuesta propia;5;El personal nos trató como en casa.
+R0385;2898;  Pazo da Lúa Chea ;06/07/2026;Portal ViaxaGal;5;Todo impecable, daba gusto entrar en la habitación.
+R0386;3062;Pazo da Lúa Chea;07/07/2026;Encuesta propia;2;O almorzo foi escaso e o café estaba frío.
+R0387;2941;Pazo da Lúa Chea;08/07/2026;Encuesta propia;5;Un edificio con moito encanto. O almorzo con produtos da zona é unha marabilla.
+R0388;2963;Pazo das Camelias Brancas;08/07/2026;Portal HostelWeb;8;Un edificio con moito encanto. Boa conexión en todo o pazo.
+R0389;3019;Pazo do Souto Vello;08/07/2026;Portal HostelWeb;10;Pequeno-almoço excelente.
+R0390;2874;Pazo da Lúa Chea;10/07/2026;Portal HostelWeb;10;El personal nos trató como en casa. Un edificio con mucho encanto.
+R0391;3077;  Pazo do Solpor ;10/07/2026;Encuesta propia;4;En xeral, unha estadía agradable. Todo limpísimo.
+R0392;3150;Pazo das Camelias Brancas;10/07/2026;Encuesta propia;5;Silencio total, durmimos de marabilla.
+R0393;2997;Pazo do Faro Novo;11/07/2026;Encuesta propia;4;  El  desayuno  con productos de la zona es una maravilla. 
+R0394;3057;Pazo das Camelias Brancas;11/07/2026;Encuesta propia;5;La limpieza, de diez.
+R0395;3069;Pazo das Camelias Brancas;11/07/2026;Portal HostelWeb;4;Breakfast was poor and the coffee was cold.
+R0396;3205;Pazo da Lúa Chea;11/07/2026;Encuesta propia;4;  Breakfast  with  local products was wonderful. 
+R0397;3103;Pazo do Souto Vello;12/07/2026;Portal ViaxaGal;5;Breakfast with local products was wonderful.
+R0398;3116;Pazo do Faro Novo;12/07/2026;Portal HostelWeb;4;No geral, uma estadia agradável. O wifi caía de cinco em cinco minutos.
+R0399;3168;Pazo do Souto Vello;13/07/2026;Encuesta propia;4;Overall a pleasant stay. Best breakfast of our trip.
+R0400;3124;PAZO DA LÚA CHEA;14/07/2026;Portal ViaxaGal;1;El radiador de la habitación estaba helado y nadie lo arregló.
+R0401;3134;Pazo da Ribeira Fonda;14/07/2026;Encuesta propia;4;  En  xeral,  unha estadía agradable. Unha contorna espectacular. 
+R0402;3192;PAZO DO SOUTO VELLO;14/07/2026;Portal ViaxaGal;5;No geral, uma estadia agradável. Pessoal muito simpático.
+R0403;3089;Pazo do Faro Novo;20/07/2026;Portal ViaxaGal;5;El pazo es precioso. La habitación estaba calentita y la ducha salía con mucha presión.
+R0404;3162;Pazo do Faro Novo;20/07/2026;Encuesta propia;3;Paper-thin walls, you hear everything. The manor house is gorgeous. Call me on 600 000 000 or write to cliente557@example.com.
+R0405;2211;Pazo da Lúa Chea;21/07/2026;Portal HostelWeb;4;The manor house is gorgeous. There was noise from a wedding until three. Call me on 600 000 000 or write to cliente248@example.com.
+R0406;2959;PAZO DA LÚA CHEA;21/07/2026;Encuesta propia;4;El personal nos trató como en casa. El pazo es precioso.
+R0407;3309;Pazo do Faro Novo;22/07/2026;Portal ViaxaGal;4;En general, una estancia agradable. Las filloas del desayuno, inolvidables.
+R0408;3271;Pazo da Lúa Chea;23/07/2026;Portal ViaxaGal;5;Calefacción perfecta. Un edificio con moito encanto.
+R0409;2919;Pazo da Ribeira Fonda;24/07/2026;Portal HostelWeb;4;En recepción nos atendieron con desgana. En general, una estancia agradable.
+R0410;3173;  Pazo do Faro Novo ;25/07/2026;Portal HostelWeb;10;Buena conexión en todo el pazo.
+R0410;3173;  Pazo do Faro Novo ;25/07/2026;Portal HostelWeb;10;Buena conexión en todo el pazo.
+R0411;2912;Pazo do Solpor;26/07/2026;Encuesta propia;3;En recepción nos atendieron con desgana.
+R0412;3110;Pazo da Lúa Chea;26/07/2026;Portal ViaxaGal;4;Volveremos. La limpieza, de diez.
+R0413;3283;Pazo da Ribeira Fonda;26/07/2026;Encuesta propia;5;No geral, uma estadia agradável. A localização é linda, no meio da natureza.
+R0414;2819;Pazo do Solpor;28/07/2026;Portal HostelWeb;8;Las filloas del desayuno, inolvidables.
+R0415;2960;pazo do faro novo;28/07/2026;Encuesta propia;2;There was noise from a wedding until three.
+R0416;2746;  Pazo do Faro Novo ;29/07/2026;Encuesta propia;5;Todo impecable, daba gusto entrar en la habitación. El pazo es precioso.
+R0417;3286;Pazo do Solpor;30/07/2026;Encuesta propia;4;  El  pazo  es precioso. Buena conexión en todo el pazo. 
+R0418;3170;Pazo das Camelias Brancas;02/08/2026;Portal ViaxaGal;5;Tudo impecável.
+R0419;3312;PAZO DO SOUTO VELLO;02/08/2026;Encuesta propia;5;  Silencio  absoluto,  dormimos como nunca. 
+R0420;3146;PAZO DA LÚA CHEA;03/08/2026;Encuesta propia;5;A building full of charm. Best breakfast of our trip.
+R0421;3328;PAZO DA LÚA CHEA;03/08/2026;Portal ViaxaGal;5;El personal nos trató como en casa.
+R0422;3362;Pazo das Camelias Brancas;04/08/2026;Portal HostelWeb;8;Cleaning was top notch.
+R0423;2936;Pazo do Solpor;05/08/2026;Portal ViaxaGal;4;El pazo es precioso. Un sitio tranquilísimo.
+R0424;3241;pazo da ribeira fonda;05/08/2026;Portal HostelWeb;10;Pessoal muito simpático. O solar é lindo.
+R0425;2769;pazo da ribeira fonda;06/08/2026;Encuesta propia;5;Un edificio con mucho encanto. Todo impecable, daba gusto entrar en la habitación.
+R0426;3275;Pazo da Lúa Chea;08/08/2026;Encuesta propia;4;  Volveremos.  En  recepción fueron amabilísimos. 
+R0427;3331;Pazo das Camelias Brancas;09/08/2026;Encuesta propia;5;Silencio absoluto, dormimos como nunca. Volveremos.
+R0428;3425;Pazo das Camelias Brancas;09/08/2026;Portal HostelWeb;8;El personal nos trató como en casa. Un edificio con mucho encanto.
+R0429;2901;Pazo do Solpor;10/08/2026;Portal HostelWeb;10;O quarto estava quentinho e o duche era ótimo. No geral, uma estadia agradável.
+R0430;2947;Pazo das Camelias Brancas;10/08/2026;Portal HostelWeb;6;There was dust on the bedside tables. We will be back.
+R0431;3157;Pazo do Solpor;11/08/2026;Encuesta propia;5;En general, una estancia agradable. Un sitio tranquilísimo.
+R0432;3330;  Pazo do Faro Novo ;11/08/2026;Encuesta propia;4;O solar é lindo. Boa ligação em todo o lado.
+R0433;3293;Pazo da Lúa Chea;12/08/2026;Encuesta propia;4;  Las  filloas  del desayuno, inolvidables. El pazo es precioso. 
+R0434;2451;Pazo da Ribeira Fonda;13/08/2026;Encuesta propia;5;The location is beautiful, surrounded by nature. The manor house is gorgeous.
+R0435;3249;Pazo da Ribeira Fonda;14/08/2026;Encuesta propia;1;Voltaremos. A casa de banho não estava limpa.
+R0436;3382;Pazo da Lúa Chea;14/08/2026;Encuesta propia;3;Houve barulho de um casamento até às três.
+R0437;3376;Pazo do Solpor;16/08/2026;Encuesta propia;4;Un entorno espectacular para pasear.
+R0438;3189;Pazo do Solpor;17/08/2026;Encuesta propia;3;En general, una estancia agradable. El baño no estaba limpio al llegar.
+R0439;3388;Pazo da Lúa Chea;17/08/2026;Encuesta propia;4;No geral, uma estadia agradável. O wifi funciona muito bem.
+R0440;3422;Pazo do Solpor;18/08/2026;Portal HostelWeb;8;En general, una estancia agradable. Silencio absoluto, dormimos como nunca.
+R0441;2612;Pazo do Solpor;19/08/2026;Portal HostelWeb;8;  Un  edificio  con moito encanto. Silencio total, durmimos de marabilla. 
+R0442;3444;Pazo do Faro Novo;19/08/2026;Portal HostelWeb;10;Volveremos. En recepción fueron amabilísimos.
+R0443;3510;Pazo da Lúa Chea;19/08/2026;Encuesta propia;3;Voltaremos. O estacionamento fica muito longe.
+R0444;3513;Pazo das Camelias Brancas;19/08/2026;Encuesta propia;3;Había polvo en las mesillas y pelos en la ducha. Un edificio con mucho encanto. Llamadme al 600 000 000 o escribidme a cliente867@example.com.
+R0445;3447;Pazo da Lúa Chea;20/08/2026;Portal HostelWeb;10;Buena conexión en todo el pazo.
+R0446;3285;  Pazo da Ribeira Fonda ;21/08/2026;Encuesta propia;3;Está mal sinalizado e custa chegar.
+R0447;3177;Pazo das Camelias Brancas;22/08/2026;Encuesta propia;5;  Limpeza  nota  dez. Voltaremos. 
+R0448;3357;Pazo das Camelias Brancas;23/08/2026;Portal ViaxaGal;5;  En  xeral,  unha estadía agradable. Todo limpísimo. 
+R0449;2785;Pazo do Faro Novo;24/08/2026;Encuesta propia;5;  La  limpieza,  de diez. 
+R0450;2903;Pazo da Lúa Chea;24/08/2026;Encuesta propia;5;El personal nos trató como en casa.
+R0451;3343;Pazo do Faro Novo;24/08/2026;Encuesta propia;5;Total silence, we slept like babies.
+R0452;3439;Pazo do Faro Novo;24/08/2026;Encuesta propia;4;  Volveremos.  La  limpieza, de diez. 
+R0453;3547;Pazo das Camelias Brancas;24/08/2026;Encuesta propia;5;A limpeza, de dez. En xeral, unha estadía agradable.
+R0454;3391;Pazo do Solpor;25/08/2026;Portal HostelWeb;10;La limpieza, de diez.
+R0455;3567;PAZO DO FARO NOVO;25/08/2026;Portal HostelWeb;6;  Había  po  por todas partes. O pazo é precioso. 
+R0456;3548;Pazo do Souto Vello;26/08/2026;Encuesta propia;4;A equipa recebeu-nos como família. No geral, uma estadia agradável.
+R0457;3475;  Pazo do Souto Vello ;28/08/2026;Encuesta propia;5;Un sitio ben tranquilo.
+R0458;3544;PAZO DAS CAMELIAS BRANCAS;28/08/2026;Encuesta propia;5;Las filloas del desayuno, inolvidables.
+R0459;3136;PAZO DO SOUTO VELLO;29/08/2026;Portal ViaxaGal;4;El wifi va de maravilla, pude teletrabajar.
+R0460;3420;Pazo da Ribeira Fonda;29/08/2026;Portal HostelWeb;6;El baño no estaba limpio al llegar.
+R0461;3526;  Pazo do Souto Vello ;29/08/2026;Encuesta propia;5;Un entorno espectacular para pasear.
+R0462;3565;pazo do souto vello;29/08/2026;Encuesta propia;5;No geral, uma estadia agradável. A localização é linda, no meio da natureza.
+R0463;3190;Pazo da Lúa Chea;30/08/2026;Portal HostelWeb;6;Overall a pleasant stay. Poorly signposted and hard to find.
+R0464;3491;Pazo da Lúa Chea;30/08/2026;Portal ViaxaGal;3;  Houve  barulho  de um casamento até às três. 
+R0465;3546;Pazo do Faro Novo;01/09/2026;Portal ViaxaGal;2;En general, una estancia agradable. Las paredes son de papel, se oye todo. Llamadme al 600 000 000 o escribidme a cliente249@example.com.
+R0466;3550;Pazo do Solpor;01/09/2026;Portal ViaxaGal;5;El desayuno con productos de la zona es una maravilla.
+R0466;3550;Pazo do Solpor;01/09/2026;Portal ViaxaGal;5;El desayuno con productos de la zona es una maravilla.
+R0467;3574;Pazo da Lúa Chea;01/09/2026;Portal ViaxaGal;5;Voltaremos. Um cenário espetacular.
+R0468;3144;  Pazo da Lúa Chea ;02/09/2026;Portal ViaxaGal;4;A building full of charm. Everything was spotless.
+R0469;3499;pazo do souto vello;04/09/2026;Encuesta propia;3;Está mal señalizado y cuesta llegar. Llamadme al 600 000 000 o escribidme a cliente225@example.com.
+R0470;3402;Pazo das Camelias Brancas;05/09/2026;Portal HostelWeb;8;Las filloas del desayuno, inolvidables.
+R0471;3452;Pazo das Camelias Brancas;09/09/2026;Portal ViaxaGal;5;El desayuno con productos de la zona es una maravilla. El pazo es precioso.
+R0472;3677;Pazo da Ribeira Fonda;14/09/2026;Portal ViaxaGal;4;El desayuno con productos de la zona es una maravilla.
+R0473;3632;  Pazo da Lúa Chea ;16/09/2026;Encuesta propia;5;  En  recepción  fueron amabilísimos. Un edificio con mucho encanto. 
+R0474;3583;Pazo do Souto Vello;17/09/2026;Encuesta propia;5;Silencio absoluto, dormimos como nunca.
+R0475;3445;PAZO DA LÚA CHEA;18/09/2026;Encuesta propia;5;O persoal tratounos coma na casa.
+R0476;2705;Pazo do Souto Vello;19/09/2026;Portal HostelWeb;10;O cuarto estaba quentiño e a ducha ía de marabilla.
+R0477;3589;Pazo do Faro Novo;20/09/2026;Portal ViaxaGal;5;O almorzo con produtos da zona é unha marabilla.
+R0478;3682;PAZO DO FARO NOVO;21/09/2026;Encuesta propia;3;  O  baño  non estaba limpo cando chegamos. 
+R0479;3340;Pazo do Faro Novo;23/09/2026;Portal ViaxaGal;5;En general, una estancia agradable. Un sitio tranquilísimo.
+R0480;3701;PAZO DO FARO NOVO;23/09/2026;Encuesta propia;4;Un edificio con moito encanto. O almorzo con produtos da zona é unha marabilla.
+R0481;3751;  Pazo das Camelias Brancas ;23/09/2026;Portal ViaxaGal;5;Boa conexión en todo o pazo.
+R0482;3573;  Pazo do Souto Vello ;24/09/2026;Encuesta propia;4;A wifi vai moi ben.
+R0483;3724;Pazo do Faro Novo;24/09/2026;Portal HostelWeb;6;The manor house is gorgeous. It took forty minutes to check in.
+R0484;3763;Pazo do Solpor;24/09/2026;Portal ViaxaGal;5;La habitación estaba calentita y la ducha salía con mucha presión. Un edificio con mucho encanto.
+R0485;3450;Pazo da Ribeira Fonda;25/09/2026;Encuesta propia;5;Un edificio con mucho encanto. Silencio absoluto, dormimos como nunca.
+R0486;3595;Pazo do Solpor;28/09/2026;Portal HostelWeb;8;No geral, uma estadia agradável. Boa ligação em todo o lado.
+R0487;3708;Pazo do Solpor;28/09/2026;Encuesta propia;1;Las paredes son de papel, se oye todo.
+R0488;3683;pazo da lúa chea;29/09/2026;Portal ViaxaGal;4;Un sitio tranquilísimo.
+R0489;3729;Pazo das Camelias Brancas;29/09/2026;Encuesta propia;5;The location is beautiful, surrounded by nature. Overall a pleasant stay.
+R0490;3735;PAZO DAS CAMELIAS BRANCAS;30/09/2026;Portal ViaxaGal;5;The wifi was fast enough to work.
+R0491;3776;Pazo do Souto Vello;04/10/2026;Portal HostelWeb;4;El aparcamiento queda lejísimos de la entrada. Llamadme al 600 000 000 o escribidme a cliente226@example.com.
+R0492;3785;Pazo da Lúa Chea;04/10/2026;Encuesta propia;4;A localização é linda, no meio da natureza.
+R0493;3374;Pazo do Souto Vello;05/10/2026;Encuesta propia;2;  El  pazo  es precioso. Imposible conectarse desde la habitación. 
+R0494;3663;Pazo do Souto Vello;05/10/2026;Portal HostelWeb;8;En recepción fueron amabilísimos. En general, una estancia agradable.
+R0495;3749;PAZO DO SOUTO VELLO;05/10/2026;Encuesta propia;5;Good connection all over the place. A building full of charm.
+R0496;3816;Pazo do Solpor;05/10/2026;Encuesta propia;4;The location is beautiful, surrounded by nature.
+R0497;3722;pazo do souto vello;07/10/2026;Portal HostelWeb;10;Un edificio con mucho encanto. El radiador de la habitación estaba helado y nadie lo arregló.
+R0498;3771;Pazo do Faro Novo;07/10/2026;Portal ViaxaGal;5;  Voltaremos.  Moi  boa xente na recepción. 
+R0499;3566;pazo do solpor;08/10/2026;Encuesta propia;5;Reception could not have been nicer.
+R0500;3819;Pazo da Lúa Chea;08/10/2026;Encuesta propia;4;En general, una estancia agradable. El personal nos trató como en casa.
+R0500;3819;Pazo da Lúa Chea;08/10/2026;Encuesta propia;4;En general, una estancia agradable. El personal nos trató como en casa.
+R0501;3344;Pazo da Lúa Chea;09/10/2026;Encuesta propia;5;Voltaremos. Limpeza nota dez.
+R0502;3761;Pazo da Lúa Chea;10/10/2026;Portal HostelWeb;8;Good connection all over the place.
+R0503;3644;PAZO DA RIBEIRA FONDA;11/10/2026;Encuesta propia;5;Todo impecable, daba gusto entrar en la habitación. Volveremos.
+R0504;3741;Pazo do Solpor;11/10/2026;Portal HostelWeb;8;En general, una estancia agradable. La ubicación es preciosa, rodeada de naturaleza.
+R0505;3831;PAZO DO FARO NOVO;11/10/2026;Encuesta propia;2;Las paredes son de papel, se oye todo.
+R0506;3842;pazo da ribeira fonda;12/10/2026;Portal HostelWeb;10;The location is beautiful, surrounded by nature.
+R0507;3656;Pazo da Ribeira Fonda;13/10/2026;Encuesta propia;5;Um sítio muito calmo.
+R0508;3739;Pazo do Souto Vello;13/10/2026;Encuesta propia;3;The manor house is gorgeous. The radiator was freezing and nobody fixed it. Call me on 600 000 000 or write to cliente580@example.com.
+R0509;3706;  Pazo da Lúa Chea ;15/10/2026;Portal HostelWeb;8;Um cenário espetacular. Um edifício com muito encanto.
+R0510;3859;Pazo do Souto Vello;15/10/2026;Portal ViaxaGal;5;Tivemos que ducharnos con auga fría. Voltaremos. Chamádeme ao 600 000 000 ou escribídeme a cliente485@example.com.
+R0511;3064;Pazo do Faro Novo;16/10/2026;Portal HostelWeb;8;La limpieza, de diez.
+R0512;3369;Pazo do Faro Novo;16/10/2026;Encuesta propia;5;Las filloas del desayuno, inolvidables. Un edificio con mucho encanto.
+R0513;3697;Pazo da Lúa Chea;16/10/2026;Encuesta propia;5;O lugar é precioso, no medio da natureza. Voltaremos.
+R0514;3775;Pazo do Faro Novo;16/10/2026;Encuesta propia;5;El desayuno con productos de la zona es una maravilla. El pazo es precioso.
+R0515;2824;Pazo do Faro Novo;17/10/2026;Encuesta propia;5;Volveremos. La ubicación es preciosa, rodeada de naturaleza.
+R0516;3178;Pazo da Lúa Chea;17/10/2026;Encuesta propia;5;Silêncio absoluto, dormimos muito bem. No geral, uma estadia agradável.
+R0517;3244;Pazo das Camelias Brancas;18/10/2026;Portal ViaxaGal;5;El desayuno con productos de la zona es una maravilla.
+R0518;2981;pazo do faro novo;19/10/2026;Portal ViaxaGal;5;Silêncio absoluto, dormimos muito bem.
+R0519;3688;Pazo do Souto Vello;19/10/2026;Portal HostelWeb;2;El aparcamiento queda lejísimos de la entrada. El pazo es precioso.
+R0520;3807;Pazo do Souto Vello;19/10/2026;Portal HostelWeb;8;Voltaremos. O aquecimento não funcionou a noite toda.
+R0521;3594;PAZO DO SOUTO VELLO;20/10/2026;Portal ViaxaGal;4;O wifi funciona muito bem.
+R0522;3753;  Pazo das Camelias Brancas ;20/10/2026;Portal ViaxaGal;3;Um edifício com muito encanto. Demorámos quarenta minutos a fazer o check-in.
+R0523;3826;Pazo do Souto Vello;23/10/2026;Portal HostelWeb;10;  El  radiador  de la habitación estaba helado y nadie lo arregló. En general, una estancia agradable. 
+R0524;3570;  Pazo das Camelias Brancas ;24/10/2026;Portal ViaxaGal;3;El desayuno fue escaso y el café estaba frío.
+R0525;3766;PAZO DA RIBEIRA FONDA;24/10/2026;Encuesta propia;5;O lugar é precioso, no medio da natureza.
+R0526;3802;Pazo da Lúa Chea;24/10/2026;Portal HostelWeb;10;El personal nos trató como en casa. El pazo es precioso.
+R0527;3863;pazo da ribeira fonda;24/10/2026;Portal HostelWeb;2;En xeral, unha estadía agradable. O baño non estaba limpo cando chegamos.
+R0528;3878;  Pazo do Souto Vello ;25/10/2026;Encuesta propia;4;A localização é linda, no meio da natureza.
+R0529;3900;Pazo das Camelias Brancas;26/10/2026;Portal HostelWeb;4;El aparcamiento queda lejísimos de la entrada. El pazo es precioso.
+R0530;3890;pazo do faro novo;27/10/2026;Encuesta propia;3;Hubo ruido de una boda hasta las tres.
+R0531;3815;Pazo da Lúa Chea;28/10/2026;Encuesta propia;5;Un edificio con mucho encanto. El wifi va de maravilla, pude teletrabajar.
+R0532;3896;Pazo do Solpor;28/10/2026;Portal HostelWeb;8;Unha contorna espectacular.
+R0533;3905;Pazo da Ribeira Fonda;30/10/2026;Encuesta propia;5;Pessoal muito simpático. O solar é lindo.
+R0534;3835;pazo da ribeira fonda;31/10/2026;Encuesta propia;3;Está mal señalizado y cuesta llegar. El pazo es precioso.
+R0535;3894;PAZO DO SOLPOR;31/10/2026;Encuesta propia;5;El desayuno con productos de la zona es una maravilla.
+R0536;3661;PAZO DO SOUTO VELLO;01/11/2026;Encuesta propia;3;The radiator was freezing and nobody fixed it. A building full of charm.
+R0537;3849;Pazo do Solpor;01/11/2026;Encuesta propia;2;A las nueve ya no quedaba casi nada en el desayuno.
+R0538;3879;Pazo do Souto Vello;01/11/2026;Encuesta propia;5;We had cold showers both days. A building full of charm.
+R0539;3904;pazo da ribeira fonda;01/11/2026;Encuesta propia;5;El personal nos trató como en casa. Volveremos.
+R0540;3908;Pazo do Souto Vello;01/11/2026;Encuesta propia;3;Un edificio con mucho encanto. La calefacción no funcionó en toda la noche.
+R0541;3415;  Pazo do Souto Vello ;02/11/2026;Portal ViaxaGal;4;  La  calefacción  no funcionó en toda la noche. En general, una estancia agradable. 
+R0542;3834;Pazo do Solpor;02/11/2026;Encuesta propia;3;En general, una estancia agradable. Imposible conectarse desde la habitación.
+R0543;3572;Pazo do Faro Novo;03/11/2026;Encuesta propia;4;Voltaremos. O lugar é precioso, no medio da natureza.
+R0544;3822;Pazo das Camelias Brancas;03/11/2026;Portal HostelWeb;10;Todo impecable, daba gusto entrar en la habitación.
+R0545;3888;PAZO DAS CAMELIAS BRANCAS;03/11/2026;Portal HostelWeb;2;O almorzo foi escaso e o café estaba frío.
+R0546;3895;Pazo do Souto Vello;03/11/2026;Portal HostelWeb;6;  A  building  full of charm. Impossible to connect from the room. 
+R0547;3561;  Pazo do Souto Vello ;04/11/2026;Encuesta propia;4;Volveremos. La calefacción no funcionó en toda la noche.
+R0548;3833;Pazo do Souto Vello;04/11/2026;Encuesta propia;4;As filloas do almorzo, incribles.
+R0549;3840;Pazo da Lúa Chea;05/11/2026;Portal HostelWeb;10;El wifi va de maravilla, pude teletrabajar.
+R0550;3899;  Pazo das Camelias Brancas ;05/11/2026;Encuesta propia;5;We will be back. Reception could not have been nicer.
+R0551;3829;PAZO DO SOUTO VELLO;07/11/2026;Encuesta propia;3;  It  took  forty minutes to check in. 
+R0552;3477;Pazo do Faro Novo;08/11/2026;Encuesta propia;3;El wifi se cortaba cada cinco minutos. Llamadme al 600 000 000 o escribidme a cliente885@example.com.
+R0553;3689;Pazo das Camelias Brancas;08/11/2026;Encuesta propia;5;Calefacción perfecta, ni un minuto de frío. Un edificio con mucho encanto.
+R0554;3796;PAZO DO SOLPOR;08/11/2026;Encuesta propia;5;Las filloas del desayuno, inolvidables.
+R0555;3893;Pazo da Ribeira Fonda;08/11/2026;Encuesta propia;1;El pazo es precioso. A las nueve ya no quedaba casi nada en el desayuno.
+R0556;3871;PAZO DO SOUTO VELLO;09/11/2026;Portal HostelWeb;8;El desayuno con productos de la zona es una maravilla.
+R0557;3855;Pazo da Lúa Chea;10/11/2026;Portal HostelWeb;4;En general, una estancia agradable. El desayuno fue escaso y el café estaba frío.
+R0558;3864;Pazo do Solpor;10/11/2026;Encuesta propia;3;Volveremos. Hubo ruido de una boda hasta las tres.
+R0559;3928;pazo do solpor;10/11/2026;Encuesta propia;4;Las filloas del desayuno, inolvidables.
+R0560;3887;Pazo da Ribeira Fonda;12/11/2026;Encuesta propia;4;O persoal tratounos coma na casa.
+R0561;3137;Pazo do Souto Vello;13/11/2026;Portal HostelWeb;8;A calefacción non funcionou en toda a noite. Voltaremos.
+R0562;3885;Pazo do Faro Novo;14/11/2026;Portal ViaxaGal;5;Todo limpísimo. Voltaremos.
+R0563;3901;PAZO DO FARO NOVO;14/11/2026;Portal HostelWeb;10;Cleaning was top notch.
+R0564;3932;Pazo da Lúa Chea;15/11/2026;Encuesta propia;4;Un edificio con mucho encanto. La limpieza, de diez.
+R0565;3942;Pazo das Camelias Brancas;16/11/2026;Encuesta propia;4;El personal nos trató como en casa.
+R0566;3805;PAZO DAS CAMELIAS BRANCAS;17/11/2026;Portal HostelWeb;8;Volveremos. En recepción fueron amabilísimos.
+R0567;3877;Pazo do Souto Vello;17/11/2026;Encuesta propia;5;Buena conexión en todo el pazo. Volveremos.
+R0568;3907;Pazo do Faro Novo;17/11/2026;Portal HostelWeb;10;Silêncio absoluto, dormimos muito bem. No geral, uma estadia agradável.
+R0569;3857;  Pazo do Solpor ;18/11/2026;Encuesta propia;2;  Impossible  to  connect from the room. Call me on 600 000 000 or write to cliente352@example.com. 
+R0570;3935;pazo da ribeira fonda;18/11/2026;Encuesta propia;5;A equipa recebeu-nos como família.
+R0571;3523;Pazo do Faro Novo;19/11/2026;Portal ViaxaGal;4;En recepción fueron amabilísimos.
+R0572;3790;Pazo das Camelias Brancas;19/11/2026;Portal ViaxaGal;5;O almorzo con produtos da zona é unha marabilla. En xeral, unha estadía agradable.
+R0573;3922;Pazo da Ribeira Fonda;20/11/2026;Encuesta propia;2;Um edifício com muito encanto. A casa de banho não estava limpa.
+R0574;3944;Pazo do Solpor;21/11/2026;Encuesta propia;4;Such a peaceful place. We will be back.
+R0575;3882;Pazo das Camelias Brancas;22/11/2026;Encuesta propia;4;  We  will  be back. Breakfast with local products was wonderful. 
+R0576;3959;PAZO DA LÚA CHEA;22/11/2026;Portal HostelWeb;10;El pazo es precioso. Un entorno espectacular para pasear.
+R0577;3853;Pazo do Faro Novo;23/11/2026;Encuesta propia;4;La ubicación es preciosa, rodeada de naturaleza. Volveremos.
+R0578;3939;PAZO DO SOUTO VELLO;24/11/2026;Encuesta propia;5;Volveremos. Nos duchamos con agua fría los dos días.
+R0579;3965;Pazo do Souto Vello;24/11/2026;Encuesta propia;3;  The  manor  house is gorgeous. We had cold showers both days. 
+R0580;3836;Pazo da Ribeira Fonda;25/11/2026;Encuesta propia;4;El pazo es precioso. En recepción fueron amabilísimos.
+R0581;3957;Pazo do Souto Vello;26/11/2026;Encuesta propia;4;Overall a pleasant stay. The radiator was freezing and nobody fixed it.
+R0582;3966;Pazo do Souto Vello;26/11/2026;Encuesta propia;4;Un edificio con mucho encanto. La calefacción no funcionó en toda la noche.
+R0583;3968;Pazo das Camelias Brancas;26/11/2026;Portal HostelWeb;6;Tardamos cuarenta minutos en hacer la entrada. Volveremos.
+R0584;3792;  Pazo do Solpor ;28/11/2026;Portal HostelWeb;8;En general, una estancia agradable. El desayuno con productos de la zona es una maravilla.
+R0585;3926;Pazo da Ribeira Fonda;28/11/2026;Encuesta propia;4;Unha contorna espectacular.
+R0586;3972;Pazo das Camelias Brancas;28/11/2026;Portal HostelWeb;10;Silêncio absoluto, dormimos muito bem.
+R0587;3797;  Pazo da Ribeira Fonda ;29/11/2026;Portal HostelWeb;10;Todo impecable, daba gusto entrar en la habitación. En general, una estancia agradable.
+R0588;3987;Pazo do Souto Vello;03/12/2026;Encuesta propia;4;La calefacción no funcionó en toda la noche. El pazo es precioso.
+R0589;3945;  Pazo das Camelias Brancas ;04/12/2026;Encuesta propia;4;Silencio absoluto, dormimos como nunca.
+R0590;3813;Pazo da Lúa Chea;05/12/2026;Encuesta propia;5;La ubicación es preciosa, rodeada de naturaleza.
+R0591;3762;Pazo do Solpor;06/12/2026;Portal HostelWeb;10;Todo limpísimo.
+R0592;3950;Pazo da Lúa Chea;08/12/2026;Portal HostelWeb;10;Todo impecable, daba gusto entrar en la habitación. En general, una estancia agradable.
+R0593;3964;  Pazo do Souto Vello ;08/12/2026;Portal HostelWeb;8;Un edificio con moito encanto. Unha contorna espectacular.
+R0594;3984;  Pazo da Ribeira Fonda ;08/12/2026;Encuesta propia;4;The staff made us feel at home. The manor house is gorgeous.
+R0595;3865;Pazo do Solpor;09/12/2026;Encuesta propia;5;Unha contorna espectacular. O pazo é precioso.
+R0596;3715;Pazo do Solpor;10/12/2026;Encuesta propia;2;As paredes são finas, ouve-se tudo. Um edifício com muito encanto.
+R0597;3989;Pazo do Souto Vello;10/12/2026;Encuesta propia;4;No geral, uma estadia agradável. Tomámos duche de água fria.
+R0598;3951;Pazo das Camelias Brancas;11/12/2026;Portal ViaxaGal;4;En xeral, unha estadía agradable. O persoal tratounos coma na casa.
+R0599;3974;pazo do faro novo;13/12/2026;Portal HostelWeb;10;El desayuno con productos de la zona es una maravilla.
+R0600;3997;Pazo da Lúa Chea;14/12/2026;Encuesta propia;5;Pessoal muito simpático.
