@@ -15,12 +15,26 @@ Monta todo **al menos un día antes**. En directo solo se repiten los pasos cort
 ## 1 · Base de datos SQL
 
 1. Crea una **SQL database** llamada `sql_luscofusco`.
-2. En el editor de consultas, ejecuta en orden los ficheros `01` a `04` de [`sql/`](../sql). No ejecutes todavía el `05`.
+2. En el editor de consultas, ejecuta en orden los ficheros `01` a `04` de [`sql/`](../sql). **No ejecutes todavía el `05`**: es para el directo. Cada uno debe terminar en *Succeeded*.
+
+   ![El fichero 01 crea las tres tablas](capturas/01-sql-crear-tablas.png)
+
+   ![El fichero 02 carga pazos y clientes](capturas/02-sql-cargar-pazos-clientes.png)
+
+   ![El fichero 03 carga las primeras 2.000 reservas](capturas/03-sql-cargar-reservas-1.png)
+
+   ![El fichero 04 carga las otras 2.000](capturas/04-sql-cargar-reservas-2.png)
+
 3. Comprueba la carga:
 
 ```sql
-SELECT COUNT(*) FROM dbo.reservas;   -- 4000
+SELECT COUNT(*) AS reservas, SUM(importe_eur) AS importe_total, MAX(modificado_en) AS ultima_modificacion
+FROM dbo.reservas;   -- 4000 · 1241771.90 · 2026-12-17 12:00
 ```
+
+La última consulta de la captura es la comprobación. Las líneas anteriores son de `06_deshacer_cambios.sql` y solo hacen falta si has ejecutado el `05` antes de tiempo.
+
+![4.000 reservas, 1.241.771,90 euros y última modificación el 17 de diciembre de 2026](capturas/05-sql-comprobacion.png)
 
 ## 2 · Lakehouse
 
@@ -28,14 +42,28 @@ SELECT COUNT(*) FROM dbo.reservas;   -- 4000
 2. Crea los esquemas `bronze`, `silver` y `gold`.
 3. En **Files**, sube la carpeta `datos/` completa. Debe quedar como `Files/datos/...`.
 
+![Lakehouse con los esquemas bronze, silver y gold y los siete ficheros subidos](capturas/06-lakehouse-esquemas-y-ficheros.png)
+
 ## 3 · Copy job incremental
 
 1. Crea un **Copy job** llamado `cj_reservas`.
 2. Origen: `sql_luscofusco`. Tablas: `dbo.pazos`, `dbo.clientes` y `dbo.reservas`.
-3. Destino: `lh_luscofusco`, esquema `bronze`, con los nombres `pazos`, `clientes` y `reservas`.
-4. Modo: **Incremental copy**. Columna incremental de las tres tablas: `modificado_en`.
-5. Método de actualización: **Append**.
-6. Ejecútalo una vez. La primera ejecución copia todo: 6, 900 y 4.000 filas.
+3. Destino: elige `lh_luscofusco` en el **OneLake catalog**, no el Lakehouse de *New Fabric item*, que crearía otro. Deja la conexión en *(none)*.
+
+   ![Elegir lh_luscofusco en el catálogo de OneLake](capturas/07-copyjob-elegir-destino.png)
+
+   ![Conexión en none: usa tus permisos](capturas/08-copyjob-conexion.png)
+
+4. En **Settings**, elige **Incremental copy** y **Tables**. En **Incremental column**, pon `modificado_en` en las tres tablas. No uses el identificador: detectaría las filas nuevas, pero no las modificadas.
+
+   ![Incremental copy y desplegable de la columna incremental](capturas/09-copyjob-columna-incremental.png)
+
+5. El método de escritura viene en *Merge*. Pulsa **Edit write method** y cámbialo a **Append**. Deja marcada *Overwrite destination on full load*.
+
+   ![Método Append seleccionado](capturas/10-copyjob-append.png)
+
+6. En **Map to destination**, usa el esquema `bronze` y los nombres `pazos`, `clientes` y `reservas`.
+7. Configúralo para ejecutarse **una vez**, sin programación, o copiará los cambios antes de que los enseñes. Ejecútalo. La primera ejecución copia todo: 6, 900 y 4.000 filas.
 
 > **¿Por qué no CDC?** La [tabla de conectores de Microsoft](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) no incluye SQL database en Fabric como origen de CDC. Por eso se usa una columna de fecha.
 >
@@ -148,5 +176,6 @@ En los demás casos:
 
 ## Qué se ha probado y qué no
 
-- **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código SQL y Power Query se ha validado con un analizador, sin ejecutarla.
-- **Pendiente de probar en tu tenant:** el Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.
+- **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06` y la carga de ficheros en el lakehouse.
+- **Pendiente de probar en Fabric:** el Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.

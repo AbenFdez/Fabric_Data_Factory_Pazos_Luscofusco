@@ -41,6 +41,9 @@ En el bloque 7, cuando el agente responda «calefacción», la historia se cierr
 ## 3 · Ingesta incremental
 
 1. Abre `sql/05_cambios_en_directo.sql` y ejecútalo: tres reservas nuevas y dos modificadas.
+
+   ![Resultado del script: tres reservas nuevas y dos modificadas](capturas/directo-01-cambios-sql.png)
+
 2. Lanza `cj_reservas`. Mientras corre, enseña la columna `modificado_en` en su configuración.
 3. Enseña el resultado: **5 filas leídas en `reservas`, no 4.000**.
 
