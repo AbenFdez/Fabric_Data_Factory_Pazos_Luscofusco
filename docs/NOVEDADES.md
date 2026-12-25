@@ -1,29 +1,30 @@
 # Novedades y estado
 
-Revisado el **25 de diciembre de 2026** con documentación y blogs de Microsoft. Compruébalo otra vez antes de la charla.
+La sesión trata de las novedades de Fabric Data Factory presentadas en **Microsoft Ignite 2026** (17 a 20 de noviembre). Esta página separa lo nuevo de lo que ya existía, para no presentar como novedad algo anterior.
 
-La página del vídeo de la sesión BRK353 no se pudo leer al preparar este repositorio. Nada de lo que sigue se atribuye a lo que se dijo en ella.
+Revisado el **25 de diciembre de 2026**. Compruébalo otra vez antes de la charla.
 
-| Función | Estado | ¿Se usa en la demo? | Fuente |
+## Lo nuevo
+
+Publicado en el resumen de novedades de Fabric de noviembre de 2026, que coincide con Ignite.
+
+| Novedad | Qué aporta | Estado | En la demo |
 |---|---|---|---|
-| Nueva experiencia de Copilot en Dataflow Gen2 | Vista previa | Opcional | [Novedades de noviembre](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311) |
-| Columna AI Prompt en Dataflow Gen2 | Anunciada en vista previa; las copias consultadas de la documentación no coinciden. Confírmalo | Sí | [Documentación](https://learn.microsoft.com/fabric/data-factory/dataflow-gen2-ai-functions) |
-| Mapping Data Flows en Dataflow Gen2 | Disponibilidad general | No | [Novedades de noviembre](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311) |
-| Agentes de datos en Microsoft Copilot Chat | Disponibilidad general | Opcional | [Novedades de noviembre](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311) |
-| Copia incremental por columna de fecha en Copy job | La documentación no indica que esté en vista previa | Sí | [Copy job](https://learn.microsoft.com/en-us/fabric/data-factory/what-is-copy-job) |
-| CDC en Copy job | No admite SQL database en Fabric como origen | No | [CDC en Copy job](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) |
-| Historial SCD tipo 2 en Copy job | Las fuentes no coinciden: un artículo externo lo da por general desde septiembre y la documentación consultada decía vista previa | No | [CDC en Copy job](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) |
+| **Nuevo Copilot en Dataflow Gen2** | Buscar datos, crear y cambiar consultas, explicar pasos, revisar fallos y definir destinos conversando. Pide aprobación antes de sustituir o borrar | Vista previa | **Sí, bloque 4** |
+| Mapping Data Flows en Dataflow Gen2 | Transformaciones visuales a escala de Spark y reutilización de las de Azure Data Factory y Synapse | Disponibilidad general | Se menciona |
+| Destino PostgreSQL en Dataflow Gen2 | Cargar el resultado en una tabla de PostgreSQL | Disponibilidad general | No |
+| Google BigQuery y Amazon S3 en Dataflow Gen2 | Escribir en BigQuery y leer o escribir en S3 | Vista previa | No |
+| Viva Insights en Copy job | Exportación programada de datos de Viva Insights | Vista previa | No |
+| Agentes de datos en Microsoft Copilot Chat | Usar un agente publicado desde el chat. Es de agentes, no de Data Factory | Disponibilidad general | Se menciona |
 
-## Para probar el nuevo Copilot
+Fuente de toda la tabla: [Resumen de noviembre](https://community.fabric.microsoft.com/blog/fbc_fabricupdatesblogs/fabric-november-2026-feature-summary/5414311).
 
-En `df_resenas_directo`, con `resenas_origen` seleccionada:
+Sesión de Ignite sobre el tema: [*AI-ready data integration with Fabric Data Factory* (BRK353)](https://www.youtube.com/watch?v=MbHxAdZqUd0). No se ha podido leer el vídeo al preparar este repositorio, así que puede faltar algo que solo se contara allí.
 
-```text
-Explica qué pasos tiene esta consulta y qué problemas de calidad ves en la columna pazo.
-```
+## Lo que ya existía y completa el flujo
 
-```text
-Crea una consulta que cuente las reseñas por portal y ordénalas de mayor a menor.
-```
-
-Pide confirmación antes de sustituir o borrar contenido de una consulta. Léela antes de aceptar.
+| Función | Estado | Fuente |
+|---|---|---|
+| Columna AI Prompt en Dataflow Gen2 | Anunciada en vista previa en diciembre de 2025. Confirma su estado actual | [Documentación](https://learn.microsoft.com/fabric/data-factory/dataflow-gen2-ai-functions) |
+| Copia incremental por fecha en Copy job | La documentación no indica que esté en vista previa | [Copy job](https://learn.microsoft.com/en-us/fabric/data-factory/what-is-copy-job) |
+| CDC en Copy job | No admite SQL database en Fabric como origen, y por eso no se usa | [CDC en Copy job](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) |

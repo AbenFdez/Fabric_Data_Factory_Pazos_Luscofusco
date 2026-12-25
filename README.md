@@ -2,7 +2,9 @@
 
 <p align="center"><img src="assets/logo-pazos-luscofusco.png" alt="Logo de Pazos Luscofusco: un pazo gallego con torre al anochecer" width="320"></p>
 
-Datos, código y guía para montar una demo de **Fabric Data Factory** inspirada en la sesión de Microsoft Ignite 2026 [*AI-ready data integration with Fabric Data Factory* (BRK353)](https://www.youtube.com/watch?v=MbHxAdZqUd0). Es un ejemplo propio, no el material de esa sesión.
+Datos, código y guía para una sesión sobre las **novedades de Fabric Data Factory que se presentaron en Microsoft Ignite 2026** para integrar datos listos para IA. La demo enseña el nuevo Copilot de Dataflow Gen2 junto con las piezas que completan el flujo: Copy job, AI Prompt, pipelines y agentes de datos.
+
+El detalle de qué es nuevo y qué ya existía está en [Novedades y estado](docs/NOVEDADES.md).
 
 **Pazos Luscofusco** es una cadena **ficticia** de seis hoteles en pazos gallegos. Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
 
@@ -30,6 +32,7 @@ flowchart LR
 |---|---|---|
 | Origen operacional | SQL database `sql_luscofusco` | [`sql/`](sql) |
 | Ingesta incremental | Copy job `cj_reservas` | [Guía, paso 3](docs/GUIA_MONTAJE.md#3--copy-job-incremental) |
+| **Novedad de Ignite:** preparar datos conversando | Nuevo Copilot en Dataflow Gen2 | [Prompts](dataflow/04_prompts_copilot.md) |
 | Limpieza y clasificación con IA | Dataflow Gen2 `df_resenas_ia` | [`dataflow/`](dataflow) |
 | Modelo para consumo | Lakehouse `lh_luscofusco` y notebooks | [`notebooks/`](notebooks) |
 | Orquestación | Pipeline `pl_luscofusco` | [Guía, paso 6](docs/GUIA_MONTAJE.md#6--pipeline) |
@@ -56,7 +59,7 @@ flowchart LR
 │   │   └── verdad_resenas.csv    respuesta correcta, para medir el acierto de la IA
 │   └── plan_b/                   respuesta de IA simulada, con fallos a propósito
 ├── sql/                          tablas, carga y cambios en directo
-├── dataflow/                     funciones de Power Query y prompt
+├── dataflow/                     funciones de Power Query, prompt de IA y prompts de Copilot
 ├── notebooks/                    01 silver y gold · 02 evaluar la IA · 99 plan B
 ├── agente/                       instrucciones y consultas de ejemplo
 └── docs/                         guía, guion y novedades

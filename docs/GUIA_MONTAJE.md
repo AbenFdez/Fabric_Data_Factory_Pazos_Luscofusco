@@ -68,7 +68,9 @@ Si aparece *Information is required about data privacy*, configura los niveles d
 
 ### Dataflow para el directo
 
-Duplica el dataflow como `df_resenas_directo`, cambia el origen a `resenas_directo.csv` (40 filas) y **quita el destino de datos** para no sobrescribir la tabla buena. En la charla solo se enseña su vista previa.
+Duplica el dataflow como `df_resenas_directo`, cambia el origen a `resenas_directo.csv` (40 filas) y **quita el destino de datos** para no sobrescribir la tabla buena. En la charla se enseña su vista previa y se usa el nuevo Copilot.
+
+Comprueba que tienes activada la **nueva experiencia de Copilot** (vista previa): hay un interruptor para pasar de la anterior a la nueva. Prueba antes los [prompts](../dataflow/04_prompts_copilot.md) y borra la consulta que crean.
 
 ## 5 · Notebooks
 
@@ -143,4 +145,4 @@ En la primera ejecución del `05`, las reservas 3979 y 3993 bajan 30 €: de 401
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código SQL y Power Query se ha validado con un analizador, sin ejecutarla.
-- **Pendiente de probar en tu tenant:** el Copy job, el Dataflow con AI Prompt, el pipeline y el agente.
+- **Pendiente de probar en tu tenant:** el Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.

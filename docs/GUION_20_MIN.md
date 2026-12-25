@@ -1,6 +1,8 @@
 # Guion de 20 minutos
 
-Pensado como **charla completa de 20 minutos**, con unos 10 de demo. Si los 20 minutos son solo de demo, amplía los bloques 3 y 4 con el montaje del Copy job y la evaluación de la IA.
+Sesión sobre las **novedades de Fabric Data Factory presentadas en Microsoft Ignite 2026**.
+
+Pensado como **charla completa de 20 minutos**, con unos 10 de demo. Si los 20 minutos son solo de demo, amplía los bloques 3, 4 y 5 con el montaje del Copy job y la evaluación de la IA.
 
 **Idea que se tienen que llevar:** la IA no arregla los datos por ti. Data Factory permite prepararlos, clasificarlos y comprobarlos en el mismo flujo.
 
@@ -8,12 +10,13 @@ Pensado como **charla completa de 20 minutos**, con unos 10 de demo. Si los 20 m
 |---|---|---|
 | 0:00 – 2:00 | 1 · El problema | Presentación |
 | 2:00 – 5:00 | 2 · Novedades y arquitectura | Presentación |
-| 5:00 – 8:00 | 3 · Ingesta incremental | SQL y Copy job |
-| 8:00 – 12:00 | 4 · De texto a columnas con IA | Dataflow Gen2 |
-| 12:00 – 13:00 | 5 · Orquestación | Pipeline |
-| 13:00 – 15:30 | 6 · Preguntas al agente | Agente de datos |
-| 15:30 – 18:00 | 7 · ¿Nos fiamos? | Notebook 02 y presentación |
-| 18:00 – 20:00 | 8 · Cierre y preguntas | Presentación |
+| 5:00 – 7:00 | 3 · Ingesta incremental | SQL y Copy job |
+| 7:00 – 10:00 | **4 · Novedad: preparar datos con el nuevo Copilot** | Dataflow Gen2 |
+| 10:00 – 13:00 | 5 · De texto a columnas con IA | Dataflow Gen2 |
+| 13:00 – 13:30 | 6 · Orquestación | Pipeline |
+| 13:30 – 15:30 | 7 · Preguntas al agente | Agente de datos |
+| 15:30 – 18:00 | 8 · ¿Nos fiamos? | Notebook 02 y presentación |
+| 18:00 – 20:00 | 9 · Cierre y preguntas | Presentación |
 
 ## 1 · El problema
 
@@ -24,7 +27,8 @@ Es la reseña `R0497`. Presenta Pazos Luscofusco: seis hoteles, 4.000 reservas y
 ## 2 · Novedades y arquitectura
 
 - «Listos para IA» significa cuatro cosas: actualizados, limpios, con contexto y con permisos.
-- En Ignite 2026, Microsoft presentó este enfoque en la sesión BRK353.
+- Qué se presentó en Ignite 2026 para Data Factory: el nuevo Copilot en Dataflow Gen2, Mapping Data Flows y más destinos.
+- Separa lo nuevo de lo que ya existía: Copy job y AI Prompt son anteriores.
 - Enseña el recorrido: SQL y ficheros → Data Factory → lakehouse → agente.
 - Di en voz alta qué está en vista previa. Está en [NOVEDADES.md](NOVEDADES.md).
 
@@ -36,9 +40,17 @@ Es la reseña `R0497`. Presenta Pazos Luscofusco: seis hoteles, 4.000 reservas y
 
 > «Aquí no hay CDC. Es una fecha de modificación. Es sencillo, pero tiene un precio: si alguien borra una fila, no nos enteramos. Por eso cancelamos y no borramos.»
 
-## 4 · De texto a columnas con IA
+## 4 · Novedad: preparar datos con el nuevo Copilot
 
 1. Abre `df_resenas_directo` y enseña `resenas_origen`: nombres distintos para el mismo pazo, notas de 1 a 5 y de 1 a 10, un teléfono.
+2. Lanza los [prompts 1 y 2](../dataflow/04_prompts_copilot.md). Lee en voz alta la aprobación que pide, si aparece.
+3. Comprueba el resultado: seis pazos y 40 reseñas.
+
+> «Esto es lo nuevo de Ignite. Copilot me ayuda a construir el flujo, pero quien comprueba el resultado soy yo.»
+
+## 5 · De texto a columnas con IA
+
+1. En el mismo dataflow, abre la función `fn_preparar_resenas`, escrita y revisada de antemano.
 2. Pasa a `resenas_ia` y enseña `texto_seguro`.
 
 > «Antes de llamar a la IA, quito los datos de contacto. Lo que no envío no tengo que protegerlo después.»
@@ -48,11 +60,11 @@ Es la reseña `R0497`. Presenta Pazos Luscofusco: seis hoteles, 4.000 reservas y
 
 La vista previa puede tardar. Déjala cargada antes de empezar y no la refresques en directo.
 
-## 5 · Orquestación
+## 6 · Orquestación
 
 Abre el **historial** de `pl_luscofusco`. No lo ejecutes: tarda y vuelve a llamar a la IA 600 veces.
 
-## 6 · Preguntas al agente
+## 7 · Preguntas al agente
 
 1. *¿Qué pazo tuvo más quejas entre octubre y diciembre de 2026?* → Pazo do Souto Vello.
 2. *¿De qué se quejan? Enséñame tres ejemplos.* → Calefacción y agua caliente.
@@ -62,7 +74,7 @@ Abre la consulta que ha generado para la primera respuesta.
 
 > «3,82. El Pazo do Solpor tiene un 3,81. Con la nota son iguales. Con el texto, uno tiene la calefacción rota.»
 
-## 7 · ¿Nos fiamos?
+## 8 · ¿Nos fiamos?
 
 Enseña la tabla de acierto de `02_evaluar_ia`, **con las cifras de tu propia ejecución**.
 
@@ -70,7 +82,7 @@ Enseña la tabla de acierto de `02_evaluar_ia`, **con las cifras de tu propia ej
 
 Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras y no basar un proceso crítico en funciones en vista previa.
 
-## 8 · Cierre
+## 9 · Cierre
 
 - El dato que avisa puede estar en un texto que nadie lee.
 - Limpia y protege antes de llamar a la IA; valida después.
@@ -81,6 +93,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 - [ ] Capacidad encendida al menos 30 minutos antes.
 - [ ] SQL `05` **sin ejecutar** y Copy job al día.
 - [ ] Vista previa del dataflow cargada.
+- [ ] Nueva experiencia de Copilot activada y prompts probados hoy.
 - [ ] Pipeline con una ejecución correcta en el historial.
 - [ ] Las tres preguntas del agente probadas hoy.
 - [ ] Acierto real de la IA apuntado.
@@ -92,6 +105,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 | Si falla… | Haz esto |
 |---|---|
 | El Copy job tarda | Enseña la ejecución del ensayo en el historial |
+| Copilot no responde o se equivoca | Enseña la captura del ensayo y sigue: el resto no depende de él |
 | La IA no responde | Abre `silver.resenas_ia`, ya calculada |
 | El agente no responde | Ejecuta la primera consulta de `agente/consultas_ejemplo.sql` en el SQL analytics endpoint |
 | No hay red | Capturas del ensayo |
