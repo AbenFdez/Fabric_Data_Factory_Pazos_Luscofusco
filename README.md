@@ -1,6 +1,6 @@
 # Pazos Luscofusco · Datos listos para IA con Fabric Data Factory
 
-<p align="center"><img src="assets/logo-pazos-luscofusco.svg" alt="Logo de Pazos Luscofusco" width="380"></p>
+<p align="center"><img src="assets/logo-pazos-luscofusco.png" alt="Logo de Pazos Luscofusco: un pazo gallego con torre al anochecer" width="320"></p>
 
 Datos, código y guía para montar una demo de **Fabric Data Factory** inspirada en la sesión de Microsoft Ignite 2026 [*AI-ready data integration with Fabric Data Factory* (BRK353)](https://www.youtube.com/watch?v=MbHxAdZqUd0). Es un ejemplo propio, no el material de esa sesión.
 
@@ -46,6 +46,7 @@ flowchart LR
 ## Contenido
 
 ```
+├── assets/                       logo de la empresa ficticia e icono del área de trabajo
 ├── generar_datos.py              genera todos los datos (solo Python estándar)
 ├── datos/
 │   ├── operacional/              pazos (6), clientes (900) y reservas (4.000) en CSV

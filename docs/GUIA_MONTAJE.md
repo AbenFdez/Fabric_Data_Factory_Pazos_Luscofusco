@@ -8,6 +8,8 @@ Los nombres de menús están en inglés, como en la interfaz de Fabric. Pueden v
 - Copilot activado en el tenant y en la capacidad, y una región compatible.
 - Permiso para crear elementos en un área de trabajo, por ejemplo `Luscofusco`.
 
+Puedes usar [`assets/workspace-icono.jpg`](../assets/workspace-icono.jpg) como imagen del área de trabajo, en *Workspace settings → General*.
+
 Monta todo **al menos un día antes**. En directo solo se repiten los pasos cortos.
 
 ## 1 · Base de datos SQL
