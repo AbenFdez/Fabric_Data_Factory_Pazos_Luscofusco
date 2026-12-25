@@ -5,7 +5,11 @@ Los nombres de menús están en inglés, como en la interfaz de Fabric. Pueden v
 ## Qué necesitas
 
 - Una capacidad de Fabric **de pago, F2 o superior**. La IA y el agente [no funcionan en una capacidad de prueba](https://learn.microsoft.com/en-us/training/modules/manage-copilot-fabric/enable-copilot). El resto sí.
-- Copilot activado en el tenant y en la capacidad, y una región compatible.
+- Copilot activado en el tenant y en la capacidad, y una región compatible. El ajuste está en *Admin portal → Tenant settings*:
+
+  ![Ajuste de Copilot y agentes de IA activado para toda la organización](capturas/00-ajuste-copilot.png)
+
+- El área de trabajo **asignada a esa capacidad**, en *Workspace settings*. Tener la capacidad encendida no la asigna, y el aviso «Trials activated» de la cabecera es la prueba personal del usuario, no la capacidad del área de trabajo.
 - Permiso para crear elementos en un área de trabajo, por ejemplo `Luscofusco`.
 
 Puedes usar [`assets/workspace-icono.jpg`](../assets/workspace-icono.jpg) como imagen del área de trabajo, en *Workspace settings → General*.
