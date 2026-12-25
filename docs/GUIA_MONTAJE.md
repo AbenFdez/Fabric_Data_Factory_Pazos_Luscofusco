@@ -78,7 +78,9 @@ La última consulta de la captura es la comprobación. Las líneas anteriores so
 
    ![Review + save con la programación de 15 minutos por defecto](capturas/14-copyjob-revision.png)
 
- La primera ejecución copia todo: 6, 900 y 4.000 filas.
+La primera ejecución copia todo (*Full load*): 6, 900 y 4.000 filas.
+
+![Copy job en curso con las tres tablas en cola](capturas/15-copyjob-en-curso.png)
 
 > **¿Por qué no CDC?** La [tabla de conectores de Microsoft](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) no incluye SQL database en Fabric como origen de CDC. Por eso se usa una columna de fecha.
 >
