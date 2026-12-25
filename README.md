@@ -1,6 +1,6 @@
 # Pazos Luscofusco · Datos listos para IA con Fabric Data Factory
 
-<p align="center"><img src="assets/logo-pazos-luscofusco.png" alt="Logo de Pazos Luscofusco: un pazo gallego con torre al anochecer" width="320"></p>
+<p align="center"><img src="assets/logo-pazos-luscofusco.png" alt="Logo de Pazos Luscofusco, cadena hotelera de Galicia" width="320"></p>
 
 Datos, código y guía para una sesión sobre las **novedades de Fabric Data Factory que se presentaron en Microsoft Ignite 2026** para integrar datos listos para IA. La demo enseña el nuevo Copilot de Dataflow Gen2 junto con las piezas que completan el flujo: Copy job, AI Prompt, pipelines y agentes de datos.
 
