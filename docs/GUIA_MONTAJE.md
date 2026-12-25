@@ -66,7 +66,10 @@ La última consulta de la captura es la comprobación. Las líneas anteriores so
 
    ![Settings completo: Append y modificado_en en las tres tablas](capturas/11-copyjob-settings-completo.png)
 
-6. En **Map to destination**, usa el esquema `bronze` y los nombres `pazos`, `clientes` y `reservas`.
+6. En **Map to destination**, el esquema viene como `dbo`. **Cámbialo por `bronze` en las tres tablas** y deja los nombres como están. La captura muestra la pantalla antes del cambio:
+
+   ![Map to destination con el esquema dbo por defecto](capturas/12-copyjob-destino-por-defecto.png)
+
 7. Configúralo para ejecutarse **una vez**, sin programación, o copiará los cambios antes de que los enseñes. Ejecútalo. La primera ejecución copia todo: 6, 900 y 4.000 filas.
 
 > **¿Por qué no CDC?** La [tabla de conectores de Microsoft](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) no incluye SQL database en Fabric como origen de CDC. Por eso se usa una columna de fecha.
