@@ -24,6 +24,12 @@ Pensado como **charla completa de 20 minutos**, con unos 10 de demo. Si los 20 m
 
 Es la reseña `R0497`. Presenta Pazos Luscofusco, una cadena hotelera constituida por seis pazos de Galicia, de Fisterra a Ribadeo y de Cambados al Courel: 4.000 reservas y 600 reseñas en cuatro idiomas. Empresa y datos ficticios.
 
+**La historia de la cadena, en 30 segundos:**
+
+> «Todo empieza con dos hermanos que heredan un pazo en ruinas en Fisterra. Todos les dicen que lo vendan, y ellos lo levantan. Después llegan otros cinco: uno con viñas, otro con un jardín de camelias, otro en el que había crecido una higuera en el salón. El último, en el Courel, se come el presupuesto, y deciden aguantar con la calefacción vieja un par de inviernos más. Quedaos con ese detalle.»
+
+En el bloque 7, cuando el agente responda «calefacción», la historia se cierra sola.
+
 ## 2 · Novedades y arquitectura
 
 - «Listos para IA» significa cuatro cosas: actualizados, limpios, con contexto y con permisos.

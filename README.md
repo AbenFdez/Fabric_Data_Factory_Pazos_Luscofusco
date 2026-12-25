@@ -23,24 +23,48 @@ El detalle de qué es nuevo y qué ya existía está en [Novedades y estado](doc
 | **Pazo da Ribeira Fonda** | Castro Caldelas | Ourense | Ribeira Sacra | 16 |
 | **Pazo do Faro Novo** | Ribadeo | Lugo | A Mariña | 20 |
 
+Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
+
+## La historia de la cadena
+
+*Luscofusco* es como se llama en gallego al momento en que ya no es de día y todavía no es de noche. Así estaban casi todos estos pazos cuando empezó la historia: a medio apagar.
+
 <table>
   <tr>
-    <td align="center" width="33%"><img src="assets/pazos/pazo-do-solpor.jpg" alt="Emblema del Pazo do Solpor" width="250"><br><b>Pazo do Solpor</b><br>Fisterra, A Coruña</td>
-    <td align="center" width="33%"><img src="assets/pazos/pazo-da-lua-chea.jpg" alt="Emblema del Pazo da Lúa Chea" width="250"><br><b>Pazo da Lúa Chea</b><br>Cambados, Pontevedra</td>
-    <td align="center" width="33%"><img src="assets/pazos/pazo-do-souto-vello.jpg" alt="Emblema del Pazo do Souto Vello" width="250"><br><b>Pazo do Souto Vello</b><br>Folgoso do Courel, Lugo</td>
+    <td align="center" width="230"><img src="assets/pazos/pazo-do-solpor.jpg" alt="Emblema del Pazo do Solpor" width="210"></td>
+    <td><b>2011 · Pazo do Solpor</b> (Fisterra)<br><i>El primero</i><br><br>Llevaba más de treinta años cerrado cuando los hermanos <b>Sabela y Martiño Outeiral</b> lo heredaron de su abuela. El viento había arrancado medio tejado y la torre servía de refugio a las gaviotas. Todos les aconsejaron vender. Ellos pidieron un crédito, aprendieron cantería con los vecinos y tardaron tres años en abrir las primeras ocho habitaciones. La primera noche, los huéspedes salieron al acantilado a ver ponerse el sol. De ahí salió el nombre de la cadena.</td>
   </tr>
   <tr>
-    <td align="center" width="33%"><img src="assets/pazos/pazo-das-camelias-brancas.jpg" alt="Emblema del Pazo das Camelias Brancas" width="250"><br><b>Pazo das Camelias Brancas</b><br>Vedra, A Coruña</td>
-    <td align="center" width="33%"><img src="assets/pazos/pazo-da-ribeira-fonda.jpg" alt="Emblema del Pazo da Ribeira Fonda" width="250"><br><b>Pazo da Ribeira Fonda</b><br>Castro Caldelas, Ourense</td>
-    <td align="center" width="33%"><img src="assets/pazos/pazo-do-faro-novo.jpg" alt="Emblema del Pazo do Faro Novo" width="250"><br><b>Pazo do Faro Novo</b><br>Ribadeo, Lugo</td>
+    <td align="center" width="230"><img src="assets/pazos/pazo-da-lua-chea.jpg" alt="Emblema del Pazo da Lúa Chea" width="210"></td>
+    <td><b>2013 · Pazo da Lúa Chea</b> (Cambados)<br><i>El que se unió por convicción</i><br><br>No estaba en ruinas: era la casa de una familia de viticultores que ya no podía mantenerla solo con el vino. Propusieron a los Outeiral un trato sencillo: ellos seguían con las viñas y la cadena se ocupaba de los huéspedes. Hoy es el pazo más grande, y la vendimia se sigue haciendo a mano.</td>
+  </tr>
+  <tr>
+    <td align="center" width="230"><img src="assets/pazos/pazo-das-camelias-brancas.jpg" alt="Emblema del Pazo das Camelias Brancas" width="210"></td>
+    <td><b>2015 · Pazo das Camelias Brancas</b> (Vedra)<br><i>El que puso una condición</i><br><br><b>Dona Carme</b>, su última propietaria, cuidó el jardín ella sola durante cuarenta años. Aceptó unirse con una única cláusula: que no se arrancase ninguna camelia. La reforma se dibujó alrededor de los árboles, y por eso el pasillo del ala este hace una curva que ningún arquitecto habría elegido.</td>
+  </tr>
+  <tr>
+    <td align="center" width="230"><img src="assets/pazos/pazo-da-ribeira-fonda.jpg" alt="Emblema del Pazo da Ribeira Fonda" width="210"></td>
+    <td><b>2019 · Pazo da Ribeira Fonda</b> (Castro Caldelas)<br><i>El que se había tragado el monte</i><br><br>Abandonado desde los años setenta. Para llegar a la puerta hubo que abrir camino entre las zarzas, y dentro había crecido una higuera en el salón. Se recuperaron primero los bancales de viña, después la capilla y al final la casa. Fueron cuatro años de obra para dieciséis habitaciones.</td>
+  </tr>
+  <tr>
+    <td align="center" width="230"><img src="assets/pazos/pazo-do-faro-novo.jpg" alt="Emblema del Pazo do Faro Novo" width="210"></td>
+    <td><b>2021 · Pazo do Faro Novo</b> (Ribadeo)<br><i>El que volvió a encenderse</i><br><br>La casa quedó vacía cuando se marchó el último farero. Durante la reforma apareció su cuaderno, con el tiempo que hizo cada día durante veintidós años. Hoy está en recepción, y la linterna se enciende cada noche a la hora del luscofusco.</td>
+  </tr>
+  <tr>
+    <td align="center" width="230"><img src="assets/pazos/pazo-do-souto-vello.jpg" alt="Emblema del Pazo do Souto Vello" width="210"></td>
+    <td><b>2024 · Pazo do Souto Vello</b> (Folgoso do Courel)<br><i>El último y el más difícil</i><br><br>Solo quedaban en pie los muros, la torre y el hórreo. Se rehízo con pizarra y castaño del propio valle, pero el presupuesto se agotó antes de terminar. Hubo que elegir, y se decidió <b>conservar la vieja instalación de calefacción</b> «un par de inviernos más». Recuerda este detalle: volverá a aparecer.</td>
   </tr>
 </table>
 
-Los concellos son reales; los pazos, no. Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
+En trece años, dos hermanos con una casa en ruinas reunieron **seis pazos y 130 habitaciones**. Cada uno llegó con su manera de trabajar: uno apuntaba las reservas en una libreta, otro en una hoja de cálculo y otro en el calendario de la cocina. En **enero de 2025** se estrenó el sistema de reservas común, y ahí empiezan los datos de este repositorio.
 
-## La historia
+> La historia, los pazos y las personas son inventados. Los concellos son reales.
 
-En otoño de 2026, el **Pazo do Souto Vello** tiene una nota media de **3,82 sobre 5**, casi igual que la del Pazo do Solpor (3,81). Mirando la nota no pasa nada. Pero **21 de sus 28 reseñas contienen una queja**, frente a 5 de 16 en Solpor, y 17 hablan de calefacción o agua caliente.
+## El problema
+
+Las reservas ya están en un solo sitio. Las opiniones, no: llegan de varios portales, en cuatro idiomas y con notas en escalas distintas. Y nadie tiene tiempo de leerlas todas.
+
+En otoño de 2026, el **Pazo do Souto Vello** tiene una nota media de **3,82 sobre 5**, casi igual que la del Pazo do Solpor (3,81). Mirando la nota no pasa nada. Pero **21 de sus 28 reseñas contienen una queja**, frente a 5 de 16 en Solpor, y 17 hablan de calefacción o agua caliente. Aquel par de inviernos más ha terminado.
 
 El dato estaba en el texto. La demo lo convierte en columnas que un informe o un agente pueden consultar.
 
