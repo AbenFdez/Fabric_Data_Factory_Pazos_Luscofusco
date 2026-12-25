@@ -82,6 +82,12 @@ La primera ejecución copia todo (*Full load*): 6, 900 y 4.000 filas.
 
 ![Copy job en curso con las tres tablas en cola](capturas/15-copyjob-en-curso.png)
 
+Al terminar, las tres tablas deben estar en *Succeeded*, con **4.906 filas** leídas y escritas. En nuestra prueba tardó 41 segundos.
+
+![Primera carga completa: 6 pazos, 900 clientes y 4.000 reservas](capturas/16-copyjob-primera-carga.png)
+
+La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 17 de diciembre de 2026 a las 12:00, y la siguiente ejecución solo leerá lo modificado después.
+
 > **¿Por qué no CDC?** La [tabla de conectores de Microsoft](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) no incluye SQL database en Fabric como origen de CDC. Por eso se usa una columna de fecha.
 >
 > Esto tiene un límite importante: **los borrados no viajan**. En este modelo una reserva no se borra, se marca como `Cancelada`.
@@ -194,5 +200,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06` y la carga de ficheros en el lakehouse.
-- **Pendiente de probar en Fabric:** el Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06` la carga de ficheros en el lakehouse y la primera carga del Copy job.
+- **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.

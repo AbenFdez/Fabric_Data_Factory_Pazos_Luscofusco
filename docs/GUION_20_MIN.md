@@ -44,7 +44,7 @@ En el bloque 7, cuando el agente responda «calefacción», la historia se cierr
 
    ![Resultado del script: tres reservas nuevas y dos modificadas](capturas/directo-01-cambios-sql.png)
 
-2. Lanza `cj_reservas`. Mientras corre, enseña la columna `modificado_en` en su configuración.
+2. Lanza `cj_reservas`. La carga inicial tardó 41 segundos en el ensayo: aprovecha la espera para señalar la columna **Upper bound**, que es la última fecha copiada.
 3. Enseña el resultado: **5 filas leídas en `reservas`, no 4.000**.
 
 > «Aquí no hay CDC. Es una fecha de modificación. Es sencillo, pero tiene un precio: si alguien borra una fila, no nos enteramos. Por eso cancelamos y no borramos.»
