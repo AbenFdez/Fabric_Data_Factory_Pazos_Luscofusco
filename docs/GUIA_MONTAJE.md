@@ -74,7 +74,11 @@ La última consulta de la captura es la comprobación. Las líneas anteriores so
 
    ![Las tres tablas en bronze y los tipos de columna de clientes](capturas/13-copyjob-destino-bronze.png)
 
-7. Configúralo para ejecutarse **una vez**, sin programación, o copiará los cambios antes de que los enseñes. Ejecútalo. La primera ejecución copia todo: 6, 900 y 4.000 filas.
+7. En **Review + save**, el Copy job viene programado cada 15 minutos. **Cambia *Run on schedule* por *Run once***, o copiará los cambios antes de que los enseñes. La captura muestra la pantalla antes del cambio. Después, pulsa **Save + Run**.
+
+   ![Review + save con la programación de 15 minutos por defecto](capturas/14-copyjob-revision.png)
+
+ La primera ejecución copia todo: 6, 900 y 4.000 filas.
 
 > **¿Por qué no CDC?** La [tabla de conectores de Microsoft](https://learn.microsoft.com/en-us/fabric/data-factory/cdc-copy-job) no incluye SQL database en Fabric como origen de CDC. Por eso se usa una columna de fecha.
 >
