@@ -8,7 +8,20 @@ Datos, código y guía para una sesión sobre las **novedades de Fabric Data Fac
 
 El detalle de qué es nuevo y qué ya existía está en [Novedades y estado](docs/NOVEDADES.md).
 
-**Pazos Luscofusco** es una cadena **ficticia** de seis hoteles en pazos gallegos. Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
+## La empresa
+
+**Pazos Luscofusco** es una cadena hotelera **ficticia** constituida por seis pazos de Galicia:
+
+| Pazo | Concello | Provincia | Zona | Habitaciones |
+|---|---|---|---|---:|
+| **Pazo do Solpor** | Fisterra | A Coruña | Costa da Morte | 24 |
+| **Pazo da Lúa Chea** | Cambados | Pontevedra | Rías Baixas | 30 |
+| **Pazo do Souto Vello** | Folgoso do Courel | Lugo | Serra do Courel | 18 |
+| **Pazo das Camelias Brancas** | Vedra | A Coruña | Val do Ulla | 22 |
+| **Pazo da Ribeira Fonda** | Castro Caldelas | Ourense | Ribeira Sacra | 16 |
+| **Pazo do Faro Novo** | Ribadeo | Lugo | A Mariña | 20 |
+
+Los concellos son reales; los pazos, no. Todos los datos son sintéticos: clientes, reservas, reseñas y portales son inventados.
 
 ## La historia
 

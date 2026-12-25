@@ -22,7 +22,7 @@ Pensado como **charla completa de 20 minutos**, con unos 10 de demo. Si los 20 m
 
 > «Este huésped ha puesto un 10 sobre 10. Y ha escrito: *"Un edificio con mucho encanto. El radiador de la habitación estaba helado y nadie lo arregló."* Si solo miro la nota, no me entero.»
 
-Es la reseña `R0497`. Presenta Pazos Luscofusco: seis hoteles, 4.000 reservas y 600 reseñas en cuatro idiomas. Empresa y datos ficticios.
+Es la reseña `R0497`. Presenta Pazos Luscofusco, una cadena hotelera constituida por seis pazos de Galicia, de Fisterra a Ribadeo y de Cambados al Courel: 4.000 reservas y 600 reseñas en cuatro idiomas. Empresa y datos ficticios.
 
 ## 2 · Novedades y arquitectura
 
