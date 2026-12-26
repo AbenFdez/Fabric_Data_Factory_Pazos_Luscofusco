@@ -143,7 +143,7 @@ in
     Origen
 ```
 
-   Los pazos quedan bien escritos, las notas van de 1 a 5 y `texto_seguro` ya no tiene espacios de más ni datos de contacto. La captura es de antes de cambiar el nombre a la consulta:
+   Los pazos quedan bien escritos, las notas van de 1 a 5 y `texto_seguro` ya no tiene espacios de más ni datos de contacto.
 
    ![Reseñas limpias con fn_preparar_resenas](capturas/25-dataflow-resenas-limpias.png)
 
