@@ -147,7 +147,10 @@ in
 
    ![Reseñas limpias con fn_preparar_resenas](capturas/25-dataflow-resenas-limpias.png)
 
-5. Con `resenas_ia` seleccionada, **Add column → Add AI Prompt column**. Usa el nombre, la columna de contexto y el texto de [`02_prompt_ia.md`](../dataflow/02_prompt_ia.md).
+5. Con `resenas_ia` seleccionada, abre **Add column → AI Prompt column**. Usa el nombre, la columna de contexto y el texto de [`02_prompt_ia.md`](../dataflow/02_prompt_ia.md). Marca solo `texto_seguro`, al final de la lista:
+
+   ![Cuadro de AI Prompt sin rellenar](capturas/26-dataflow-ai-prompt.png)
+
 6. Añade un último paso con el botón **fx**. Sustituye el nombre del paso si el tuyo es distinto:
 
 ```powerquery
