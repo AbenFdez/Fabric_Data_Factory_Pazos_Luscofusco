@@ -171,6 +171,10 @@ Devuelve únicamente un objeto JSON en una línea, sin comillas de código ni ex
 Ejemplo de respuesta: {"idioma":"gl","sentimiento":"negativo","tema":"wifi"}
 ```
 
+   Si aparece *Information is required about data privacy*, pulsa **Continue** y pon el Lakehouse en **Organizational**, el mismo nivel que usa la conexión de IA. No marques *Ignore Privacy Levels checks*:
+
+   ![Niveles de privacidad del Lakehouse](capturas/27-dataflow-privacidad.png)
+
 6. Añade un último paso con el botón **fx**. Sustituye el nombre del paso si el tuyo es distinto:
 
 ```powerquery
@@ -179,8 +183,6 @@ Ejemplo de respuesta: {"idioma":"gl","sentimiento":"negativo","tema":"wifi"}
 
 7. Destino de `resenas_ia`: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**. Si no ves los esquemas, busca en las opciones avanzadas de la conexión la navegación por jerarquía completa.
 8. Publica y ejecuta. Resultado esperado: 600 filas.
-
-Si aparece *Information is required about data privacy*, configura los niveles de privacidad de los orígenes. No los ignores sin revisar qué datos salen.
 
 > **Coste.** Cada ejecución completa hace una llamada por reseña, unas 600, y la vista previa también consume. Aparece como *AI Functions* en la aplicación de métricas de capacidad. En producción, procesa solo las reseñas nuevas.
 
