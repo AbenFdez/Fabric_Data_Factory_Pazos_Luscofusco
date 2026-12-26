@@ -226,6 +226,10 @@ fn_validar_ia(#"Added AI prompt column")
 
    ![Ejecución correcta en 1 minuto y 33 segundos, sobre la que falló](capturas/37-dataflow-ejecucion.png)
 
+   En el lakehouse, `silver.resenas_ia` tiene 600 filas, con idioma, sentimiento y tema:
+
+   ![silver.resenas_ia con 600 filas clasificadas por la IA](capturas/39-silver-resenas-ia.png)
+
    La consulta `resenas_ia` completa está en [`05_resenas_ia.pq`](../dataflow/05_resenas_ia.pq), por si tienes que rehacerla.
 
 > **Coste.** Cada ejecución completa hace una llamada por reseña, unas 600, y la vista previa también consume. Aparece como *AI Functions* en la aplicación de métricas de capacidad. En producción, procesa solo las reseñas nuevas.
