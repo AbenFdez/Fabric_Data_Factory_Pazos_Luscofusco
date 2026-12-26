@@ -114,7 +114,15 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 
    ![Panel Queries con las dos funciones](capturas/20-dataflow-dos-funciones.png)
 
-3. **Get data → Lakehouse** y elige `Files/datos/resenas/resenas_portales.csv`. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
+3. Abre el menú del icono con el cilindro naranja y pulsa **More…**. No uses *Text/CSV*, que es para ficheros de fuera del lakehouse.
+
+   ![Menú New source con la opción More](capturas/21-dataflow-menu-origen.png)
+
+   Elige `lh_luscofusco` y despliega **Files**. Las vistas `queryinsights` y `sys` son internas de Fabric; ignóralas.
+
+   ![Contenido de lh_luscofusco, con la carpeta Files arriba](capturas/22-dataflow-elegir-datos.png)
+
+   Elige `Files/datos/resenas/resenas_portales.csv`. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
 4. Nueva consulta en blanco `resenas_ia`, con esta fórmula:
 
 ```powerquery
