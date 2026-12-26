@@ -126,7 +126,14 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 
    ![Carpeta resenas marcada, con sus tres ficheros a la derecha](capturas/23-dataflow-carpeta-resenas.png)
 
-   Ya en el editor, abre `resenas_portales.csv` desde la columna *Content*. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
+   Ya en el editor, haz clic en la palabra verde **[Table]** de la fila `resenas_portales.csv`. Fabric detecta solo el separador `;` y los encabezados.
+
+   En *Query settings → Name*, llama a la consulta `resenas_origen`. Cambia el nombre de la consulta, no el de la columna *Name* de la tabla.
+
+   ![Reseñas cargadas, antes de borrar el último paso](capturas/24-dataflow-resenas-origen.png)
+
+   **Borra el último paso, *Changed column type***: la función espera texto. No le pongas destino de datos a esta consulta.
+
 4. Nueva consulta en blanco `resenas_ia`, con esta fórmula:
 
 ```powerquery
