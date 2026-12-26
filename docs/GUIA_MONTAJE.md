@@ -204,7 +204,11 @@ fn_validar_ia(#"Added AI prompt column")
    Deja **Use automatic settings** activado: sustituye la tabla en cada ejecución. Comprueba los tipos y pulsa **Save settings**:
 
    ![Las 12 columnas y sus tipos](capturas/33-dataflow-destino-columnas.png)
-8. Publica y ejecuta. Resultado esperado: 600 filas.
+
+   Antes de ejecutar, pasa el ratón por **Data destination** y confirma el esquema `silver` y el método *Replace*:
+
+   ![Destino: LuscoFusco, lh_luscofusco, silver, resenas_ia, Replace](capturas/34-dataflow-destino-resumen.png)
+8. Comprueba que `resenas_origen` no tiene destino y pulsa **Home → Save & run**. El progreso se ve en **Recent runs**. Resultado esperado: 600 filas.
 
 > **Coste.** Cada ejecución completa hace una llamada por reseña, unas 600, y la vista previa también consume. Aparece como *AI Functions* en la aplicación de métricas de capacidad. En producción, procesa solo las reseñas nuevas.
 
