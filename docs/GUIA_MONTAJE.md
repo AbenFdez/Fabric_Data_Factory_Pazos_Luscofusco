@@ -197,7 +197,13 @@ fn_validar_ia(#"Added AI prompt column")
 
    ![Opciones avanzadas del destino, las tres en True](capturas/31-dataflow-destino-conexion.png)
 
-   Destino: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**.
+   Marca **New table**, abre `LuscoFusco → lh_luscofusco`, selecciona **`silver`** y llama a la tabla `resenas_ia`. *Next* no se activa hasta elegir el esquema:
+
+   ![Nueva tabla resenas_ia, antes de elegir el esquema](capturas/32-dataflow-destino-tabla.png)
+
+   Deja **Use automatic settings** activado: sustituye la tabla en cada ejecución. Comprueba los tipos y pulsa **Save settings**:
+
+   ![Las 12 columnas y sus tipos](capturas/33-dataflow-destino-columnas.png)
 8. Publica y ejecuta. Resultado esperado: 600 filas.
 
 > **Coste.** Cada ejecución completa hace una llamada por reseña, unas 600, y la vista previa también consume. Aparece como *AI Functions* en la aplicación de métricas de capacidad. En producción, procesa solo las reseñas nuevas.
