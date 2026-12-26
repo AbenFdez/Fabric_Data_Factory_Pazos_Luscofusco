@@ -212,6 +212,10 @@ fn_validar_ia(#"Added AI prompt column")
 
    ![Menú de resenas_origen con Enable staging marcado](capturas/35-dataflow-staging.png)
 
+   Cuando el staging está desactivado, el nombre de la consulta aparece en *cursiva*:
+
+   ![Las cuatro consultas en cursiva, sin staging](capturas/36-dataflow-sin-staging.png)
+
 9. Pulsa **Home → Save & run** una sola vez. El progreso se ve en **Recent runs**. Resultado esperado: 600 filas.
 
 > **Coste.** Cada ejecución completa hace una llamada por reseña, unas 600, y la vista previa también consume. Aparece como *AI Functions* en la aplicación de métricas de capacidad. En producción, procesa solo las reseñas nuevas.
