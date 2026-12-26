@@ -134,11 +134,18 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 
    **Borra el último paso, *Changed column type***: la función espera texto. No le pongas destino de datos a esta consulta.
 
-4. Nueva consulta en blanco `resenas_ia`, con esta fórmula:
+4. Crea otra **Blank query** con este código y llámala `resenas_ia`:
 
 ```powerquery
-= fn_preparar_resenas(resenas_origen)
+let
+    Origen = fn_preparar_resenas(resenas_origen)
+in
+    Origen
 ```
+
+   Los pazos quedan bien escritos, las notas van de 1 a 5 y `texto_seguro` ya no tiene espacios de más ni datos de contacto. La captura es de antes de cambiar el nombre a la consulta:
+
+   ![Reseñas limpias con fn_preparar_resenas](capturas/25-dataflow-resenas-limpias.png)
 
 5. Con `resenas_ia` seleccionada, **Add column → Add AI Prompt column**. Usa el nombre, la columna de contexto y el texto de [`02_prompt_ia.md`](../dataflow/02_prompt_ia.md).
 6. Añade un último paso con el botón **fx**. Sustituye el nombre del paso si el tuyo es distinto:
@@ -237,5 +244,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06` la carga de ficheros en el lakehouse y la primera carga del Copy job.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06` la carga de ficheros en el lakehouse la primera carga del Copy job y la función `fn_preparar_resenas`.
 - **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.
