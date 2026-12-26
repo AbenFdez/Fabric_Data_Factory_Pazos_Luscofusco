@@ -175,7 +175,7 @@ Ejemplo de respuesta: {"idioma":"gl","sentimiento":"negativo","tema":"wifi"}
 
    ![Niveles de privacidad del Lakehouse](capturas/27-dataflow-privacidad.png)
 
-   La IA responde con un JSON por reseña. En esta captura la columna aún se llama `Custom`, el nombre por defecto; **cámbialo por `respuesta_ia`** o el paso siguiente no la encontrará:
+   La IA responde con un JSON por reseña. Comprueba que la columna se llama `respuesta_ia` y no `Custom`, que es el nombre por defecto; si no, el paso siguiente no la encontrará. Puedes cambiarlo en la barra de fórmulas:
 
    ![Primeras respuestas de la IA en formato JSON](capturas/28-dataflow-respuesta-ia.png)
 

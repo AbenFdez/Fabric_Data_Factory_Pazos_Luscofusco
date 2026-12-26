@@ -89,6 +89,18 @@ Enseña la tabla de acierto de `02_evaluar_ia`, **con las cifras de tu propia ej
 
 > «Puedo medirlo porque los datos son sintéticos y sé la respuesta. Con datos reales, etiqueta a mano una muestra y haz lo mismo.»
 
+**La IA no siempre contesta lo mismo.** En el ensayo se ejecutó dos veces el mismo prompt con las mismas reseñas:
+
+| Reseña | Texto | 1.ª vez | 2.ª vez | Correcto |
+|---|---|---|---|---|
+| `R0035` | Las filloas del desayuno, inolvidables. | gallego | español | español |
+| `R0009` | O estacionamento fica muito longe. | español | español | portugués |
+| `R0031` | Voltaremos. A limpeza, de dez. | portugués | portugués | gallego |
+
+Son ejemplos sueltos, no el porcentaje de acierto. Las capturas son [la primera ejecución](capturas/ia-ejecucion-1.png) y [la segunda](capturas/28-dataflow-respuesta-ia.png).
+
+> «Vio "filloas" y pensó que era gallego. Volví a preguntarle lo mismo y cambió de opinión. Por eso se mide.»
+
 Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras y no basar un proceso crítico en funciones en vista previa.
 
 ## 9 · Cierre
