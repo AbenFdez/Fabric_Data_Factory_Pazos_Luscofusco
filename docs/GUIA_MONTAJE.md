@@ -193,7 +193,11 @@ fn_validar_ia(#"Added AI prompt column")
 
    ![Respuesta de la IA validada y separada en columnas](capturas/30-dataflow-ia-validada.png)
 
-7. Destino de `resenas_ia`: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**. Si no ves los esquemas, busca en las opciones avanzadas de la conexión la navegación por jerarquía completa.
+7. En **Data destination**, abajo a la derecha, pulsa **+ → Lakehouse**. No uses *Add default destination*, que afecta a todas las consultas. En **Advanced options**, activa la navegación por jerarquía completa para poder elegir el esquema:
+
+   ![Conexión del destino, con Advanced options](capturas/31-dataflow-destino-conexion.png)
+
+   Destino: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**.
 8. Publica y ejecuta. Resultado esperado: 600 filas.
 
 > **Coste.** Cada ejecución completa hace una llamada por reseña, unas 600, y la vista previa también consume. Aparece como *AI Functions* en la aplicación de métricas de capacidad. En producción, procesa solo las reseñas nuevas.
