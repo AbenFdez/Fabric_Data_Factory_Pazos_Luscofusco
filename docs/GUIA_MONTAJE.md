@@ -122,7 +122,11 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 
    ![Contenido de lh_luscofusco, con la carpeta Files arriba](capturas/22-dataflow-elegir-datos.png)
 
-   Elige `Files/datos/resenas/resenas_portales.csv`. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
+   Abre **Files → datos**, marca **resenas** y pulsa **Create**. El selector llega hasta la carpeta, no hasta el fichero:
+
+   ![Carpeta resenas marcada, con sus tres ficheros a la derecha](capturas/23-dataflow-carpeta-resenas.png)
+
+   Ya en el editor, abre `resenas_portales.csv` desde la columna *Content*. Delimitador `;`, codificación UTF-8, primera fila como encabezado. **Elimina el paso de cambio de tipo automático**: la función espera texto. Llama a la consulta `resenas_origen` y desactiva su carga.
 4. Nueva consulta en blanco `resenas_ia`, con esta fórmula:
 
 ```powerquery
