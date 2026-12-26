@@ -193,9 +193,9 @@ fn_validar_ia(#"Added AI prompt column")
 
    ![Respuesta de la IA validada y separada en columnas](capturas/30-dataflow-ia-validada.png)
 
-7. En **Data destination**, abajo a la derecha, pulsa **+ → Lakehouse**. No uses *Add default destination*, que afecta a todas las consultas. En **Advanced options**, activa la navegación por jerarquía completa para poder elegir el esquema:
+7. En **Data destination**, abajo a la derecha, pulsa **+ → Lakehouse**. No uses *Add default destination*, que afecta a todas las consultas. En **Advanced options**, comprueba que *Navigate using full hierarchy* está en **True**: es lo que permite elegir el esquema. Deja las otras dos opciones también en *True*:
 
-   ![Conexión del destino, con Advanced options](capturas/31-dataflow-destino-conexion.png)
+   ![Opciones avanzadas del destino, las tres en True](capturas/31-dataflow-destino-conexion.png)
 
    Destino: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**.
 8. Publica y ejecuta. Resultado esperado: 600 filas.
