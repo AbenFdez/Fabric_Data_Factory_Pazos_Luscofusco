@@ -73,7 +73,8 @@ El dato estaba en el texto. La demo lo convierte en columnas que un informe o un
 ```mermaid
 flowchart LR
     SQL[(SQL database<br/>reservas)] -->|Copy job incremental| B[bronze]
-    CSV[/CSV de portales<br/>reseñas/] -->|Dataflow Gen2 + AI Prompt| S[silver]
+    CSV[/CSV de portales<br/>reseñas/] -->|Load to Tables| B
+    B -->|Dataflow Gen2 + AI Prompt| S[silver]
     B -->|Notebook| G[gold]
     S -->|Notebook| G
     G --> A{{Agente de datos}}
@@ -89,7 +90,7 @@ flowchart LR
 | **Novedad de Ignite:** preparar datos conversando | Nuevo Copilot en Dataflow Gen2 | [Prompts](dataflow/04_prompts_copilot.md) |
 | Limpieza y clasificación con IA | Dataflow Gen2 `df_resenas_ia` | [`dataflow/`](dataflow) |
 | Modelo para consumo | Lakehouse `lh_luscofusco` y notebooks | [`notebooks/`](notebooks) |
-| Orquestación | Pipeline `pl_luscofusco` | [Guía, paso 6](docs/GUIA_MONTAJE.md#6--pipeline) |
+| Orquestación | Pipeline `pl_luscofusco` | [Guía, paso 7](docs/GUIA_MONTAJE.md#7--pipeline) |
 | Preguntas en lenguaje natural | Agente de datos `Agente_Luscofusco` | [`agente/`](agente) |
 
 ## Empieza aquí

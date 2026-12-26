@@ -98,7 +98,29 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 >
 > Esto tiene un límite importante: **los borrados no viajan**. En este modelo una reserva no se borra, se marca como `Cancelada`.
 
-## 4 · Dataflow Gen2 con IA
+## 4 · Reseñas en bronze
+
+En el lakehouse, abre **Files → datos → resenas**. En `resenas_portales.csv`, pulsa **… → Load to Tables → New table**. **Cambia el esquema `dbo` por `bronze` y el separador `,` por `;`**. La captura muestra la ventana antes del cambio:
+
+![Load file to new table con los valores por defecto](capturas/21-bronze-cargar-resenas.png)
+
+Repite lo mismo con `resenas_directo.csv`. No cargues `verdad_resenas.csv`: el notebook lo lee del fichero. `bronze` debe quedar con cinco tablas:
+
+![Las cinco tablas de bronze](capturas/22-bronze-tablas.png)
+
+`resenas_portales` tiene 7 columnas y 612 filas, 12 de ellas repetidas a propósito. `resenas_directo` tiene 40.
+
+![bronze.resenas_portales con 612 filas](capturas/23-bronze-resenas-portales.png)
+
+Esta tabla conserva los correos y teléfonos (ficticios) del texto original. A la IA y a `silver` solo llega el texto sin ellos.
+
+> **¿Por qué no leer el CSV desde el dataflow?** Lo probamos: la vista previa funcionaba, pero la ejecución falló con *We cannot convert a value of type Table to type Text*. Al leer la tabla de `bronze`, terminó bien.
+>
+> ![Error al ejecutar el dataflow leyendo el CSV](capturas/38-dataflow-error-csv.png)
+>
+> La ejecución fallida dejó una tabla `silver.resenas_ia` inservible. Si te pasa, bórrala en el lakehouse, quita el destino en el dataflow y vuelve a configurarlo.
+
+## 5 · Dataflow Gen2 con IA
 
 1. Crea un **Dataflow Gen2** llamado `df_resenas_ia`.
 
@@ -114,25 +136,9 @@ La columna **Upper bound** guarda la última fecha copiada. En `reservas` es el 
 
    ![Panel Queries con las dos funciones](capturas/20-dataflow-dos-funciones.png)
 
-3. Abre el menú del icono con el cilindro naranja y pulsa **More…**. No uses *Text/CSV*, que es para ficheros de fuera del lakehouse.
+3. Crea otra **Blank query**, llámala `resenas_origen` y pega el código de [`00_resenas_origen.pq`](../dataflow/00_resenas_origen.pq) con los identificadores de tu workspace y tu lakehouse. Lee la tabla `bronze.resenas_portales`. No le pongas destino de datos:
 
-   ![Menú New source con la opción More](capturas/21-dataflow-menu-origen.png)
-
-   Elige `lh_luscofusco` y despliega **Files**. Las vistas `queryinsights` y `sys` son internas de Fabric; ignóralas.
-
-   ![Contenido de lh_luscofusco, con la carpeta Files arriba](capturas/22-dataflow-elegir-datos.png)
-
-   Abre **Files → datos**, marca **resenas** y pulsa **Create**. El selector llega hasta la carpeta, no hasta el fichero:
-
-   ![Carpeta resenas marcada, con sus tres ficheros a la derecha](capturas/23-dataflow-carpeta-resenas.png)
-
-   Ya en el editor, haz clic en la palabra verde **[Table]** de la fila `resenas_portales.csv`. Fabric detecta solo el separador `;` y los encabezados.
-
-   En *Query settings → Name*, llama a la consulta `resenas_origen`. Cambia el nombre de la consulta, no el de la columna *Name* de la tabla.
-
-   ![Reseñas cargadas, antes de borrar el último paso](capturas/24-dataflow-resenas-origen.png)
-
-   **Borra el último paso, *Changed column type***: la función espera texto. No le pongas destino de datos a esta consulta.
+   ![Consulta resenas_origen con las 7 columnas y sus cinco pasos](capturas/24-dataflow-resenas-origen.png)
 
 4. Crea otra **Blank query** con este código y llámala `resenas_ia`:
 
@@ -216,17 +222,21 @@ fn_validar_ia(#"Added AI prompt column")
 
    ![Las cuatro consultas en cursiva, sin staging](capturas/36-dataflow-sin-staging.png)
 
-9. Pulsa **Home → Save & run** una sola vez. El progreso se ve en **Recent runs**. Resultado esperado: 600 filas.
+9. Pulsa **Home → Save & run** una sola vez. El progreso se ve en **Recent runs**. Resultado esperado: 600 filas. En nuestra prueba tardó **1 min 33 s**:
+
+   ![Ejecución correcta en 1 minuto y 33 segundos, sobre la que falló](capturas/37-dataflow-ejecucion.png)
+
+   La consulta `resenas_ia` completa está en [`05_resenas_ia.pq`](../dataflow/05_resenas_ia.pq), por si tienes que rehacerla.
 
 > **Coste.** Cada ejecución completa hace una llamada por reseña, unas 600, y la vista previa también consume. Aparece como *AI Functions* en la aplicación de métricas de capacidad. En producción, procesa solo las reseñas nuevas.
 
 ### Dataflow para el directo
 
-Duplica el dataflow como `df_resenas_directo`, cambia el origen a `resenas_directo.csv` (40 filas) y **quita el destino de datos** para no sobrescribir la tabla buena. En la charla se enseña su vista previa y se usa el nuevo Copilot.
+Duplica el dataflow como `df_resenas_directo`, en `resenas_origen` cambia `resenas_portales` por `resenas_directo` (40 filas) y **quita el destino de datos** para no sobrescribir la tabla buena. En la charla se enseña su vista previa y se usa el nuevo Copilot.
 
 Comprueba que tienes activada la **nueva experiencia de Copilot** (vista previa): hay un interruptor para pasar de la anterior a la nueva. Prueba antes los [prompts](../dataflow/04_prompts_copilot.md) y borra la consulta que crean.
 
-## 5 · Notebooks
+## 6 · Notebooks
 
 Importa los tres notebooks de [`notebooks/`](../notebooks) y añade `lh_luscofusco` como lakehouse predeterminado.
 
@@ -238,7 +248,7 @@ Importa los tres notebooks de [`notebooks/`](../notebooks) y añade `lh_luscofus
 
 Ejecuta `01` y después `02`. **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
 
-## 6 · Pipeline
+## 7 · Pipeline
 
 Crea el pipeline `pl_luscofusco`:
 
@@ -248,9 +258,9 @@ Copy job (cj_reservas) ──┐
 Dataflow (df_resenas_ia) ┘
 ```
 
-Las dos primeras actividades van en paralelo. Configura uno o dos reintentos en cada una. Ejecútalo completo una vez para tener un historial en verde que enseñar.
+Las dos primeras actividades van en paralelo. Configura uno o dos reintentos en cada una. El pipeline no vuelve a cargar las reseñas del CSV: esa carga es manual. Ejecútalo completo una vez para tener un historial en verde que enseñar.
 
-## 7 · Agente de datos
+## 8 · Agente de datos
 
 1. Crea un **Data agent** llamado `Agente_Luscofusco` y añade `lh_luscofusco`.
 2. Marca solo las cuatro tablas de `gold`.
@@ -303,5 +313,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA.
-- **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` y la ejecución completa del Dataflow con AI Prompt.
+- **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el pipeline y el agente.
