@@ -189,6 +189,10 @@ Ejemplo de respuesta: {"idioma":"gl","sentimiento":"negativo","tema":"wifi"}
 fn_validar_ia(#"Added AI prompt column")
 ```
 
+   La respuesta se separa en columnas y la consulta queda con 12:
+
+   ![Respuesta de la IA validada y separada en columnas](capturas/30-dataflow-ia-validada.png)
+
 7. Destino de `resenas_ia`: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**. Si no ves los esquemas, busca en las opciones avanzadas de la conexión la navegación por jerarquía completa.
 8. Publica y ejecuta. Resultado esperado: 600 filas.
 
@@ -277,5 +281,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y la función `fn_preparar_resenas`.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA.
 - **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.
