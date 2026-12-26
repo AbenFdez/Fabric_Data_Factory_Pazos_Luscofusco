@@ -244,5 +244,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06` la carga de ficheros en el lakehouse la primera carga del Copy job y la función `fn_preparar_resenas`.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y la función `fn_preparar_resenas`.
 - **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el Dataflow con AI Prompt, el pipeline y el agente.
