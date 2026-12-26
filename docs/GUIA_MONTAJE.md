@@ -179,10 +179,14 @@ Ejemplo de respuesta: {"idioma":"gl","sentimiento":"negativo","tema":"wifi"}
 
    ![Primeras respuestas de la IA en formato JSON](capturas/28-dataflow-respuesta-ia.png)
 
-6. Pulsa el botón **fx** de la barra de fórmulas. Aparece el nombre del paso anterior. Rodéalo con la función, sin cambiar ese nombre:
+6. Con `resenas_ia` seleccionada, pulsa el botón **fx** de la barra de fórmulas. Aparece un paso nuevo con el nombre del anterior:
+
+   ![Paso nuevo creado con el botón fx](capturas/29-dataflow-paso-fx.png)
+
+   Sustituye la fórmula por esta. Si tu paso anterior se llama de otra forma, conserva su nombre:
 
 ```powerquery
-= fn_validar_ia(#"Added AI prompt")
+fn_validar_ia(#"Added AI prompt column")
 ```
 
 7. Destino de `resenas_ia`: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**. Si no ves los esquemas, busca en las opciones avanzadas de la conexión la navegación por jerarquía completa.
