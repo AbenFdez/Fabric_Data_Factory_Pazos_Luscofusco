@@ -175,10 +175,14 @@ Ejemplo de respuesta: {"idioma":"gl","sentimiento":"negativo","tema":"wifi"}
 
    ![Niveles de privacidad del Lakehouse](capturas/27-dataflow-privacidad.png)
 
-6. Añade un último paso con el botón **fx**. Sustituye el nombre del paso si el tuyo es distinto:
+   La IA responde con un JSON por reseña. En esta captura la columna aún se llama `Custom`, el nombre por defecto; **cámbialo por `respuesta_ia`** o el paso siguiente no la encontrará:
+
+   ![Primeras respuestas de la IA en formato JSON](capturas/28-dataflow-respuesta-ia.png)
+
+6. Pulsa el botón **fx** de la barra de fórmulas. Aparece el nombre del paso anterior. Rodéalo con la función, sin cambiar ese nombre:
 
 ```powerquery
-= fn_validar_ia(#"Added AI Prompt")
+= fn_validar_ia(#"Added AI prompt")
 ```
 
 7. Destino de `resenas_ia`: `lh_luscofusco`, esquema `silver`, tabla `resenas_ia`, método **Replace**. Si no ves los esquemas, busca en las opciones avanzadas de la conexión la navegación por jerarquía completa.
