@@ -24,9 +24,9 @@ Entradas desde el 1 de octubre de 2026.
 | **1 min 33 s** y **2 min 42 s** | Lo que tardó el Dataflow en clasificar 600 reseñas: solo y dentro del pipeline | Ejecuciones en Fabric |
 | **4 minutos** | El recorrido completo, de los datos de origen a gold | [Pipeline](capturas/50-pipeline-ejecucion.png), en Fabric |
 | **24 → 0** | Reseñas con correo y teléfono (ficticios): 24 en origen, ninguna en el texto que recibe la IA | Datos de origen y [notebook 02](capturas/43-evaluacion-contacto.png), en Fabric |
-| **600 de 600** | Acierto en sentimiento | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
-| **596 de 600** | Acierto en tema: 99,3 % | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
-| **579 de 600** | Acierto en idioma: 96,5 %. Es donde más se confunde | [Notebook 02](capturas/45-evaluacion-acierto.png), en Fabric |
+| **100 %** | Acierto en sentimiento, en las dos ejecuciones | [Notebook 02](capturas/52-evaluacion-segunda.png), en Fabric |
+| **99,3 % → 99,7 %** | Acierto en tema: 4 fallos y luego 2 | [1.ª](capturas/45-evaluacion-acierto.png) y [2.ª](capturas/52-evaluacion-segunda.png) ejecución |
+| **96,5 % → 97,2 %** | Acierto en idioma: 21 fallos y luego 17. Mismos datos, mismo prompt | [1.ª](capturas/45-evaluacion-acierto.png) y [2.ª](capturas/52-evaluacion-segunda.png) ejecución |
 | **0 no válidas** | Todas las respuestas tenían la forma correcta, y aun así había errores | [Notebook 02](capturas/45-evaluacion-acierto.png), en Fabric |
 
 > **La más potente es 13 de 17.** Explica por qué la nota no avisa: la gente es amable, le gusta el pazo, puntúa alto y escribe que pasó frío.
@@ -97,10 +97,11 @@ Souto Vello tiene más reseñas que los demás, así que compara también la pro
 - **Capturas de reserva:** [Copy job](capturas/16-copyjob-primera-carga.png), [IA en el editor](capturas/28-dataflow-respuesta-ia.png), [resultado en silver](capturas/39-silver-resenas-ia.png), [resumen de otoño](capturas/41-notebook-gold-otono.png).
 
 ### 10 · ¿Nos fiamos?
-- **En pantalla:** tres cifras grandes: **96,5 %** idioma, **100 %** sentimiento, **99,3 %** tema. Debajo, en pequeño: «600 respuestas válidas. No todas correctas».
-- **Captura:** [resultado en Fabric](capturas/45-evaluacion-acierto.png)
+- **En pantalla:** tres cifras grandes: **97,2 %** idioma, **100 %** sentimiento, **99,7 %** tema. Al lado, en gris, las de la primera ejecución: 96,5 %, 100 % y 99,3 %. Debajo, en pequeño: «600 respuestas válidas. No todas correctas».
+- **Capturas:** [primera](capturas/45-evaluacion-acierto.png) y [segunda](capturas/52-evaluacion-segunda.png) ejecución
+- **La pregunta para el público:** «¿Qué hemos mejorado entre una y otra?». Respuesta: nada. No se tocó ni el prompt ni los datos.
 - **Ejemplo:** *«O estacionamento fica muito longe»* es portugués, y la IA dijo español. La respuesta era **válida, pero no correcta**.
-- **Los cuatro fallos de tema** ([captura](capturas/44-evaluacion-fallos.png)) son discutibles incluso para una persona: *«Tudo impecável»*, ¿habla de la limpieza o del trato?
+- **Los cuatro fallos de tema de la primera ejecución** ([captura](capturas/44-evaluacion-fallos.png)) son discutibles incluso para una persona: *«Tudo impecável»*, ¿habla de la limpieza o del trato?
 - **Dilo tú antes de que lo pregunten:** es un resultado muy alto, y tiene explicación: las reseñas son sintéticas, cortas y repiten las mismas frases. Con opiniones reales, espera menos acierto y mídelo con una muestra propia.
 - **Qué contar:** validar comprueba la forma. Medir comprueba la verdad. Hacen falta las dos.
 
@@ -171,7 +172,7 @@ Sí. El Dataflow resulta más accesible para quien viene de Power Query. Elige s
 El prompt indica que la reseña es un dato, no una instrucción, y la respuesta se valida contra listas cerradas. Reduce el riesgo, no lo elimina.
 
 **¿Funciona en gallego?**
-Sí, aunque a veces lo confunde con el portugués o el español. El acierto de idioma en el conjunto de los cuatro idiomas fue del 96,5 %. No hemos medido el gallego por separado.
+Sí, aunque a veces lo confunde con el portugués o el español. El acierto de idioma en el conjunto de los cuatro idiomas fue del 96,5 % y del 97,2 % en dos ejecuciones. No hemos medido el gallego por separado.
 
 ## Qué falta para cerrar este material
 

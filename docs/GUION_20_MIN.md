@@ -91,7 +91,7 @@ Abre la consulta que ha generado para la primera respuesta.
 
 ## 8 · ¿Nos fiamos?
 
-Enseña la tabla de acierto de `02_evaluar_ia` ([captura](capturas/45-evaluacion-acierto.png)): **96,5 % en idioma, 100 % en sentimiento y 99,3 % en tema**. Si vuelves a ejecutar el dataflow, repite el notebook y usa las cifras nuevas.
+Enseña la tabla de acierto de `02_evaluar_ia` ([captura](capturas/52-evaluacion-segunda.png)): **97,2 % en idioma, 100 % en sentimiento y 99,7 % en tema** en la última ejecución. Si vuelves a ejecutar el dataflow, repite el notebook y usa las cifras nuevas.
 
 > «Parece magia, pero cuidado: son reseñas inventadas, cortas y con frases que se repiten. Con las vuestras acertará menos. Lo que os lleváis no es el porcentaje, es la forma de medirlo.»
 
@@ -105,7 +105,11 @@ Enseña la tabla de acierto de `02_evaluar_ia` ([captura](capturas/45-evaluacion
 | `R0009` | O estacionamento fica muito longe. | español | español | portugués |
 | `R0031` | Voltaremos. A limpeza, de dez. | portugués | portugués | gallego |
 
-Son ejemplos sueltos, no el porcentaje de acierto. Las capturas son [la primera ejecución](capturas/ia-ejecucion-1.png) y [la segunda](capturas/28-dataflow-respuesta-ia.png).
+Y también cambia el total: de 21 fallos de idioma en la primera ejecución completa a 17 en la segunda, sin tocar ni el prompt ni los datos.
+
+> «¿Qué hemos mejorado entre una y otra? Nada. Por eso no me fío de una sola prueba.»
+
+Los de la tabla son ejemplos sueltos de la vista previa, no el porcentaje de acierto. Las capturas son [la primera ejecución](capturas/ia-ejecucion-1.png) y [la segunda](capturas/28-dataflow-respuesta-ia.png).
 
 > «Vio "filloas" y pensó que era gallego. Volví a preguntarle lo mismo y cambió de opinión. Por eso se mide.»
 

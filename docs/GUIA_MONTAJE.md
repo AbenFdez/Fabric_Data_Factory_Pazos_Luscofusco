@@ -305,6 +305,19 @@ La celda **Dónde falla** muestra las reseñas con el tema o el sentimiento equi
 
 Es un resultado muy alto, y tiene explicación: las reseñas son sintéticas, cortas y repiten las mismas frases. Con opiniones reales, espera menos acierto y mídelo con una muestra propia.
 
+#### Segunda ejecución: la IA no responde siempre igual
+
+El pipeline volvió a clasificar las mismas 600 reseñas con el mismo prompt. Al repetir el notebook, el resultado cambió:
+
+| Ejecución | Idioma | Sentimiento | Tema | No válidas |
+|---|---:|---:|---:|---:|
+| 1.ª · Dataflow solo | 96,5 % (21 fallos) | 100 % | 99,3 % (4 fallos) | 0 |
+| 2.ª · dentro del pipeline | **97,2 %** (17 fallos) | **100 %** | **99,7 %** (2 fallos) | 0 |
+
+![Segunda evaluación: 97,2 % en idioma, 100 % en sentimiento y 99,7 % en tema](capturas/52-evaluacion-segunda.png)
+
+No ha mejorado nada: no se cambió ni el prompt ni los datos. Es la variación normal de una IA. Por eso conviene medir varias veces y dar un margen, no una cifra suelta.
+
 **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
 
 ## 7 · Pipeline
