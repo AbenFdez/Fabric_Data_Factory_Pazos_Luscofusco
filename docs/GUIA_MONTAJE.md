@@ -447,7 +447,11 @@ Formato: primero la respuesta en una frase y después, si ayuda, una tabla corta
    | `fecha_entrada`, de octubre a diciembre | Filtrar por fecha de entrada, no por la de la reseña |
    | `[gold].[fact_resenas]` | Usar solo las tablas de gold |
 
-   **Lo que falló, y la corrección propuesta.** Los números eran correctos, pero el agente no avisó de que las quejas las clasifica una IA. La regla solo hablaba de «tema» y «sentimiento», no de «quejas». Se cambió por una más concreta, con la frase exacta que debe escribir. Las capturas son anteriores al cambio, que **está pendiente de probar en Fabric**.
+   **Pregunta 2**, sin vaciar el chat. *¿De qué se quejan? Enséñame tres ejemplos.* Entiende que se habla del Pazo do Souto Vello, responde **calefacción y agua caliente** y cita tres reseñas reales, en dos idiomas:
+
+   ![El agente responde calefacción y agua caliente, con tres ejemplos](capturas/59-agente-pregunta-2.png)
+
+   **El agente sigue las instrucciones al pie de la letra.** En las dos respuestas, el prompt decía que avisara cuando el *tema* o el *sentimiento* los hubiera puesto una IA. En la segunda pregunta, que va del tema, avisó. En la primera, que cuenta *quejas*, no lo hizo, aunque las quejas salen del sentimiento. El prompt de este repositorio ya nombra también las quejas. Las capturas son anteriores a ese cambio, que **está pendiente de probar en Fabric**.
 
    **Vacía el chat antes de la demo** con *Clear chat*. Al repetir la pregunta sin vaciarlo, respondió en un solo paso en lugar de cuatro: todo indica que reutilizó la respuesta anterior sin volver a consultar los datos.
 

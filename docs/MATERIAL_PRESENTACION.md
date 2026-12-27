@@ -136,6 +136,9 @@ Pasó de verdad al montar esta demo.
 **La IA no siempre responde lo mismo.** *«Las filloas del desayuno, inolvidables»* salió como gallego la primera vez y como español la segunda, con el mismo prompt.
 *Lección:* una prueba suelta no demuestra nada. Hay que medir.
 
+**Al agente hay que hablarle claro.** Le pedimos que avisara cuando el tema o el sentimiento los hubiera puesto una IA. Lo hizo al hablar de temas, pero no al contar quejas, porque la regla no las nombraba.
+*Lección:* escribe las reglas con las mismas palabras que usará quien pregunta.
+
 **La capacidad pequeña también cuenta.** Con una F2, el segundo notebook no arrancó porque el primero seguía con la sesión de Spark abierta: error 430 ([captura](capturas/42-notebook-error-430.png)).
 *Lección:* cierra las sesiones que no uses, sobre todo antes de una demo.
 
