@@ -436,6 +436,17 @@ Formato: primero la respuesta en una frase y después, si ayuda, una tabla corta
 
    ![El agente responde: Pazo do Souto Vello, 21 quejas sobre 28 reseñas](capturas/57-agente-pregunta-1.png)
 
+   En **steps completed → Generated SQL** se ve la consulta que ha escrito. Cumple las reglas del prompt:
+
+   ![Consulta SQL generada por el agente](capturas/58-agente-sql.png)
+
+   | En la consulta | Regla que cumple |
+   |---|---|
+   | `es_queja = 1` | Qué cuenta como queja |
+   | `COUNT(*) AS total_resenas` | Dar también cuántas reseñas hay |
+   | `fecha_entrada`, de octubre a diciembre | Filtrar por fecha de entrada, no por la de la reseña |
+   | `[gold].[fact_resenas]` | Usar solo las tablas de gold |
+
    **Lo que falló, y la corrección propuesta.** Los números eran correctos, pero el agente no avisó de que las quejas las clasifica una IA. La regla solo hablaba de «tema» y «sentimiento», no de «quejas». Se cambió por una más concreta, con la frase exacta que debe escribir. Las capturas son anteriores al cambio, que **está pendiente de probar en Fabric**.
 
    **Vacía el chat antes de la demo** con *Clear chat*. Al repetir la pregunta sin vaciarlo, respondió en un solo paso en lugar de cuatro: todo indica que reutilizó la respuesta anterior sin volver a consultar los datos.

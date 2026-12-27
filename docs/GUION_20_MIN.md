@@ -85,7 +85,9 @@ Abre el **historial** de `pl_luscofusco` ([captura](capturas/50-pipeline-ejecuci
 2. *¿De qué se quejan? Enséñame tres ejemplos.* → Calefacción y agua caliente.
 3. *¿Qué nota media tiene ese pazo en el mismo periodo?* → 3,82.
 
-Abre la consulta que ha generado para la primera respuesta.
+Abre la consulta que ha generado para la primera respuesta, en **steps completed → Generated SQL** ([captura](capturas/58-agente-sql.png)). Unos segundos bastan.
+
+> «No me lo creo porque suene bien. Me lo creo porque puedo ver de dónde sale.»
 
 > «3,82. El Pazo do Solpor tiene un 3,81. Con la nota son iguales. Con el texto, uno tiene la calefacción rota.»
 
