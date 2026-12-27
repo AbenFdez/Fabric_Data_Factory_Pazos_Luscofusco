@@ -100,6 +100,7 @@ Souto Vello tiene más reseñas que los demás, así que compara también la pro
 - **En pantalla:** tres cifras grandes: **97,2 %** idioma, **100 %** sentimiento, **99,7 %** tema. Al lado, en gris, las de la primera ejecución: 96,5 %, 100 % y 99,3 %. Debajo, en pequeño: «600 respuestas válidas. No todas correctas».
 - **Capturas:** [primera](capturas/45-evaluacion-acierto.png) y [segunda](capturas/52-evaluacion-segunda.png) ejecución
 - **La pregunta para el público:** «¿Qué hemos mejorado entre una y otra?». Respuesta: nada. No se tocó ni el prompt ni los datos.
+- **El detalle que lo remata:** `R0153` acertó la primera vez y falló la segunda ([captura](capturas/53-evaluacion-fallos-segunda.png)). La media subió, pero esa reseña empeoró.
 - **Ejemplo:** *«O estacionamento fica muito longe»* es portugués, y la IA dijo español. La respuesta era **válida, pero no correcta**.
 - **Los cuatro fallos de tema de la primera ejecución** ([captura](capturas/44-evaluacion-fallos.png)) son discutibles incluso para una persona: *«Tudo impecável»*, ¿habla de la limpieza o del trato?
 - **Dilo tú antes de que lo pregunten:** es un resultado muy alto, y tiene explicación: las reseñas son sintéticas, cortas y repiten las mismas frases. Con opiniones reales, espera menos acierto y mídelo con una muestra propia.

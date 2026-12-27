@@ -316,6 +316,18 @@ El pipeline volvió a clasificar las mismas 600 reseñas con el mismo prompt. Al
 
 ![Segunda evaluación: 97,2 % en idioma, 100 % en sentimiento y 99,7 % en tema](capturas/52-evaluacion-segunda.png)
 
+Tampoco falla siempre en las mismas reseñas:
+
+| Reseña | Texto | 1.ª | 2.ª |
+|---|---|---|---|
+| `R0214` | Tudo impecável. Voltaremos. | Falla | Falla |
+| `R0134` | Um sítio muito calmo. O solar é lindo. | Falla | Acierta |
+| `R0297` | The manor house is gorgeous. Such a peaceful place. | Falla | Acierta |
+| `R0418` | Tudo impecável. | Falla | Acierta |
+| `R0153` | Un sitio ben tranquilo. Un edificio con moito encanto. | Acierta | **Falla** |
+
+![Los dos fallos de tema de la segunda ejecución](capturas/53-evaluacion-fallos-segunda.png)
+
 No ha mejorado nada: no se cambió ni el prompt ni los datos. Es la variación normal de una IA. Por eso conviene medir varias veces y dar un margen, no una cifra suelta.
 
 **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
