@@ -71,6 +71,8 @@ Souto Vello tiene más reseñas que los demás, así que compara también la pro
 - **Imagen:** [Mapping Data Flow](capturas/novedad-mapping-data-flow.png)
 - **Qué contar:** Copy job y AI Prompt ya existían. Distinguirlo da credibilidad. Fuentes en [Novedades](NOVEDADES.md).
 
+- **La prueba:** le pedimos a Copilot que revisara la calidad de los datos y encontró los cuatro problemas, sin pistas. También señaló `R0497`, la reseña de la diapositiva 3 ([captura](capturas/65-copilot-explica-2.png)).
+
 ### 7 · El recorrido del dato
 - **Gráfico:** bronze → silver → gold → agente, con la pieza de Fabric sobre cada flecha.
 
@@ -183,7 +185,7 @@ Sí, aunque a veces lo confunde con el portugués o el español. El acierto de i
 
 - [x] Acierto en sentimiento y tema (notebook 02).
 - [x] Acierto en idioma (notebook 02).
-- [ ] Captura del nuevo Copilot respondiendo.
+- [x] Captura del nuevo Copilot respondiendo.
 - [ ] Captura de la carga incremental con 5 filas.
 - [x] Captura del pipeline en verde.
 - [x] Capturas de las tres respuestas del agente.

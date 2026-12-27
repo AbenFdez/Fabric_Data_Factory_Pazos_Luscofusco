@@ -8,6 +8,20 @@ Es la novedad de Ignite que se enseña en directo. Está en **vista previa**. Ú
 Explica qué pasos tiene esta consulta y qué problemas de calidad ves en las columnas pazo, puntuacion y texto.
 ```
 
+Así respondió en el ensayo del 27 de diciembre de 2026, sin decirle qué buscar:
+
+| Problema | ¿Lo encontró? |
+|---|---|
+| Pazos con espacios y con mayúsculas distintas | Sí, con ejemplos |
+| Notas sobre 5 y sobre 10 según el portal | Sí. Avisa de que habría que confirmarlo |
+| Correos y teléfonos en el texto | Sí. Pide tratar la privacidad antes de compartirlo |
+| Cuatro idiomas mezclados | Sí |
+| `R0497`: un 10 con un radiador helado | Sí, y nadie le preguntó por ella |
+
+También detectó que el paso `Fila` había quedado sin usar después de cambiar el origen. Terminó con *«No he modificado la consulta ni aplicado correcciones»*.
+
+<img src="../docs/capturas/64-copilot-explica-1.png" alt="Copilot explica los pasos de la consulta y los problemas de la columna pazo" width="420"> <img src="../docs/capturas/65-copilot-explica-2.png" alt="Copilot señala las escalas de notas, los datos personales y la reseña R0497" width="420">
+
 **2 · Crear**
 
 ```text
