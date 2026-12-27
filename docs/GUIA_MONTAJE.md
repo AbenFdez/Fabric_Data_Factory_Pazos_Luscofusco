@@ -268,7 +268,17 @@ Después, ejecuta `02_evaluar_ia`. Su última celda busca correos y teléfonos e
 
 La búsqueda detecta arrobas y grupos de tres cifras seguidas. No encontraría, por ejemplo, un nombre o una dirección postal.
 
- **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
+La celda **Dónde falla** muestra las reseñas con el tema o el sentimiento equivocado. En nuestra ejecución fueron **4 de 600**, todas por el tema:
+
+![Las cuatro reseñas en las que falla el tema](capturas/44-evaluacion-fallos.png)
+
+- **Sentimiento:** 600 de 600.
+- **Tema:** 596 de 600, un 99,3 %.
+- **Los fallos son discutibles.** *«Tudo impecável»* («todo impecable») puede hablar de la limpieza o del trato. *«Such a peaceful place»* («un lugar muy tranquilo») puede hablar del ruido o de la ubicación.
+
+Es un resultado muy alto, y tiene explicación: las reseñas son sintéticas, cortas y repiten las mismas frases. Con opiniones reales, espera menos acierto y mídelo con una muestra propia.
+
+**Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
 
 ## 7 · Pipeline
 

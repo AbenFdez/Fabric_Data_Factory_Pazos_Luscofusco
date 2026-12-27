@@ -23,7 +23,9 @@ Entradas desde el 1 de octubre de 2026.
 | **0 de 61** | Quejas de calefacción en Souto Vello antes de octubre: el problema es nuevo | Respuesta correcta de los datos |
 | **1 min 33 s** | Lo que tardó el Dataflow en clasificar 600 reseñas | Ejecución en Fabric |
 | **24 → 0** | Reseñas con correo y teléfono (ficticios): 24 en origen, ninguna en el texto que recibe la IA | Datos de origen y [notebook 02](capturas/43-evaluacion-contacto.png), en Fabric |
-| **Acierto de la IA** | Cuánto podemos fiarnos | **Pendiente:** notebook `02_evaluar_ia` |
+| **600 de 600** | Acierto en sentimiento | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
+| **596 de 600** | Acierto en tema: 99,3 % | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
+| **Idioma** | Donde más se confunde | **Pendiente:** celda 3 del notebook 02 |
 
 > **La más potente es 13 de 17.** Explica por qué la nota no avisa: la gente es amable, le gusta el pazo, puntúa alto y escribe que pasó frío.
 
@@ -95,6 +97,8 @@ Souto Vello tiene más reseñas que los demás, así que compara también la pro
 ### 10 · ¿Nos fiamos?
 - **En pantalla:** el acierto en idioma, sentimiento y tema, **con las cifras del notebook 02**.
 - **Ejemplo:** *«O estacionamento fica muito longe»* es portugués, y la IA dijo español. La respuesta era **válida, pero no correcta**.
+- **Los cuatro fallos de tema** ([captura](capturas/44-evaluacion-fallos.png)) son discutibles incluso para una persona: *«Tudo impecável»*, ¿habla de la limpieza o del trato?
+- **Dilo tú antes de que lo pregunten:** es un resultado muy alto, y tiene explicación: las reseñas son sintéticas, cortas y repiten las mismas frases. Con opiniones reales, espera menos acierto y mídelo con una muestra propia.
 - **Qué contar:** validar comprueba la forma. Medir comprueba la verdad. Hacen falta las dos.
 
 ### 11 · Lo que aprendimos montándolo
@@ -168,7 +172,8 @@ Sí, aunque a veces lo confunde con el portugués o el español. Responde con el
 
 ## Qué falta para cerrar este material
 
-- [ ] Acierto real de la IA (notebook 02).
+- [x] Acierto en sentimiento y tema (notebook 02).
+- [ ] Acierto en idioma (notebook 02, celda 3).
 - [ ] Captura del nuevo Copilot respondiendo.
 - [ ] Captura de la carga incremental con 5 filas.
 - [ ] Captura del pipeline en verde.
