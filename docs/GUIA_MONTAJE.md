@@ -403,5 +403,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` la ejecución completa del Dataflow con AI Prompt los notebooks `01_silver_gold` y `02_evaluar_ia`, y el pipeline completo.
-- **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, y el agente.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job, la carga de las reseñas en `bronze`, el Dataflow con AI Prompt, los notebooks `01_silver_gold` y `02_evaluar_ia`, y el pipeline completo.
+- **Pendiente de probar en Fabric:** la carga incremental del Copy job con cambios, los prompts de Copilot y el agente.
