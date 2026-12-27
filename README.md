@@ -97,7 +97,8 @@ flowchart LR
 
 1. **[Guía de montaje](docs/GUIA_MONTAJE.md):** paso a paso en Fabric, con las cifras que debes ver.
 2. **[Guion de 20 minutos](docs/GUION_20_MIN.md):** qué decir y qué enseñar, con plan B.
-3. **[Novedades y estado](docs/NOVEDADES.md):** qué está en vista previa y qué no, con fuentes.
+3. **[Material para la presentación](docs/MATERIAL_PRESENTACION.md):** mensaje, imagen y cifras de cada diapositiva, lecciones y preguntas frecuentes.
+4. **[Novedades y estado](docs/NOVEDADES.md):** qué está en vista previa y qué no, con fuentes.
 
 ¿Solo quieres probarlo sin SQL ni IA? Sube `datos/` al lakehouse y ejecuta `99_plan_b` y después `01_silver_gold`.
 
@@ -117,7 +118,7 @@ flowchart LR
 ├── dataflow/                     funciones de Power Query, prompt de IA y prompts de Copilot
 ├── notebooks/                    01 silver y gold · 02 evaluar la IA · 99 plan B
 ├── agente/                       instrucciones y consultas de ejemplo
-└── docs/                         guía, guion y novedades
+└── docs/                         guía, guion, material para la presentación y novedades
 ```
 
 ```bash
@@ -134,7 +135,7 @@ Periodo: entradas del **1 de enero de 2025 al 15 de diciembre de 2026**.
 | 12 filas duplicadas | `fn_preparar_resenas` |
 | 6 pazos escritos de 24 formas (mayúsculas, minúsculas y espacios) | `fn_preparar_resenas` |
 | Notas de 1 a 5 y de 1 a 10 según el portal | `fn_preparar_resenas` |
-| 32 reseñas con correo y teléfono (ficticios) | `fn_preparar_resenas`, **antes** de llamar a la IA |
+| 24 reseñas con correo y teléfono (ficticios) | `fn_preparar_resenas`, **antes** de llamar a la IA |
 | Texto en español, gallego, portugués e inglés | AI Prompt |
 | Respuestas de la IA ilegibles o fuera de lista | `fn_validar_ia` |
 
