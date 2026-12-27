@@ -21,7 +21,8 @@ Entradas desde el 1 de octubre de 2026.
 | **17 de 21** | Casi todas hablan de calefacción o agua caliente | Notebook 01, en Fabric |
 | **13 de 17** | Se quejaron del frío y aun así pusieron **4 o 5 sobre 5** | Respuesta correcta de los datos |
 | **0 de 61** | Quejas de calefacción en Souto Vello antes de octubre: el problema es nuevo | Respuesta correcta de los datos |
-| **1 min 33 s** | Lo que tardó el Dataflow en clasificar 600 reseñas | Ejecución en Fabric |
+| **1 min 33 s** y **2 min 42 s** | Lo que tardó el Dataflow en clasificar 600 reseñas: solo y dentro del pipeline | Ejecuciones en Fabric |
+| **4 minutos** | El recorrido completo, de los datos de origen a gold | [Pipeline](capturas/50-pipeline-ejecucion.png), en Fabric |
 | **24 → 0** | Reseñas con correo y teléfono (ficticios): 24 en origen, ninguna en el texto que recibe la IA | Datos de origen y [notebook 02](capturas/43-evaluacion-contacto.png), en Fabric |
 | **600 de 600** | Acierto en sentimiento | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
 | **596 de 600** | Acierto en tema: 99,3 % | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
@@ -178,6 +179,6 @@ Sí, aunque a veces lo confunde con el portugués o el español. El acierto de i
 - [x] Acierto en idioma (notebook 02).
 - [ ] Captura del nuevo Copilot respondiendo.
 - [ ] Captura de la carga incremental con 5 filas.
-- [ ] Captura del pipeline en verde.
+- [x] Captura del pipeline en verde.
 - [ ] Capturas de las tres respuestas del agente.
 - [ ] Consumo real de capacidad.

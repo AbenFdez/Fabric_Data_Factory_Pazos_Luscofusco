@@ -271,6 +271,8 @@ Se ve en el propio notebook, en dos sitios:
 | **Barra de arriba** | **Connect** | **Standard session**, con un punto verde y el cuadrado rojo al lado |
 | **Abajo a la izquierda** | *Session stopped* o *Not connected*, con un punto gris | *Session ready*, con una marca verde |
 
+![Sesión cerrada: Connect arriba y Session stopped abajo](capturas/51-sesion-cerrada.png)
+
 - **Para cerrarla:** pulsa el cuadrado rojo. No se pierde nada, las tablas ya están guardadas.
 - **Para verlas todas:** abre **Monitor** en el menú de la izquierda. Las abiertas aparecen como *In progress*.
 - **Si te olvidas:** se cierran solas tras un rato sin uso, unos 20 minutos por defecto. Antes de una demo, ciérralas a mano.
@@ -336,6 +338,16 @@ El pipeline une las tres piezas. El Copy job y el Dataflow se ejecutan **a la ve
 
 5. [Cierra las sesiones de Spark abiertas](#cómo-saber-si-una-sesión-de-spark-está-cerrada), guarda y pulsa **Run** una sola vez, para tener un historial en verde que enseñar.
 
+   ![Pipeline terminado, con las tres actividades en verde](capturas/50-pipeline-ejecucion.png)
+
+   | Actividad | Empezó | Duró |
+   |---|---|---:|
+   | Copiar reservas | 16:49:10 | 1 min 28 s |
+   | Clasificar resenas con IA | 16:49:10 | 2 min 42 s |
+   | Crear gold | 16:51:53 | 1 min 21 s |
+
+   Las dos primeras arrancan en el mismo segundo. El notebook empieza cuando acaba la más lenta. En total, unos **4 minutos**; una detrás de otra habrían sido unos 5 minutos y medio.
+
 > **Ten en cuenta.** Cada ejecución vuelve a clasificar las 600 reseñas y sustituye `silver.resenas_ia`. Las respuestas pueden cambiar un poco, así que repite `02_evaluar_ia` después. La carga del CSV en bronze es manual y no forma parte del pipeline. En producción, configura uno o dos reintentos por actividad.
 
 ## 8 · Agente de datos
@@ -391,5 +403,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` la ejecución completa del Dataflow con AI Prompt y los notebooks `01_silver_gold` y `02_evaluar_ia`.
-- **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el pipeline y el agente.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` la ejecución completa del Dataflow con AI Prompt los notebooks `01_silver_gold` y `02_evaluar_ia`, y el pipeline completo.
+- **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, y el agente.

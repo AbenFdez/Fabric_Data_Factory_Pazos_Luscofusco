@@ -75,7 +75,9 @@ La vista previa puede tardar. Déjala cargada antes de empezar y no la refresque
 
 ## 6 · Orquestación
 
-Abre el **historial** de `pl_luscofusco`. No lo ejecutes: tarda y vuelve a llamar a la IA 600 veces.
+Abre el **historial** de `pl_luscofusco` ([captura](capturas/50-pipeline-ejecucion.png)). No lo ejecutes: tarda unos 4 minutos y vuelve a llamar a la IA 600 veces.
+
+> «Mirad las horas: estas dos arrancan en el mismo segundo, porque no se necesitan. La tercera espera a las dos. Cuatro minutos, y nadie ha tenido que pulsar tres botones.»
 
 ## 7 · Preguntas al agente
 
