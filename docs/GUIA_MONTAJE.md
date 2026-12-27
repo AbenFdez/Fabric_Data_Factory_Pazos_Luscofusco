@@ -292,15 +292,32 @@ Es un resultado muy alto, y tiene explicación: las reseñas son sintéticas, co
 
 ## 7 · Pipeline
 
-Crea el pipeline `pl_luscofusco`:
+El pipeline une las tres piezas. El Copy job y el Dataflow se ejecutan **a la vez**, porque ninguno necesita al otro. El notebook espera a que **los dos** terminen bien.
 
-```
-Copy job (cj_reservas) ──┐
-                         ├─ On success → Notebook (01_silver_gold)
-Dataflow (df_resenas_ia) ┘
-```
+1. En el workspace, pulsa **New item → Pipeline** y llámalo `pl_luscofusco`.
+2. Añade las tres actividades. En cada una, el nombre va en *General* y el resto en *Settings*:
 
-Las dos primeras actividades van en paralelo. Configura uno o dos reintentos en cada una. El pipeline no vuelve a cargar las reseñas del CSV: esa carga es manual. Ejecútalo completo una vez para tener un historial en verde que enseñar.
+   | Actividad | Nombre | Elemento |
+   |---|---|---|
+   | **Copy job** (no *Copy data*) | `Copiar reservas` | `cj_reservas` |
+   | **Dataflow** | `Clasificar resenas con IA` | `df_resenas_ia` |
+   | **Notebook** | `Crear gold` | `01_silver_gold` |
+
+   La primera vez, *Connection* sale vacío. Pulsa **Browse all**, elige el tipo de actividad, inicia sesión con tu cuenta de Fabric y pulsa **Connect**. Después aparecen los elementos del workspace. No pulses **+ New** junto a *Copy job*: crearía otro.
+
+   ![Settings del Copy job con la conexión y el workspace elegidos](capturas/48-pipeline-copyjob-settings.png)
+
+3. Arrastra la **✓ verde** de `Copiar reservas` hasta `Crear gold`, y haz lo mismo desde `Clasificar resenas con IA`. La marca verde significa *si termina bien*. Entre el Copy job y el Dataflow no va ninguna flecha:
+
+   ![Copy job y Dataflow en paralelo, unidos al notebook](capturas/46-pipeline-lienzo.png)
+
+4. Pulsa **Validate**. Si falta algo, dice en qué actividad. Aquí faltaba elegir el dataflow, y además la flecha del Copy job iba al sitio equivocado. Validate **no avisa** de esa flecha, porque el pipeline funcionaría igual, pero más despacio:
+
+   ![Validate avisa de que falta el dataflow](capturas/47-pipeline-error-validacion.png)
+
+5. Guarda y pulsa **Run** una sola vez, para tener un historial en verde que enseñar. Cierra antes las sesiones de Spark abiertas.
+
+> **Ten en cuenta.** Cada ejecución vuelve a clasificar las 600 reseñas y sustituye `silver.resenas_ia`. Las respuestas pueden cambiar un poco, así que repite `02_evaluar_ia` después. La carga del CSV en bronze es manual y no forma parte del pipeline. En producción, configura uno o dos reintentos por actividad.
 
 ## 8 · Agente de datos
 
