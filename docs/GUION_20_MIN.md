@@ -57,7 +57,7 @@ En el bloque 7, cuando el agente responda «calefacción», la historia se cierr
 
 1. Abre `df_resenas_directo` y enseña `resenas_origen` ([captura](capturas/61-directo-origen.png)): nombres distintos para el mismo pazo, notas de 1 a 5 y de 1 a 10, un teléfono.
 2. Lanza los [prompts 1 y 2](../dataflow/04_prompts_copilot.md). Lee en voz alta la aprobación que pide, si aparece.
-3. Comprueba el resultado: seis pazos y 40 reseñas.
+3. Comprueba el resultado: seis pazos y 40 reseñas ([captura](capturas/66-copilot-crea-consulta.png)). Señala que ha puesto los nombres en mayúsculas: cuenta bien, pero no es el nombre oficial.
 
 > «Le he dicho en qué columnas mirar, no qué buscar. Ha encontrado los nombres, las dos escalas, los teléfonos y los cuatro idiomas. Y mirad esta: la reseña del 10 sobre 10 con el radiador helado. La misma con la que he empezado la charla.»
 
@@ -129,7 +129,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 
 - [ ] Capacidad encendida al menos 30 minutos antes.
 - [ ] SQL `05` **sin ejecutar** y Copy job al día.
-- [ ] Vista previa del dataflow cargada.
+- [ ] Vista previa del dataflow cargada y consulta `resenas_por_pazo` borrada, para crearla en directo.
 - [ ] Nueva experiencia de Copilot activada, prompts probados hoy y un primer mensaje ya enviado, para que no se vean las sugerencias con orígenes de otros proyectos.
 - [ ] Pipeline con una ejecución correcta en el historial.
 - [ ] Las tres preguntas del agente probadas hoy, y el chat vacío (*Clear chat*).
