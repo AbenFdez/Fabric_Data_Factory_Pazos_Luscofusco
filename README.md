@@ -99,6 +99,7 @@ flowchart LR
 2. **[Guion de 20 minutos](docs/GUION_20_MIN.md):** qué decir y qué enseñar, con plan B.
 3. **[Material para la presentación](docs/MATERIAL_PRESENTACION.md):** mensaje, imagen y cifras de cada diapositiva, lecciones y preguntas frecuentes.
 4. **[Novedades y estado](docs/NOVEDADES.md):** qué está en vista previa y qué no, con fuentes.
+5. **[Grabar el vídeo](docs/GRABAR_VIDEO.md):** preparación y escenas para grabar la demo.
 
 ¿Solo quieres probarlo sin SQL ni IA? Sube `datos/` al lakehouse y ejecuta `99_plan_b` y después `01_silver_gold`.
 
