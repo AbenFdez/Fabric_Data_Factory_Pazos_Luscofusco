@@ -236,7 +236,17 @@ fn_validar_ia(#"Added AI prompt column")
 
 ### Dataflow para el directo
 
-Duplica el dataflow como `df_resenas_directo`, en `resenas_origen` cambia `resenas_portales` por `resenas_directo` (40 filas) y **quita el destino de datos** para no sobrescribir la tabla buena. En la charla se enseña su vista previa y se usa el nuevo Copilot.
+Es una copia con 40 reseñas, para enseñar la IA y Copilot sin tocar el dataflow bueno.
+
+1. En la lista del workspace, pasa el ratón por `df_resenas_ia`, pulsa los **tres puntos** y duplícalo como `df_resenas_directo`.
+2. **Quita el destino antes de nada.** Selecciona `resenas_ia` y pulsa la **X** de *Data destination*. Si no, la copia podría sustituir las 600 reseñas por 40.
+3. En `resenas_origen`, selecciona el paso `Fila` y cambia `resenas_portales` por `resenas_directo`.
+
+Debe empezar por la reseña `R0072` y tener 40 filas:
+
+![Las 40 reseñas del directo, sin limpiar](capturas/61-directo-origen.png)
+
+En esta pantalla se ven todos los problemas de los datos: pazos en mayúsculas, minúsculas o con espacios delante, notas sobre 5 y sobre 10, cuatro idiomas, y correos y teléfonos (ficticios) dentro del texto. La fila 28 es `R0497`, la del 10 sobre 10 con el radiador helado.
 
 Comprueba que tienes activada la **nueva experiencia de Copilot** (vista previa): hay un interruptor para pasar de la anterior a la nueva. Prueba antes los [prompts](../dataflow/04_prompts_copilot.md) y borra la consulta que crean.
 

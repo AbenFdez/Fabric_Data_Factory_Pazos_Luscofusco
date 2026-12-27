@@ -55,7 +55,7 @@ En el bloque 7, cuando el agente responda «calefacción», la historia se cierr
 
 ## 4 · Novedad: preparar datos con el nuevo Copilot
 
-1. Abre `df_resenas_directo` y enseña `resenas_origen`: nombres distintos para el mismo pazo, notas de 1 a 5 y de 1 a 10, un teléfono.
+1. Abre `df_resenas_directo` y enseña `resenas_origen` ([captura](capturas/61-directo-origen.png)): nombres distintos para el mismo pazo, notas de 1 a 5 y de 1 a 10, un teléfono.
 2. Lanza los [prompts 1 y 2](../dataflow/04_prompts_copilot.md). Lee en voz alta la aprobación que pide, si aparece.
 3. Comprueba el resultado: seis pazos y 40 reseñas.
 

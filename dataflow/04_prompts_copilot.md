@@ -24,6 +24,7 @@ Explica en una frase cada paso de la consulta que acabas de crear.
 
 ## Qué contar mientras responde
 
+- **Copilot trabaja aquí sobre los datos sin limpiar**, con correos y teléfonos ficticios. Con datos reales, úsalo después de quitar los datos personales y según las normas de tu organización.
 - Pide aprobación antes de sustituir o borrar contenido. Léelo antes de aceptar.
 - La respuesta cambia de una vez a otra. Lo que se comprueba es el resultado: seis pazos y 40 reseñas.
 - Copilot ayuda a **construir** el flujo. AI Prompt **se ejecuta dentro** de él, fila a fila. Son cosas distintas.
