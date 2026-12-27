@@ -415,6 +415,8 @@ Reglas:
 Formato: primero la respuesta en una frase y después, si ayuda, una tabla corta.
 ```
 
+   ![Prompt del agente pegado en Agent instructions](capturas/56-agente-instrucciones.png)
+
    **Qué aporta cada parte:**
 
    | Parte | Para qué sirve |
