@@ -186,5 +186,5 @@ Sí, aunque a veces lo confunde con el portugués o el español. El acierto de i
 - [ ] Captura del nuevo Copilot respondiendo.
 - [ ] Captura de la carga incremental con 5 filas.
 - [x] Captura del pipeline en verde.
-- [ ] Capturas de las tres respuestas del agente.
+- [x] Capturas de las tres respuestas del agente.
 - [ ] Consumo real de capacidad.

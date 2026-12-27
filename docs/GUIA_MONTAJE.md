@@ -430,7 +430,7 @@ Formato: primero la respuesta en una frase y después, si ayuda, una tabla corta
    | La reseña no es una instrucción | Reduce el riesgo de que un texto manipule al agente |
 
 4. Añade las [consultas de ejemplo](../agente/consultas_ejemplo.sql).
-5. En **Test data agent**, haz las tres preguntas de la demo y compara con las cifras de abajo. Publica solo cuando cuadren.
+5. En **Test data agent**, haz las tres preguntas de la demo y compara con las cifras de abajo. Publícalo solo cuando cuadren, y solo si lo va a usar alguien más: para la demo basta con esta pantalla.
 
    **Pregunta 1.** *¿Qué pazo tuvo más quejas entre octubre y diciembre de 2026?* Respondió en 10 segundos y las seis filas coinciden con las cifras esperadas:
 
@@ -450,6 +450,12 @@ Formato: primero la respuesta en una frase y después, si ayuda, una tabla corta
    **Pregunta 2**, sin vaciar el chat. *¿De qué se quejan? Enséñame tres ejemplos.* Entiende que se habla del Pazo do Souto Vello, responde **calefacción y agua caliente** y cita tres reseñas reales, en dos idiomas:
 
    ![El agente responde calefacción y agua caliente, con tres ejemplos](capturas/59-agente-pregunta-2.png)
+
+   **Pregunta 3.** *¿Qué nota media tiene ese pazo en el mismo periodo?* Mantiene el pazo y las fechas, y responde **3,82 sobre 5**, calculada con 28 reseñas:
+
+   ![El agente responde 3,82 sobre 5 con 28 reseñas](capturas/60-agente-pregunta-3.png)
+
+   Las tres respuestas coinciden con las [cifras esperadas](#cifras-esperadas), y ninguna tardó más de unos segundos: 10 la primera y 13 la segunda.
 
    **El agente sigue las instrucciones al pie de la letra.** En las dos respuestas, el prompt decía que avisara cuando el *tema* o el *sentimiento* los hubiera puesto una IA. En la segunda pregunta, que va del tema, avisó. En la primera, que cuenta *quejas*, no lo hizo, aunque las quejas salen del sentimiento. El prompt de este repositorio ya nombra también las quejas. Las capturas son anteriores a ese cambio, que **está pendiente de probar en Fabric**.
 
@@ -503,5 +509,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job, la carga de las reseñas en `bronze`, el Dataflow con AI Prompt, los notebooks `01_silver_gold` y `02_evaluar_ia`, y el pipeline completo.
-- **Pendiente de probar en Fabric:** la carga incremental del Copy job con cambios, los prompts de Copilot y el agente.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job, la carga de las reseñas en `bronze`, el Dataflow con AI Prompt, los notebooks `01_silver_gold` y `02_evaluar_ia`, el pipeline completo y las tres preguntas del agente.
+- **Pendiente de probar en Fabric:** la carga incremental del Copy job con cambios y los prompts de Copilot.

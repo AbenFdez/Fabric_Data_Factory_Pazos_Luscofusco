@@ -83,7 +83,7 @@ Abre el **historial** de `pl_luscofusco` ([captura](capturas/50-pipeline-ejecuci
 
 1. *¿Qué pazo tuvo más quejas entre octubre y diciembre de 2026?* → Pazo do Souto Vello.
 2. *¿De qué se quejan? Enséñame tres ejemplos.* → Calefacción y agua caliente ([captura](capturas/59-agente-pregunta-2.png)). No vacíes el chat entre preguntas: necesita recordar de qué pazo habláis.
-3. *¿Qué nota media tiene ese pazo en el mismo periodo?* → 3,82.
+3. *¿Qué nota media tiene ese pazo en el mismo periodo?* → 3,82 ([captura](capturas/60-agente-pregunta-3.png)).
 
 Abre la consulta que ha generado para la primera respuesta, en **steps completed → Generated SQL** ([captura](capturas/58-agente-sql.png)). Unos segundos bastan.
 
