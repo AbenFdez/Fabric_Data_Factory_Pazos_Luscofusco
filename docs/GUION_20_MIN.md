@@ -128,7 +128,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 - [ ] Vista previa del dataflow cargada.
 - [ ] Nueva experiencia de Copilot activada y prompts probados hoy.
 - [ ] Pipeline con una ejecución correcta en el historial.
-- [ ] Las tres preguntas del agente probadas hoy.
+- [ ] Las tres preguntas del agente probadas hoy, y el chat vacío (*Clear chat*).
 - [ ] Acierto de la IA al día: coincide con la última ejecución del dataflow.
 - [ ] Sesiones de Spark cerradas, salvo la del notebook que vas a enseñar ([cómo comprobarlo](GUIA_MONTAJE.md#cómo-saber-si-una-sesión-de-spark-está-cerrada)).
 - [ ] Notificaciones apagadas y zoom del navegador al 125 %.

@@ -432,11 +432,15 @@ Formato: primero la respuesta en una frase y después, si ayuda, una tabla corta
 4. Añade las [consultas de ejemplo](../agente/consultas_ejemplo.sql).
 5. En **Test data agent**, haz las tres preguntas de la demo y compara con las cifras de abajo. Publica solo cuando cuadren.
 
-   **Pregunta 1.** *¿Qué pazo tuvo más quejas entre octubre y diciembre de 2026?* Respondió en 12 segundos y las seis filas coinciden con las cifras esperadas:
+   **Pregunta 1.** *¿Qué pazo tuvo más quejas entre octubre y diciembre de 2026?* Respondió en 10 segundos y las seis filas coinciden con las cifras esperadas:
 
    ![El agente responde: Pazo do Souto Vello, 21 quejas sobre 28 reseñas](capturas/57-agente-pregunta-1.png)
 
-   **Lo que falló, y cómo se corrigió.** Los números eran correctos, pero el agente no avisó de que las quejas las clasifica una IA. La regla solo hablaba de «tema» y «sentimiento», no de «quejas». Se cambió por una más concreta, con la frase exacta que debe escribir. La captura es anterior al cambio.
+   **Lo que falló, y la corrección propuesta.** Los números eran correctos, pero el agente no avisó de que las quejas las clasifica una IA. La regla solo hablaba de «tema» y «sentimiento», no de «quejas». Se cambió por una más concreta, con la frase exacta que debe escribir. Las capturas son anteriores al cambio, que **está pendiente de probar en Fabric**.
+
+   **Vacía el chat antes de la demo** con *Clear chat*. Al repetir la pregunta sin vaciarlo, respondió en un solo paso en lugar de cuatro: todo indica que reutilizó la respuesta anterior sin volver a consultar los datos.
+
+   En la barra, el disquete es *Guardar como* y crea una copia del agente.
 
 ## Cifras esperadas
 
