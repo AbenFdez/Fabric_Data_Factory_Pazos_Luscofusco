@@ -262,7 +262,17 @@ Antes de pasar al siguiente, **cierra la sesión de Spark** con el cuadrado rojo
 
 ![Error 430 por límite de capacidad de Spark](capturas/42-notebook-error-430.png)
 
-Después, ejecuta `02_evaluar_ia`. Su última celda busca correos y teléfonos en `texto_seguro`, el único texto que recibe la IA. Debe dar **0**: las 24 reseñas que traían datos de contacto llegaron ya sin ellos.
+Después, ejecuta `02_evaluar_ia`. La celda 3 resume el acierto. Nuestro resultado, del 27 de diciembre de 2026:
+
+| Reseñas | Idioma | Sentimiento | Tema | Respuestas no válidas |
+|---:|---:|---:|---:|---:|
+| 600 | **96,5 %** | **100 %** | **99,3 %** | 0 |
+
+![Acierto de la IA: 96,5 % en idioma, 100 % en sentimiento y 99,3 % en tema](capturas/45-evaluacion-acierto.png)
+
+Las 600 respuestas eran **válidas** y aun así había errores: validar la forma no garantiza que el contenido sea correcto. El idioma es lo que más falla, con 21 reseñas. En las que hemos visto, confunde gallego, portugués y español.
+
+La última celda busca correos y teléfonos en `texto_seguro`, el único texto que recibe la IA. Debe dar **0**: las 24 reseñas que traían datos de contacto llegaron ya sin ellos.
 
 ![Reseñas con correo o teléfono: 0](capturas/43-evaluacion-contacto.png)
 
@@ -345,5 +355,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` la ejecución completa del Dataflow con AI Prompt y el notebook `01_silver_gold`.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` la ejecución completa del Dataflow con AI Prompt y los notebooks `01_silver_gold` y `02_evaluar_ia`.
 - **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el pipeline y el agente.

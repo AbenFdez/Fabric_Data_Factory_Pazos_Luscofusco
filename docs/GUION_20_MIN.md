@@ -89,7 +89,9 @@ Abre la consulta que ha generado para la primera respuesta.
 
 ## 8 · ¿Nos fiamos?
 
-Enseña la tabla de acierto de `02_evaluar_ia`, **con las cifras de tu propia ejecución**.
+Enseña la tabla de acierto de `02_evaluar_ia` ([captura](capturas/45-evaluacion-acierto.png)): **96,5 % en idioma, 100 % en sentimiento y 99,3 % en tema**. Si vuelves a ejecutar el dataflow, repite el notebook y usa las cifras nuevas.
+
+> «Parece magia, pero cuidado: son reseñas inventadas, cortas y con frases que se repiten. Con las vuestras acertará menos. Lo que os lleváis no es el porcentaje, es la forma de medirlo.»
 
 > «Puedo medirlo porque los datos son sintéticos y sé la respuesta. Con datos reales, etiqueta a mano una muestra y haz lo mismo.»
 
@@ -121,7 +123,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 - [ ] Nueva experiencia de Copilot activada y prompts probados hoy.
 - [ ] Pipeline con una ejecución correcta en el historial.
 - [ ] Las tres preguntas del agente probadas hoy.
-- [ ] Acierto real de la IA apuntado.
+- [ ] Acierto de la IA al día: coincide con la última ejecución del dataflow.
 - [ ] Sesiones de Spark cerradas, salvo la del notebook que vas a enseñar.
 - [ ] Notificaciones apagadas y zoom del navegador al 125 %.
 - [ ] Capturas de cada paso guardadas en el portátil.

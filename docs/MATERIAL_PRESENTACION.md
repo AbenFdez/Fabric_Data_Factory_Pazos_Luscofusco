@@ -25,7 +25,8 @@ Entradas desde el 1 de octubre de 2026.
 | **24 → 0** | Reseñas con correo y teléfono (ficticios): 24 en origen, ninguna en el texto que recibe la IA | Datos de origen y [notebook 02](capturas/43-evaluacion-contacto.png), en Fabric |
 | **600 de 600** | Acierto en sentimiento | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
 | **596 de 600** | Acierto en tema: 99,3 % | [Notebook 02](capturas/44-evaluacion-fallos.png), en Fabric |
-| **Idioma** | Donde más se confunde | **Pendiente:** celda 3 del notebook 02 |
+| **579 de 600** | Acierto en idioma: 96,5 %. Es donde más se confunde | [Notebook 02](capturas/45-evaluacion-acierto.png), en Fabric |
+| **0 no válidas** | Todas las respuestas tenían la forma correcta, y aun así había errores | [Notebook 02](capturas/45-evaluacion-acierto.png), en Fabric |
 
 > **La más potente es 13 de 17.** Explica por qué la nota no avisa: la gente es amable, le gusta el pazo, puntúa alto y escribe que pasó frío.
 
@@ -95,7 +96,8 @@ Souto Vello tiene más reseñas que los demás, así que compara también la pro
 - **Capturas de reserva:** [Copy job](capturas/16-copyjob-primera-carga.png), [IA en el editor](capturas/28-dataflow-respuesta-ia.png), [resultado en silver](capturas/39-silver-resenas-ia.png), [resumen de otoño](capturas/41-notebook-gold-otono.png).
 
 ### 10 · ¿Nos fiamos?
-- **En pantalla:** el acierto en idioma, sentimiento y tema, **con las cifras del notebook 02**.
+- **En pantalla:** tres cifras grandes: **96,5 %** idioma, **100 %** sentimiento, **99,3 %** tema. Debajo, en pequeño: «600 respuestas válidas. No todas correctas».
+- **Captura:** [resultado en Fabric](capturas/45-evaluacion-acierto.png)
 - **Ejemplo:** *«O estacionamento fica muito longe»* es portugués, y la IA dijo español. La respuesta era **válida, pero no correcta**.
 - **Los cuatro fallos de tema** ([captura](capturas/44-evaluacion-fallos.png)) son discutibles incluso para una persona: *«Tudo impecável»*, ¿habla de la limpieza o del trato?
 - **Dilo tú antes de que lo pregunten:** es un resultado muy alto, y tiene explicación: las reseñas son sintéticas, cortas y repiten las mismas frases. Con opiniones reales, espera menos acierto y mídelo con una muestra propia.
@@ -168,12 +170,12 @@ Sí. El Dataflow resulta más accesible para quien viene de Power Query. Elige s
 El prompt indica que la reseña es un dato, no una instrucción, y la respuesta se valida contra listas cerradas. Reduce el riesgo, no lo elimina.
 
 **¿Funciona en gallego?**
-Sí, aunque a veces lo confunde con el portugués o el español. Responde con el porcentaje de idioma del notebook 02.
+Sí, aunque a veces lo confunde con el portugués o el español. El acierto de idioma en el conjunto de los cuatro idiomas fue del 96,5 %. No hemos medido el gallego por separado.
 
 ## Qué falta para cerrar este material
 
 - [x] Acierto en sentimiento y tema (notebook 02).
-- [ ] Acierto en idioma (notebook 02, celda 3).
+- [x] Acierto en idioma (notebook 02).
 - [ ] Captura del nuevo Copilot respondiendo.
 - [ ] Captura de la carga incremental con 5 filas.
 - [ ] Captura del pipeline en verde.
