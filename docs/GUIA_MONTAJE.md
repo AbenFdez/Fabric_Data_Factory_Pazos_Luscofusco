@@ -242,7 +242,11 @@ Comprueba que tienes activada la **nueva experiencia de Copilot** (vista previa)
 
 ## 6 · Notebooks
 
-Importa los tres notebooks de [`notebooks/`](../notebooks) y añade `lh_luscofusco` como lakehouse predeterminado.
+En el workspace, pulsa **Import → Notebook → From this computer** e importa `01_silver_gold` y `02_evaluar_ia` de [`notebooks/`](../notebooks). `99_plan_b` solo hace falta si vas a usar el plan B.
+
+En cada notebook, pulsa **Add data items** y añade `lh_luscofusco`, el de tipo *Lakehouse*. La chincheta indica que es el predeterminado:
+
+![Notebook 01 con lh_luscofusco como lakehouse predeterminado](capturas/40-notebook-lakehouse.png)
 
 | Notebook | Qué hace |
 |---|---|
