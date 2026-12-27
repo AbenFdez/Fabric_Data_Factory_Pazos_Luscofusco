@@ -22,7 +22,7 @@ Entradas desde el 1 de octubre de 2026.
 | **13 de 17** | Se quejaron del frío y aun así pusieron **4 o 5 sobre 5** | Respuesta correcta de los datos |
 | **0 de 61** | Quejas de calefacción en Souto Vello antes de octubre: el problema es nuevo | Respuesta correcta de los datos |
 | **1 min 33 s** | Lo que tardó el Dataflow en clasificar 600 reseñas | Ejecución en Fabric |
-| **24** | Reseñas con correo y teléfono (ficticios) que se ocultan antes de llamar a la IA | Datos de origen |
+| **24 → 0** | Reseñas con correo y teléfono (ficticios): 24 en origen, ninguna en el texto que recibe la IA | Datos de origen y [notebook 02](capturas/43-evaluacion-contacto.png), en Fabric |
 | **Acierto de la IA** | Cuánto podemos fiarnos | **Pendiente:** notebook `02_evaluar_ia` |
 
 > **La más potente es 13 de 17.** Explica por qué la nota no avisa: la gente es amable, le gusta el pazo, puntúa alto y escribe que pasó frío.

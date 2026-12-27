@@ -262,7 +262,13 @@ Antes de pasar al siguiente, **cierra la sesión de Spark** con el cuadrado rojo
 
 ![Error 430 por límite de capacidad de Spark](capturas/42-notebook-error-430.png)
 
-Después, ejecuta `02_evaluar_ia`. **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
+Después, ejecuta `02_evaluar_ia`. Su última celda busca correos y teléfonos en `texto_seguro`, el único texto que recibe la IA. Debe dar **0**: las 24 reseñas que traían datos de contacto llegaron ya sin ellos.
+
+![Reseñas con correo o teléfono: 0](capturas/43-evaluacion-contacto.png)
+
+La búsqueda detecta arrobas y grupos de tres cifras seguidas. No encontraría, por ejemplo, un nombre o una dirección postal.
+
+ **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
 
 ## 7 · Pipeline
 
