@@ -254,7 +254,11 @@ En cada notebook, pulsa **Add data items** y añade `lh_luscofusco`, el de tipo 
 | `02_evaluar_ia` | Compara la IA con la respuesta correcta |
 | `99_plan_b` | Carga todo desde CSV con IA simulada. **Sobrescribe bronze y `silver.resenas_ia`** |
 
-Ejecuta `01` y después `02`. **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
+Abre `01_silver_gold` y pulsa **Run all**. La última celda debe mostrar el Pazo do Souto Vello en primer lugar, con una nota normal y muchas quejas. En nuestra prueba, con la IA real, las cifras coincidieron con las esperadas:
+
+![Resumen de otoño: Souto Vello, 28 reseñas, nota 3,82 y 21 quejas](capturas/41-notebook-gold-otono.png)
+
+Después, ejecuta `02_evaluar_ia`. **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
 
 ## 7 · Pipeline
 
@@ -321,5 +325,5 @@ En los demás casos:
 ## Qué se ha probado y qué no
 
 - **Probado fuera de Fabric:** el generador, los tres notebooks en Spark 3.5 local (con tablas Parquet en lugar de Delta), las consultas del agente y el paso de 4.000 a 4.003 reservas. La sintaxis del código Power Query se ha validado con un analizador, sin ejecutarlo.
-- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` y la ejecución completa del Dataflow con AI Prompt.
+- **Probado en Fabric:** los ficheros SQL del `01` al `06`, la carga de ficheros en el lakehouse, la primera carga del Copy job y, en la vista previa del Dataflow, las dos funciones y la columna de IA. También la carga de las reseñas en `bronze` la ejecución completa del Dataflow con AI Prompt y el notebook `01_silver_gold`.
 - **Pendiente de probar en Fabric:** la carga incremental del Copy job, los prompts de Copilot, el pipeline y el agente.
