@@ -262,7 +262,22 @@ Antes de pasar al siguiente, **cierra la sesión de Spark** con el cuadrado rojo
 
 ![Error 430 por límite de capacidad de Spark](capturas/42-notebook-error-430.png)
 
-Después, ejecuta `02_evaluar_ia`. La celda 3 resume el acierto. Nuestro resultado, del 27 de diciembre de 2026:
+#### Cómo saber si una sesión de Spark está cerrada
+
+Se ve en el propio notebook, en dos sitios:
+
+| | Sesión **cerrada** | Sesión **abierta** |
+|---|---|---|
+| **Barra de arriba** | **Connect** | **Standard session**, con un punto verde y el cuadrado rojo al lado |
+| **Abajo a la izquierda** | *Session stopped* o *Not connected*, con un punto gris | *Session ready*, con una marca verde |
+
+- **Para cerrarla:** pulsa el cuadrado rojo. No se pierde nada, las tablas ya están guardadas.
+- **Para verlas todas:** abre **Monitor** en el menú de la izquierda. Las abiertas aparecen como *In progress*.
+- **Si te olvidas:** se cierran solas tras un rato sin uso, unos 20 minutos por defecto. Antes de una demo, ciérralas a mano.
+
+#### Medir el acierto
+
+Ejecuta `02_evaluar_ia`. La celda 3 resume el acierto. Nuestro resultado, del 27 de diciembre de 2026:
 
 | Reseñas | Idioma | Sentimiento | Tema | Respuestas no válidas |
 |---:|---:|---:|---:|---:|
@@ -315,7 +330,11 @@ El pipeline une las tres piezas. El Copy job y el Dataflow se ejecutan **a la ve
 
    ![Validate avisa de que falta el dataflow](capturas/47-pipeline-error-validacion.png)
 
-5. Guarda y pulsa **Run** una sola vez, para tener un historial en verde que enseñar. Cierra antes las sesiones de Spark abiertas.
+   Con todo en su sitio, dice *No errors were found*:
+
+   ![Pipeline validado sin errores](capturas/49-pipeline-validado.png)
+
+5. [Cierra las sesiones de Spark abiertas](#cómo-saber-si-una-sesión-de-spark-está-cerrada), guarda y pulsa **Run** una sola vez, para tener un historial en verde que enseñar.
 
 > **Ten en cuenta.** Cada ejecución vuelve a clasificar las 600 reseñas y sustituye `silver.resenas_ia`. Las respuestas pueden cambiar un poco, así que repite `02_evaluar_ia` después. La carga del CSV en bronze es manual y no forma parte del pipeline. En producción, configura uno o dos reintentos por actividad.
 

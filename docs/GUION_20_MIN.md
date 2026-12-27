@@ -124,7 +124,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 - [ ] Pipeline con una ejecución correcta en el historial.
 - [ ] Las tres preguntas del agente probadas hoy.
 - [ ] Acierto de la IA al día: coincide con la última ejecución del dataflow.
-- [ ] Sesiones de Spark cerradas, salvo la del notebook que vas a enseñar.
+- [ ] Sesiones de Spark cerradas, salvo la del notebook que vas a enseñar ([cómo comprobarlo](GUIA_MONTAJE.md#cómo-saber-si-una-sesión-de-spark-está-cerrada)).
 - [ ] Notificaciones apagadas y zoom del navegador al 125 %.
 - [ ] Capturas de cada paso guardadas en el portátil.
 
