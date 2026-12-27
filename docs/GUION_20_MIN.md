@@ -59,7 +59,7 @@ En el bloque 7, cuando el agente responda «calefacción», la historia se cierr
 2. Lanza los [prompts 1 y 2](../dataflow/04_prompts_copilot.md). Lee en voz alta la aprobación que pide, si aparece.
 3. Comprueba el resultado: seis pazos y 40 reseñas.
 
-> «No le he dicho qué buscar. Ha encontrado los nombres, las dos escalas, los teléfonos y los cuatro idiomas. Y mirad esta: la reseña del 10 sobre 10 con el radiador helado. La misma con la que he empezado la charla.»
+> «Le he dicho en qué columnas mirar, no qué buscar. Ha encontrado los nombres, las dos escalas, los teléfonos y los cuatro idiomas. Y mirad esta: la reseña del 10 sobre 10 con el radiador helado. La misma con la que he empezado la charla.»
 
 > «Esto es lo nuevo de Ignite. Copilot me ayuda a construir el flujo, pero quien comprueba el resultado soy yo.»
 

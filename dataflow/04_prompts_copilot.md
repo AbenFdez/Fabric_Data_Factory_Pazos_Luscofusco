@@ -8,7 +8,7 @@ Es la novedad de Ignite que se enseña en directo. Está en **vista previa**. Ú
 Explica qué pasos tiene esta consulta y qué problemas de calidad ves en las columnas pazo, puntuacion y texto.
 ```
 
-Así respondió en el ensayo del 27 de diciembre de 2026, sin decirle qué buscar:
+Así respondió en el ensayo del 27 de diciembre de 2026, sabiendo solo en qué tres columnas mirar:
 
 | Problema | ¿Lo encontró? |
 |---|---|

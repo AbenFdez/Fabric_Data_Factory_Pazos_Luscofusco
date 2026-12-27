@@ -71,7 +71,7 @@ Souto Vello tiene más reseñas que los demás, así que compara también la pro
 - **Imagen:** [Mapping Data Flow](capturas/novedad-mapping-data-flow.png)
 - **Qué contar:** Copy job y AI Prompt ya existían. Distinguirlo da credibilidad. Fuentes en [Novedades](NOVEDADES.md).
 
-- **La prueba:** le pedimos a Copilot que revisara la calidad de los datos y encontró los cuatro problemas, sin pistas. También señaló `R0497`, la reseña de la diapositiva 3 ([captura](capturas/65-copilot-explica-2.png)).
+- **La prueba:** le pedimos a Copilot que revisara la calidad de los datos y encontró los cuatro problemas. Solo sabía en qué tres columnas mirar. También señaló `R0497`, la reseña de la diapositiva 3 ([captura](capturas/65-copilot-explica-2.png)).
 
 ### 7 · El recorrido del dato
 - **Gráfico:** bronze → silver → gold → agente, con la pieza de Fabric sobre cada flecha.
