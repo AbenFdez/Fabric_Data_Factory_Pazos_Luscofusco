@@ -122,6 +122,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 - [ ] Pipeline con una ejecución correcta en el historial.
 - [ ] Las tres preguntas del agente probadas hoy.
 - [ ] Acierto real de la IA apuntado.
+- [ ] Sesiones de Spark cerradas, salvo la del notebook que vas a enseñar.
 - [ ] Notificaciones apagadas y zoom del navegador al 125 %.
 - [ ] Capturas de cada paso guardadas en el portátil.
 

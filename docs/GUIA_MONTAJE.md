@@ -258,6 +258,10 @@ Abre `01_silver_gold` y pulsa **Run all**. La última celda debe mostrar el Pazo
 
 ![Resumen de otoño: Souto Vello, 28 reseñas, nota 3,82 y 21 quejas](capturas/41-notebook-gold-otono.png)
 
+Antes de pasar al siguiente, **cierra la sesión de Spark** con el cuadrado rojo de la barra (*Stop session*). En una capacidad F2, la sesión abierta del primer notebook puede impedir que arranque el segundo, con el error 430 *TooManyRequestsForCapacity*. No es un fallo del código:
+
+![Error 430 por límite de capacidad de Spark](capturas/42-notebook-error-430.png)
+
 Después, ejecuta `02_evaluar_ia`. **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
 
 ## 7 · Pipeline

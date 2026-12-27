@@ -126,6 +126,9 @@ Pasó de verdad al montar esta demo.
 **La IA no siempre responde lo mismo.** *«Las filloas del desayuno, inolvidables»* salió como gallego la primera vez y como español la segunda, con el mismo prompt.
 *Lección:* una prueba suelta no demuestra nada. Hay que medir.
 
+**La capacidad pequeña también cuenta.** Con una F2, el segundo notebook no arrancó porque el primero seguía con la sesión de Spark abierta: error 430 ([captura](capturas/42-notebook-error-430.png)).
+*Lección:* cierra las sesiones que no uses, sobre todo antes de una demo.
+
 **Los valores por defecto importan.** El Copy job venía programado cada 15 minutos y el destino apuntaba a `dbo`. La carga del CSV esperaba comas, y el fichero usa punto y coma.
 *Lección:* revisa la última pantalla antes de pulsar el botón.
 
