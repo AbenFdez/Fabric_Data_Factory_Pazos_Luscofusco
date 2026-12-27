@@ -128,7 +128,7 @@ Antes de producción: procesar solo lo nuevo, vigilar el coste, revisar muestras
 - [ ] Capacidad encendida al menos 30 minutos antes.
 - [ ] SQL `05` **sin ejecutar** y Copy job al día.
 - [ ] Vista previa del dataflow cargada.
-- [ ] Nueva experiencia de Copilot activada y prompts probados hoy.
+- [ ] Nueva experiencia de Copilot activada, prompts probados hoy y un primer mensaje ya enviado, para que no se vean las sugerencias con orígenes de otros proyectos.
 - [ ] Pipeline con una ejecución correcta en el historial.
 - [ ] Las tres preguntas del agente probadas hoy, y el chat vacío (*Clear chat*).
 - [ ] Acierto de la IA al día: coincide con la última ejecución del dataflow.

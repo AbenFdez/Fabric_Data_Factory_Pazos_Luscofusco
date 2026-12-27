@@ -248,7 +248,19 @@ Debe empezar por la reseña `R0072` y tener 40 filas:
 
 En esta pantalla se ven todos los problemas de los datos: pazos en mayúsculas, minúsculas o con espacios delante, notas sobre 5 y sobre 10, cuatro idiomas, y correos y teléfonos (ficticios) dentro del texto. La fila 28 es `R0497`, la del 10 sobre 10 con el radiador helado.
 
-Comprueba que tienes activada la **nueva experiencia de Copilot** (vista previa): hay un interruptor para pasar de la anterior a la nueva. Prueba antes los [prompts](../dataflow/04_prompts_copilot.md) y borra la consulta que crean.
+#### Activar el nuevo Copilot
+
+Selecciona `resenas_origen` y pulsa **Copilot**. Se abre la versión anterior, con el interruptor **New experience (Preview)** apagado:
+
+![Copilot anterior, con el interruptor de la nueva experiencia apagado](capturas/62-copilot-interruptor.png)
+
+Actívalo. La versión nueva permite escribir `/` para añadir datos y `@` para nombrar una consulta, y muestra el modelo que usa:
+
+![Nueva experiencia de Copilot activada](capturas/63-copilot-nuevo.png)
+
+> **Cuidado en una demo.** Al abrirse, sugiere orígenes de datos a los que tienes acceso, también los de otros proyectos. En la captura están tapados. Envía el primer mensaje antes de compartir pantalla, o usa una cuenta solo para demos.
+
+Prueba antes los [prompts](../dataflow/04_prompts_copilot.md) y borra la consulta que crean.
 
 ## 6 · Notebooks
 
