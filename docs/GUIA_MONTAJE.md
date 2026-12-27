@@ -330,6 +330,8 @@ Tampoco falla siempre en las mismas reseñas:
 
 No ha mejorado nada: no se cambió ni el prompt ni los datos. Es la variación normal de una IA. Por eso conviene medir varias veces y dar un margen, no una cifra suelta.
 
+**Lo que no cambió: los datos de contacto.** En la segunda ejecución tampoco llegó a la IA ningún correo ni teléfono: el recuento volvió a dar **0**. A diferencia de la clasificación, esto no varía entre ejecuciones, porque los quita una **regla fija** (`fn_preparar_resenas`), no la IA.
+
 **Apunta el acierto real de tu ejecución**: es la cifra que se cuenta en la charla.
 
 ## 7 · Pipeline

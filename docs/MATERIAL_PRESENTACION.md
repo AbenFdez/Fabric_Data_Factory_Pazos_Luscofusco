@@ -23,7 +23,7 @@ Entradas desde el 1 de octubre de 2026.
 | **0 de 61** | Quejas de calefacción en Souto Vello antes de octubre: el problema es nuevo | Respuesta correcta de los datos |
 | **1 min 33 s** y **2 min 42 s** | Lo que tardó el Dataflow en clasificar 600 reseñas: solo y dentro del pipeline | Ejecuciones en Fabric |
 | **4 minutos** | El recorrido completo, de los datos de origen a gold | [Pipeline](capturas/50-pipeline-ejecucion.png), en Fabric |
-| **24 → 0** | Reseñas con correo y teléfono (ficticios): 24 en origen, ninguna en el texto que recibe la IA | Datos de origen y [notebook 02](capturas/43-evaluacion-contacto.png), en Fabric |
+| **24 → 0** | Reseñas con correo y teléfono (ficticios): 24 en origen, ninguna en el texto que recibe la IA. Mismo resultado en las dos ejecuciones | Datos de origen y [notebook 02](capturas/43-evaluacion-contacto.png), en Fabric |
 | **100 %** | Acierto en sentimiento, en las dos ejecuciones | [Notebook 02](capturas/52-evaluacion-segunda.png), en Fabric |
 | **99,3 % → 99,7 %** | Acierto en tema: 4 fallos y luego 2 | [1.ª](capturas/45-evaluacion-acierto.png) y [2.ª](capturas/52-evaluacion-segunda.png) ejecución |
 | **96,5 % → 97,2 %** | Acierto en idioma: 21 fallos y luego 17. Mismos datos, mismo prompt | [1.ª](capturas/45-evaluacion-acierto.png) y [2.ª](capturas/52-evaluacion-segunda.png) ejecución |
@@ -90,6 +90,7 @@ Souto Vello tiene más reseñas que los demás, así que compara también la pro
 | La IA responde | `{"idioma":"en","sentimiento":"negativo","tema":"calefaccion_agua"}` |
 | Se valida | `en` · `negativo` · `calefaccion_agua` · `ia_valida = true` |
 
+- **La frase:** «Lo importante no se lo dejo a la IA». Los correos y teléfonos los quita una regla fija: en las dos ejecuciones, **0** llegaron a la IA. La clasificación varía de una vez a otra; esto no.
 - **Qué contar:** son cuatro pasos y la IA es solo uno. Es la reseña `R0508`; la respuesta de la tabla es la correcta. Antes de usarla, comprueba que la IA dijo lo mismo en `silver.resenas_ia`.
 
 ### 9 · Demo

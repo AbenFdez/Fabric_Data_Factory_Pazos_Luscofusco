@@ -66,7 +66,7 @@ En el bloque 7, cuando el agente responda «calefacción», la historia se cierr
 1. En el mismo dataflow, abre la función `fn_preparar_resenas`, escrita y revisada de antemano.
 2. Pasa a `resenas_ia` y enseña `texto_seguro`.
 
-> «Antes de llamar a la IA, quito los datos de contacto. Lo que no envío no tengo que protegerlo después.»
+> «Antes de llamar a la IA, quito los datos de contacto. Lo que no envío no tengo que protegerlo después. Y lo hace una regla fija, no la IA: siempre da el mismo resultado. Lo importante no se lo dejo a la IA.»
 
 3. Enseña la columna de AI Prompt y su prompt: valores cerrados y respuesta en JSON.
 4. Enseña el resultado de `fn_validar_ia`. Busca `R0497`: nota 5, sentimiento negativo, tema `calefaccion_agua`.
